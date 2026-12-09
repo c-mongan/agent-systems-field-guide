@@ -2,10 +2,13 @@ from __future__ import annotations
 
 import json
 import shutil
+import subprocess
+import sys
 from base64 import b64decode
 from hashlib import sha256
 from pathlib import Path
 from xml.etree import ElementTree as ET
+from zipfile import ZipFile
 
 import pytest
 
@@ -59,7 +62,7 @@ def test_asset_manifest_matches_embedded_icons() -> None:
     manifest = json.loads((output / "assets-manifest.json").read_text())
     assets = manifest["assets"]
     assert set(manifest["diagrams"]) == NAMES
-    assert len(list((output / "assets").glob("*.svg"))) == len(assets)
+    assert len(list(diagrams.DEFAULT_ASSETS.glob("*.svg"))) == len(assets)
     for asset in assets.values():
         assert asset["license"] == "MIT"
         assert not asset["fallback"]
@@ -107,8 +110,60 @@ def test_bad_render_manifest(tmp_path: Path) -> None:
 
 def test_missing_diagram_asset_is_reported(tmp_path: Path) -> None:
     output = shutil.copytree(ROOT / "diagrams", tmp_path / "diagrams")
+    shutil.copytree(diagrams.DEFAULT_ASSETS, output / "assets")
     (output / "assets/lock.svg").unlink()
     assert diagrams.check_diagrams(output) == ["assets/lock.svg"]
+
+
+def test_wheel_contains_usable_diagram_assets(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    project.mkdir()
+    shutil.copytree(ROOT / "src", project / "src", ignore=shutil.ignore_patterns("*.egg-info", "__pycache__"))
+    for name in ("pyproject.toml", "README.md", "LICENSE"):
+        shutil.copyfile(ROOT / name, project / name)
+    wheels = tmp_path / "wheels"
+    subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pip",
+            "wheel",
+            "--no-build-isolation",
+            "--no-deps",
+            "--no-index",
+            "--wheel-dir",
+            str(wheels),
+            str(project),
+        ],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    installed = tmp_path / "installed"
+    with ZipFile(next(wheels.glob("*.whl"))) as wheel:
+        wheel.extractall(installed)
+    assets = installed / "agent_field_guide/diagram_assets"
+    assert (assets / "LICENSE-Tabler.txt").read_bytes() == (
+        diagrams.DEFAULT_ASSETS / "LICENSE-Tabler.txt"
+    ).read_bytes()
+    for source in diagrams.DEFAULT_ASSETS.glob("*.svg"):
+        assert (assets / source.name).read_bytes() == source.read_bytes()
+    result = subprocess.run(
+        [
+            sys.executable,
+            "-I",
+            "-c",
+            "import sys; from pathlib import Path; sys.path.insert(0, sys.argv[1]); "
+            "from agent_field_guide.diagrams import assets_for, diagram_sheets; "
+            "print('\\n'.join(sorted(diagram_sheets(assets_for(Path('output'))))))",
+            str(installed),
+        ],
+        cwd=tmp_path,
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    assert set(result.stdout.splitlines()) == NAMES
 
 
 def test_build_preserves_svg_return_and_records_all_renders(monkeypatch, tmp_path: Path) -> None:

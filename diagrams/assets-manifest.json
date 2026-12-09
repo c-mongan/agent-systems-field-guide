@@ -94,7 +94,7 @@
   },
   "assets": {
     "book": {
-      "file": "assets/book.svg",
+      "file": "../src/agent_field_guide/diagram_assets/book.svg",
       "query": "book",
       "asset_id": "book",
       "provider": "tabler",
@@ -106,7 +106,7 @@
       "fallback": false
     },
     "check": {
-      "file": "assets/check.svg",
+      "file": "../src/agent_field_guide/diagram_assets/check.svg",
       "query": "circle-check",
       "asset_id": "circle-check",
       "provider": "tabler",
@@ -118,7 +118,7 @@
       "fallback": false
     },
     "compare": {
-      "file": "assets/compare.svg",
+      "file": "../src/agent_field_guide/diagram_assets/compare.svg",
       "query": "chart-bar",
       "asset_id": "chart-bar",
       "provider": "tabler",
@@ -130,7 +130,7 @@
       "fallback": false
     },
     "deploy": {
-      "file": "assets/deploy.svg",
+      "file": "../src/agent_field_guide/diagram_assets/deploy.svg",
       "query": "deployment",
       "asset_id": "rocket",
       "provider": "tabler",
@@ -142,7 +142,7 @@
       "fallback": false
     },
     "eval": {
-      "file": "assets/eval.svg",
+      "file": "../src/agent_field_guide/diagram_assets/eval.svg",
       "query": "test",
       "asset_id": "test-pipe",
       "provider": "tabler",
@@ -154,7 +154,7 @@
       "fallback": false
     },
     "event": {
-      "file": "assets/event.svg",
+      "file": "../src/agent_field_guide/diagram_assets/event.svg",
       "query": "bell",
       "asset_id": "bell",
       "provider": "tabler",
@@ -166,7 +166,7 @@
       "fallback": false
     },
     "evidence": {
-      "file": "assets/evidence.svg",
+      "file": "../src/agent_field_guide/diagram_assets/evidence.svg",
       "query": "file-search",
       "asset_id": "file-search",
       "provider": "tabler",
@@ -178,7 +178,7 @@
       "fallback": false
     },
     "files": {
-      "file": "assets/files.svg",
+      "file": "../src/agent_field_guide/diagram_assets/files.svg",
       "query": "files",
       "asset_id": "files",
       "provider": "tabler",
@@ -190,7 +190,7 @@
       "fallback": false
     },
     "folder": {
-      "file": "assets/folder.svg",
+      "file": "../src/agent_field_guide/diagram_assets/folder.svg",
       "query": "folder-open",
       "asset_id": "folder-open",
       "provider": "tabler",
@@ -202,7 +202,7 @@
       "fallback": false
     },
     "isolate": {
-      "file": "assets/isolate.svg",
+      "file": "../src/agent_field_guide/diagram_assets/isolate.svg",
       "query": "sandbox",
       "asset_id": "box",
       "provider": "tabler",
@@ -214,7 +214,7 @@
       "fallback": false
     },
     "ledger": {
-      "file": "assets/ledger.svg",
+      "file": "../src/agent_field_guide/diagram_assets/ledger.svg",
       "query": "database",
       "asset_id": "database",
       "provider": "tabler",
@@ -226,7 +226,7 @@
       "fallback": false
     },
     "lock": {
-      "file": "assets/lock.svg",
+      "file": "../src/agent_field_guide/diagram_assets/lock.svg",
       "query": "security",
       "asset_id": "shield-lock",
       "provider": "tabler",
@@ -238,7 +238,7 @@
       "fallback": false
     },
     "method": {
-      "file": "assets/method.svg",
+      "file": "../src/agent_field_guide/diagram_assets/method.svg",
       "query": "list-details",
       "asset_id": "list-details",
       "provider": "tabler",
@@ -250,7 +250,7 @@
       "fallback": false
     },
     "model": {
-      "file": "assets/model.svg",
+      "file": "../src/agent_field_guide/diagram_assets/model.svg",
       "query": "model",
       "asset_id": "brain",
       "provider": "tabler",
@@ -262,7 +262,7 @@
       "fallback": false
     },
     "refresh": {
-      "file": "assets/refresh.svg",
+      "file": "../src/agent_field_guide/diagram_assets/refresh.svg",
       "query": "refresh",
       "asset_id": "refresh",
       "provider": "tabler",
@@ -274,7 +274,7 @@
       "fallback": false
     },
     "reviewer": {
-      "file": "assets/reviewer.svg",
+      "file": "../src/agent_field_guide/diagram_assets/reviewer.svg",
       "query": "human approval",
       "asset_id": "user-check",
       "provider": "tabler",
@@ -286,7 +286,7 @@
       "fallback": false
     },
     "scope": {
-      "file": "assets/scope.svg",
+      "file": "../src/agent_field_guide/diagram_assets/scope.svg",
       "query": "route",
       "asset_id": "route",
       "provider": "tabler",
@@ -298,7 +298,7 @@
       "fallback": false
     },
     "service": {
-      "file": "assets/service.svg",
+      "file": "../src/agent_field_guide/diagram_assets/service.svg",
       "query": "api",
       "asset_id": "api",
       "provider": "tabler",
@@ -310,7 +310,7 @@
       "fallback": false
     },
     "toolkit": {
-      "file": "assets/toolkit.svg",
+      "file": "../src/agent_field_guide/diagram_assets/toolkit.svg",
       "query": "tools",
       "asset_id": "tools",
       "provider": "tabler",
@@ -322,7 +322,7 @@
       "fallback": false
     },
     "trace": {
-      "file": "assets/trace.svg",
+      "file": "../src/agent_field_guide/diagram_assets/trace.svg",
       "query": "observability",
       "asset_id": "activity",
       "provider": "tabler",
@@ -334,7 +334,7 @@
       "fallback": false
     },
     "worker": {
-      "file": "assets/worker.svg",
+      "file": "../src/agent_field_guide/diagram_assets/worker.svg",
       "query": "compute",
       "asset_id": "cpu",
       "provider": "tabler",

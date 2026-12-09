@@ -14,7 +14,7 @@ DRAWIO_VERSION = "31.5.3"
 MANIFEST = "renders.json"
 DELIVERY = ("delivery-lifecycle", "support-authority")
 ARTIFACTS = ("drawio", "svg", "png")
-DEFAULT_ASSETS = Path(__file__).resolve().parents[2] / "diagrams" / "assets"
+DEFAULT_ASSETS = Path(__file__).resolve().parent / "diagram_assets"
 
 
 def diagram_sheets(assets: Path) -> dict[str, Sheet]:

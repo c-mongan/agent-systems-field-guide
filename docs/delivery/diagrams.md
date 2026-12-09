@@ -31,6 +31,8 @@ python scripts/build_delivery_diagrams.py --check
 
 The build requires Draw.io Desktop **31.5.3** on `PATH`. It exports the PNG and SVG from the editable source. The delivery script with `--render` also rebuilds all ten sheets. Without flags, that script writes only its two editable delivery sources.
 
+The installed package includes the licensed icons. A target directory can override them with its own `diagrams/assets` folder.
+
 Checks do not launch Draw.io. They regenerate XML and compare the source and render hashes in [`diagrams/renders.json`](../../diagrams/renders.json). These checks detect missing or changed artifacts. They do not prove that a new render would look the same.
 
 After a build, inspect the actual PNGs. Check label fit, arrow direction, grouping, and consistency with the implementation. A font or renderer change can alter the output.

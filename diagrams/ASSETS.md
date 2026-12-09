@@ -1,12 +1,14 @@
 # Diagram assets
 
 The guide uses [Tabler Icons](https://github.com/tabler/tabler-icons) by
-Paweł Kuna and contributors under the [MIT licence](assets/LICENSE-Tabler.txt).
+Paweł Kuna and contributors under the [MIT licence](../src/agent_field_guide/diagram_assets/LICENSE-Tabler.txt).
 The [manifest](assets-manifest.json) lists every icon by diagram, with its
 upstream URL and checksum. The checked-in files are the resolver's sanitized
 SVG copies, embedded as vector image cells. No vendor logos are used. An
 icon identifies a generic component, actor, state, or action; it is not a
 claim that a specific product implements the diagram.
+
+The canonical icons live in `src/agent_field_guide/diagram_assets`. Wheels include these files and the license, so non-editable installs can build diagrams outside the checkout.
 
 | Diagram | What the icons identify |
 | --- | --- |

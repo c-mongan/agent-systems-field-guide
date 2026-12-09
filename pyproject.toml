@@ -27,7 +27,7 @@ agent-guide = "agent_field_guide.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-agent_field_guide = ["py.typed"]
+agent_field_guide = ["py.typed", "diagram_assets/*.svg", "diagram_assets/*.txt"]
 
 [tool.pytest.ini_options]
 addopts = "-ra --strict-markers"
