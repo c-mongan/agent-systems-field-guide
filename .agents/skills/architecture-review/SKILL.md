@@ -36,6 +36,21 @@ Recommend the smallest architecture change that fixes a measured failure.
    - frozen eval needed;
    - keep/revert rule.
 
+## Refactor an existing multi-agent system
+
+When a router delegates to domain agents, audit the existing boundaries before adding another agent. In the field-guide repository, use `docs/decomposition/single-loop.md` and `docs/decomposition/single-loop-record.md` for the full procedure and record.
+
+1. Inventory agents, owners, tools, enforced permissions, contexts, and observed chains.
+2. Propose fold, merge, bounded tool call, or keep. Cite code or trace evidence for each result.
+3. Preserve actual authority and independent verification boundaries. Ownership alone does not require another loop.
+4. Freeze the shared outcome evaluation. Cover affected chains, neighboring domains, and forbidden writes before editing.
+5. Change one boundary. Make the old route unreachable in the scored candidate.
+6. Run direct control tests, then authorized paired evaluations. Record missing cases, errors, changed writes, and route changes.
+7. Test a new skill with and without its body. Keep, fix, revert, or record an inconclusive result.
+8. Record the decision owner, rollback revision, and upkeep owners. Do not spend on models or touch production without authorization.
+
+The field guide's `sources/single-loop-research-2026-12-09.md` pins the Anthropic reference kit. This procedure is vendor-neutral and does not require its Claude Code commands.
+
 ## Rules
 
 - Do not split only because a file is long.

@@ -18,6 +18,8 @@ The [support resolution example](examples/support-resolution/README.md) shows ho
 
 Use the [official examples and templates](docs/examples-and-templates.md) for a focused next step. The [dated vendor guidance](docs/vendor-research.md) covers Google, Anthropic, Microsoft, and OpenAI.
 
+Already have a router and several domain agents? Use [Refactor toward one loop](docs/decomposition/single-loop.md). It applies Anthropic's migration kit through a frozen comparison, not a rule to remove every subagent.
+
 ![Agent delivery lifecycle](diagrams/delivery-lifecycle.png)
 
 All ten guide diagrams have [editable draw.io source, PNG/SVG renders, and review notes](diagrams/delivery-notes.md). They use Aymen Furter's pitch, licensed-assets, and four-pass review workflow. The [research coverage index](sources/research-index.md) records complete reads, partial reads, redirects, and source limits.

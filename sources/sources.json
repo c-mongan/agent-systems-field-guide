@@ -302,5 +302,53 @@
     "title": "A2A specification, observed release 1.0.0",
     "type": "specification",
     "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+    "id": "anthropic-single-loop-kit",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Single agent loop kit, release c43796287b83bec847db923f07131d1cc8de750d",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d"
+  },
+  {
+    "id": "anthropic-fold-subagents",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Building agents: When to fold subagents into your main agent loop",
+    "type": "official-guide",
+    "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+  },
+  {
+    "id": "anthropic-unhobbling",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Unhobbling agent harnesses",
+    "type": "official-guide",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+  },
+  {
+    "id": "anthropic-workflow-cookbooks",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Building Effective Agents cookbook, revision 8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/claude-cookbooks/tree/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents"
+  },
+  {
+    "id": "anthropic-minimal-loop",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Minimal API agent, revision 4a4224bdf0e9cfb3332167b69c90457403813625",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/agents"
+  },
+  {
+    "id": "anthropic-research-sdk-demo",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Claude Agent SDK demos, revision 826b268506a5f3707623c9e6140b200befcbebae",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/claude-agent-sdk-demos/tree/826b268506a5f3707623c9e6140b200befcbebae"
   }
 ]

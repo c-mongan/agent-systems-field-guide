@@ -11,7 +11,8 @@ Reviewed on 2026-12-09. This index covers the delivery extension and the same-da
 | Related cards | [Related inventory](article-research.md#2b-related-article-cards-at-the-foot-of-the-page-read-because-they-match-verification-security-operations) | Four relevant verification, migration, security, and chaos-testing articles |
 | Original five frameworks | [Framework source audit](framework-research.md) | Official docs and revision-linked examples. Google ADK is added in the refresh below. Targeted partial reads, not whole documentation sites |
 | Four-vendor refresh | [Dated primary-source audit](vendor-refresh-2026-12-09.md) | Google ADK and managed runtime, Anthropic research and SDK, Microsoft Agent Framework and Foundry, OpenAI SDK and Responses, MCP and A2A. Exact read limits recorded. |
-| Official example repositories | [Practical catalogue](../docs/examples-and-templates.md) | Pinned examples, setup needs, stale APIs, missing controls, and licensing cautions. Read, not executed. |
+| Single-loop refactoring | [Pinned read-scope audit](single-loop-research-2026-12-09.md) | Full kit procedure, steps, scripts, reference loop, and support app. Full companion article. Selected cookbook and SDK examples. Both support entry points exercised offline, not evaluated on a provider. |
+| Official example repositories | [Practical catalogue](../docs/examples-and-templates.md) | Pinned examples, setup needs, stale APIs, missing controls, and licensing cautions. Read, not executed except the explicitly recorded single-loop offline smoke runs. |
 | Aymen Furter's skills | [Workflow and source provenance](../docs/examples-and-templates.md#skills-and-references) | Complete local pitch, assets, iterate skill files at local-only revision. Public revision differs. No global installation. |
 | Ten diagram sheets | [Render and review record](../diagrams/delivery-notes.md), [asset credits](../diagrams/ASSETS.md) | Ten pitches, four rendered review passes each, an extra support correction, and host review of all final PNGs. Editable source and PNG/SVG renders are committed. |
 | Reference links | [HTTP check report](reference-link-checks.json) | Public GET status and redirects for URLs outside fenced code in the guide and source audits. No fragment or claim-support verification. |
@@ -42,6 +43,8 @@ The source audit includes official visual references. Those research reads inspe
 | Distinguish history, durable execution, pause, authority, trace, and eval | [Framework comparison](../docs/frameworks.md) | Page-local evidence IDs with official URLs and revisions |
 | Keep verifier integrity separate from passing tests | Evaluation guard below and review process | `verification-integrity` |
 | Inspect editable diagram renders through repeated passes | [Diagram workflow](../docs/delivery/diagrams.md), [render notes](../diagrams/delivery-notes.md) | Third-party skill procedure, not research evidence |
+| Replace ownership-based agent boundaries with measured benefits and enforced authority | [Single-loop refactoring](../docs/decomposition/single-loop.md), subagent and specialist pages, architecture-review skill | `single-loop-refactoring` |
+| Compare outcome cases, writes, neighbors, routes, and missing runs before accepting a fold | [Comparison record](../docs/decomposition/single-loop-record.md) | `single-loop-evaluation` |
 
 ## Evidence discipline
 
@@ -53,6 +56,6 @@ For autonomous improvement, keep a protected evaluator revision outside the cand
 
 ## Reproduce the local evidence
 
-Run the repository verification commands documented in [README](../README.md). Generated diagram source has its own drift check. Framework code is linked upstream, not installed or executed locally.
+Run the repository verification commands documented in [README](../README.md). Generated diagram source has its own drift check. Framework code is linked upstream, not installed or executed locally. The added single-loop audit records the separate, dependency-free upstream smoke runs.
 
 No live provider benchmark, deployment, production shadow, or real payment run was performed for this upgrade.

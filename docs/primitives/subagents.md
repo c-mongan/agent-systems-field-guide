@@ -10,10 +10,11 @@ At least one benefit should be material:
 
 - the worker needs a large context that would pollute the parent;
 - independent work can run in parallel;
-- the worker needs a restricted or different tool set;
-- the worker needs a different model or reasoning policy;
-- the parent should receive only a compact specialist result;
-- the task needs an explicit responsibility boundary.
+- tool selection or instruction conflict persists after clearer descriptions and on-demand loading;
+- a separate model or reasoning policy improves the paired evaluation;
+- an enforced permission boundary requires a separately scoped worker.
+
+A compact result is a good handoff shape, not evidence that the worker is needed. A different tool set or team owner is not enough either. Filter large tool results before adding a context window.
 
 Examples:
 
@@ -99,4 +100,10 @@ Lab 05 models the cost of creating workers for work that code can perform: [prem
 
 The [official agent coordination examples](../examples-and-templates.md#workflows-and-handoffs) show several transfer patterns. A transfer of context does not grant access to data or tools.
 
-**Evidence:** `subagent-isolation`, `start-single-agent`
+## Revisit existing workers
+
+Use the [single-loop refactoring path](../decomposition/single-loop.md) to compare fold, merge, bounded worker tools, and full handoffs. Prefer a bounded tool call when a worker can finish from one brief. Reserve user-facing handoffs for a real conversation or externally controlled service.
+
+Keep independent verification independent. Folding a verifier into the generator's context changes the independence being tested.
+
+**Evidence:** `subagent-isolation`, `start-single-agent`, `single-loop-refactoring`

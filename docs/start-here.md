@@ -20,7 +20,8 @@ The [delivery skill](../.agents/skills/agent-delivery/SKILL.md) contains the pro
 | A repeatable task with representative examples | [Architecture](delivery/architecture.md) | A bounded design and explicit authority contracts |
 | A prototype that sometimes works | [Evaluation](delivery/evaluation.md) | Frozen cases, failure classes, and a keep-or-revert decision |
 | An agent about to affect real people or systems | [Operations](delivery/operations.md) | Shadow evidence, named sign-off, rollout, and rollback |
-| A system that has become complicated | [Decomposition method](decomposition/index.md) | The cheapest change that fixes an observed failure |
+| An existing router with domain agents | [Refactor toward one loop](decomposition/single-loop.md) | Evidence to fold, merge, call as a tool, or keep each agent |
+| Other complexity without a clear cause | [Decomposition method](decomposition/index.md) | The cheapest change that fixes an observed failure |
 
 Use the [design packet](delivery/design-packet.md) throughout. Copy it into your project. Mark missing facts as unknown.
 

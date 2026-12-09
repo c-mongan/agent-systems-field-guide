@@ -4,6 +4,8 @@ Start by identifying the measured failure. Skill count alone does not explain a 
 
 Decomposition means splitting responsibilities between components. The [glossary](../glossary.md) defines related terms.
 
+If the current system already has a router and domain agents, use [Refactor toward one loop](single-loop.md). Audit each boundary before adding another one.
+
 ![Decomposition flow](../../diagrams/decomposition-flow.svg)
 
 ## Step 1. Observe the current system
@@ -47,7 +49,8 @@ Map the failure to the smallest likely boundary.
 | one event must trigger the same rule | add a hook |
 | order, approval, retry, or side effects are uncontrolled | add a workflow |
 | a large independent investigation pollutes the parent | test one subagent |
-| a durable domain needs separate tools or permissions | add a specialist agent |
+| an enforced authority requirement cannot fit the current process | test a separately scoped specialist service |
+| domain agents exchange facts or repeat lookups | test folding or merging one boundary |
 
 Do not replace a large instruction file with many agents without a comparison. Test the smallest suitable change first.
 

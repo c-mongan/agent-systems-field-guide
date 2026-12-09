@@ -71,9 +71,9 @@ Add one benefit point for each true statement:
 
 - the work has a large independent context;
 - it can run in parallel without another worker's result;
-- it needs different tools or permissions;
-- it needs a different model policy;
-- the parent needs only a compact result;
+- measured tool conflict persists after on-demand loading;
+- a different model policy improves the paired result;
+- a separately scoped worker is required to enforce permissions;
 - intermediate reasoning would pollute the parent.
 
 Subtract one point for each cost:
@@ -90,16 +90,11 @@ Subtract one point for each cost:
 
 ## Split into a specialist agent
 
-Use a specialist agent only when the domain has a durable boundary. Require at least two of:
+Require an enforced authority boundary or a measured benefit from separate context, independent work, model policy, or tool selection. Count neither recurring responsibility nor team ownership as evidence by itself.
 
-- distinct permissions;
-- distinct data access;
-- distinct tool catalogue;
-- distinct model or reasoning policy;
-- stable repeated responsibility;
-- independent governance or audit owner.
+Try scoped tools, deferred loading, and smaller results before adding another loop. Use the [four-way refactoring decision](single-loop.md#1-inventory-the-current-system) for agents that already exist.
 
-A different name or tone does not count.
+These conditions replace the earlier two-properties checklist. Two labels such as "different tools" and "different owner" did not establish a benefit.
 
 ## Acceptance rule
 
@@ -115,4 +110,4 @@ Quality + cost + safety comparison
 Keep or revert
 ```
 
-**Evidence:** `scripts-for-determinism`, `skill-v-workflow`, `subagent-isolation`, `skill-lift-eval`
+**Evidence:** `scripts-for-determinism`, `skill-v-workflow`, `subagent-isolation`, `skill-lift-eval`, `single-loop-refactoring`

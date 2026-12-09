@@ -203,5 +203,23 @@
     "id": "protocol-revisions-2026",
     "sources": ["mcp-spec-2026-07-28", "a2a-spec-1"],
     "statement": "On 2026-12-09 the reviewed protocol pages identified MCP revision 2026-07-28 and A2A release 1.0.0; protocol interoperability does not implement business authorization or durable workflow state."
+  },
+  {
+    "class": "official",
+    "id": "single-loop-refactoring",
+    "sources": ["anthropic-single-loop-kit", "anthropic-fold-subagents"],
+    "statement": "As checked on 2026-12-09, audit existing domain agents for folding, merging, bounded tool calls, or retained handoffs. Team ownership alone does not justify a separate loop; retain measured context, independence, tool-conflict benefits, and actual authority boundaries."
+  },
+  {
+    "class": "official",
+    "id": "single-loop-evaluation",
+    "sources": ["anthropic-single-loop-kit", "anthropic-fold-subagents"],
+    "statement": "Compare one refactoring change against the last kept version on frozen outcome cases. Inspect per-case regressions, affected chains, neighboring domains, changed writes and routes, harness errors, and skill ablation rather than accepting an aggregate score alone."
+  },
+  {
+    "class": "official",
+    "id": "harness-simplification",
+    "sources": ["anthropic-unhobbling"],
+    "statement": "As checked on 2026-12-09, Anthropic recommends evaluating removal of obsolete prompts, redundant reviews, and mandatory delegation while retaining completion checks, approvals, and boundary-enforcing tools."
   }
 ]

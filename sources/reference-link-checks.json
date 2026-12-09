@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T15:35:48.800986+00:00",
+  "checked_at": "2026-12-09T16:35:04.990509+00:00",
   "method": "HTTP GET, follow redirects, 20-second timeout, response headers only",
   "scope": "HTTP URLs outside fenced code in README, docs, patterns, anti-patterns, examples, .agents, sources, diagrams, and the diagram asset manifest",
   "limits": "Does not validate fragments, execute examples, or prove that text supports a claim.",
@@ -100,6 +100,17 @@
       ]
     },
     {
+      "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "status": 200,
+      "final_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md",
+        "docs/examples-and-templates.md",
+        "sources/single-loop-research-2026-12-09.md"
+      ]
+    },
+    {
       "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
       "status": 200,
       "final_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
@@ -107,6 +118,18 @@
       "referenced_by": [
         "sources/article-research.md",
         "diagrams/delivery-notes.md"
+      ]
+    },
+    {
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "status": 200,
+      "final_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md",
+        "docs/examples-and-templates.md",
+        "docs/vendor-research.md",
+        "sources/single-loop-research-2026-12-09.md"
       ]
     },
     {
@@ -518,6 +541,24 @@
       ]
     },
     {
+      "url": "https://github.com/anthropics/claude-agent-sdk-demos/tree/826b268506a5f3707623c9e6140b200befcbebae",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-agent-sdk-demos/tree/826b268506a5f3707623c9e6140b200befcbebae",
+      "error": null,
+      "referenced_by": [
+        "sources/single-loop-research-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-agent-sdk-demos/tree/826b268506a5f3707623c9e6140b200befcbebae/research-agent",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-agent-sdk-demos/tree/826b268506a5f3707623c9e6140b200befcbebae/research-agent",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
       "url": "https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/examples/hooks.py",
       "status": 200,
       "final_url": "https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/examples/hooks.py",
@@ -534,6 +575,69 @@
       "error": null,
       "referenced_by": [
         "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/basic_workflows.ipynb",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/basic_workflows.ipynb",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/evaluator_optimizer.ipynb",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/evaluator_optimizer.ipynb",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/orchestrator_workers.ipynb",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/orchestrator_workers.ipynb",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/tree/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-cookbooks/tree/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents",
+      "error": null,
+      "referenced_by": [
+        "sources/single-loop-research-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-quickstarts/blob/4a4224bdf0e9cfb3332167b69c90457403813625/agents/README.md",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-quickstarts/blob/4a4224bdf0e9cfb3332167b69c90457403813625/agents/README.md",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-quickstarts/blob/4a4224bdf0e9cfb3332167b69c90457403813625/agents/agent.py",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-quickstarts/blob/4a4224bdf0e9cfb3332167b69c90457403813625/agents/agent.py",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/agents",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/agents",
+      "error": null,
+      "referenced_by": [
+        "sources/single-loop-research-2026-12-09.md"
       ]
     },
     {
@@ -561,6 +665,63 @@
       "error": null,
       "referenced_by": [
         "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit/blob/c43796287b83bec847db923f07131d1cc8de750d/examples/support-desk/README.md",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/single-agent-loop-kit/blob/c43796287b83bec847db923f07131d1cc8de750d/examples/support-desk/README.md",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit/blob/c43796287b83bec847db923f07131d1cc8de750d/examples/support-desk/RUNBOOK.md",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/single-agent-loop-kit/blob/c43796287b83bec847db923f07131d1cc8de750d/examples/support-desk/RUNBOOK.md",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md",
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit/blob/c43796287b83bec847db923f07131d1cc8de750d/reference_loop/loop.py",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/single-agent-loop-kit/blob/c43796287b83bec847db923f07131d1cc8de750d/reference_loop/loop.py",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md",
+        "docs/examples-and-templates.md",
+        "sources/single-loop-research-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d/examples/support-desk/example-run",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d/examples/support-desk/example-run",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d/skill/scripts",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d/skill/scripts",
+      "error": null,
+      "referenced_by": [
+        "docs/decomposition/single-loop.md"
       ]
     },
     {

@@ -39,6 +39,10 @@ Tool permission checks run in an order. An earlier approval can bypass `canUseTo
 
 Agent Skills package instructions and resources. The specification's `allowed-tools` field is **experimental**. The host still needs to enforce permissions. Source S1.
 
+**Official migration guidance, checked 2026-12-09.** Anthropic's single-loop kit tests fold, merge, bounded worker tools, and retained handoffs against one outcome evaluation. It does not claim that every system should use one loop. Use [the refactoring procedure](decomposition/single-loop.md) and its [pinned source audit](../sources/single-loop-research-2026-12-09.md). The kit is an unmaintained reference.
+
+The December 8 [harness-simplification article](https://claude.dev/blog/unhobbling-agent-harnesses/) recommends testing removal of obsolete prompts and mandatory delegation. It retains completion checks, approvals, and boundary-enforcing tools. Do not turn its illustrative cost results into expected savings for your application. **Evidence:** `single-loop-refactoring`, `harness-simplification`.
+
 Use the [skill templates](examples-and-templates.md#skills-and-references) and [tool examples](examples-and-templates.md#tools-and-protocols). Review the beta commands and credential exposure in self-hosted sandbox samples before deployment.
 
 ## Microsoft

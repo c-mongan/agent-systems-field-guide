@@ -2,7 +2,7 @@
 
 Choose one example for a stated requirement. Do not copy a whole multi-agent application to learn one tool call.
 
-All links and revisions in this catalogue were checked on **2026-12-09**. Researchers read the named files or directories. They did not install or run the applications. A pinned link preserves the inspected source. It does not guarantee that the current package or service still accepts it.
+All links and revisions in this catalogue were checked on **2026-12-09**. Researchers read the named files or directories. The single-loop support example below also ran offline. Other applications were not installed or run. A pinned link preserves the inspected source. It does not guarantee that the current package or service still accepts it.
 
 The [source audit](../sources/vendor-refresh-2026-12-09.md) records related documentation and limits. Read each repository's license and setup instructions before reuse. Official ownership is not a production security review.
 
@@ -15,6 +15,23 @@ The [source audit](../sources/vendor-refresh-2026-12-09.md) records related docu
 | [OpenAI Agents JavaScript](https://github.com/openai/openai-agents-js/tree/f45a86364826d900910b859f7c2c489741190ecf/examples/agent-patterns) | Deterministic flows, routing, and agents as tools | Compare a fixed flow with model-selected transfer | Check supported Node versions and package versions. Approval examples are not authenticated hosted services. |
 
 Google's former `adk-samples` repository now resolves to [ADK Recipes](https://github.com/google/adk-recipes). The former [Agent Starter Pack](https://github.com/GoogleCloudPlatform/agent-starter-pack/tree/0db0669e17a61c4581075fd0a258b8b8153ac812) says its final release is unmaintained. Use [Google Agents CLI](https://github.com/google/agents-cli) for a new scaffold after reviewing its current setup.
+
+## Simplify an existing agent system
+
+Start with [Refactor toward one loop](decomposition/single-loop.md), not a new framework. These Anthropic sources cover migration and the alternatives worth keeping.
+
+| Pinned official source | Use it for | Important limit |
+|---|---|---|
+| [Single-agent-loop kit](https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d) | Audit, baseline, merge, fold, bounded worker tools, and upkeep | Unmaintained Apache-2.0 reference. Follow the [RUNBOOK](https://github.com/anthropics/single-agent-loop-kit/blob/c43796287b83bec847db923f07131d1cc8de750d/examples/support-desk/RUNBOOK.md). Both nineteen-case offline smoke entry points ran here. No provider evaluation was run. |
+| [Minimal API loop](https://github.com/anthropics/claude-quickstarts/blob/4a4224bdf0e9cfb3332167b69c90457403813625/agents/agent.py) and [setup](https://github.com/anthropics/claude-quickstarts/blob/4a4224bdf0e9cfb3332167b69c90457403813625/agents/README.md) | Read the model, tool-result, and history loop without an SDK abstraction | MIT educational source, not an SDK. The inspected loop has no finite turn limit. Add budgets and write controls. The README's `ThinkTool` example is not current advice to add a reasoning tool. |
+| [Basic workflows](https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/basic_workflows.ipynb) | Contrast chaining, independent parallel calls, and routing | MIT teaching notebook. Use code for exact formatting and arithmetic. Outcome evaluation must survive route removal. |
+| [Orchestrator-workers](https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/orchestrator_workers.ipynb) | Study dynamically chosen subtasks when separate work is justified | Despite the parallel class description, the inspected `process()` runs workers serially. It is not evidence of parallel speedup. |
+| [Evaluator-optimizer](https://github.com/anthropics/claude-cookbooks/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/evaluator_optimizer.ipynb) | Compare separate feedback with a single-loop completion check | The teaching loop uses `while True` without a retry limit. Add a stopping budget and an external acceptance check. |
+| [SDK research demo](https://github.com/anthropics/claude-agent-sdk-demos/tree/826b268506a5f3707623c9e6140b200befcbebae/research-agent) | Inspect bounded researchers, saved files, and parent-child trace attribution | Local-development demo, not a deployment template. Inspected `agent.py` uses `bypassPermissions`. Do not copy that setting into a privileged service. README and code use different hook syntax. Check current SDK docs. |
+
+Use the [companion folding article](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop) for the architectural decision. Use [current harness-simplification guidance](https://claude.dev/blog/unhobbling-agent-harnesses/) to review obsolete instructions. Keep approvals and executable permission checks.
+
+The [read-scope audit](../sources/single-loop-research-2026-12-09.md) records revisions, limits, and what ran. Notebook output cells were not reviewed. Do not copy model-specific reasoning instructions without checking current prompting guidance.
 
 ## Workflows and handoffs
 
@@ -87,4 +104,4 @@ This command makes public HTTP GET requests. It follows redirects and records fa
 
 The [saved report](../sources/reference-link-checks.json) records the observed status, final URL, check time, and referring pages. The inventory includes bare URLs and Markdown links outside fenced code, plus the diagram asset manifest. Without `--refresh`, the command checks saved results against the current inventory without using the network.
 
-The audit includes older source-ledger links and diagram asset URLs. An inherited OWASP page returned HTTP 403 on earlier attempts, then HTTP 200 on the final check. The saved report records that final observation. All 149 inventoried URLs resolved. Availability can change without a source edit.
+The audit includes older source-ledger links and diagram asset URLs. An inherited OWASP page returned HTTP 403 on earlier attempts, then HTTP 200. The saved report records the latest observation and current inventory. Availability can change without a source edit.
