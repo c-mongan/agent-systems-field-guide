@@ -155,5 +155,29 @@
       "microsoft-skills-workflows"
     ],
     "statement": "Large shared skill libraries can be filtered, deduplicated, and cached before exposure to a requesting agent."
+  },
+  {
+    "class": "official",
+    "id": "delivery-lifecycle",
+    "sources": ["anthropic-delivery-2026"],
+    "statement": "Anthropic's five-phase, thirteen-step delivery method separates use-case fit and readiness, discovery and design, prototype and evaluation, production shadow, sign-off, rollout, and maintenance."
+  },
+  {
+    "class": "official",
+    "id": "tool-contracts",
+    "sources": ["anthropic-tool-design", "anthropic-delivery-2026"],
+    "statement": "Design tools around tasks, make inputs and errors unambiguous, evaluate realistic use, and agree read/write entitlements and human checkpoints before production testing."
+  },
+  {
+    "class": "official",
+    "id": "agent-eval-design",
+    "sources": ["anthropic-agent-evals", "anthropic-delivery-2026"],
+    "statement": "Use versioned representative cases, outcome-based graders, held-out checks, trace inspection, and explicit treatment of corrected ground truth when comparing agent changes."
+  },
+  {
+    "class": "heuristic",
+    "id": "verification-integrity",
+    "sources": ["anthropic-verification-2026"],
+    "statement": "Keep protected acceptance checks outside a candidate's unilateral control and review changes to verifiers rather than accepting a passing result alone."
   }
 ]

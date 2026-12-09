@@ -278,7 +278,13 @@ def validate_ci(root: Path) -> list[Finding]:
 
 def validate_examples(root: Path) -> list[Finding]:
     findings: list[Finding] = []
-    for name in ("incident-response", "code-migration", "security-review", "release-engineering"):
+    for name in (
+        "incident-response",
+        "code-migration",
+        "security-review",
+        "release-engineering",
+        "support-resolution",
+    ):
         directory = root / "examples" / name
         for required in ("README.md", "run.py", "fixtures/input.json", "expected/output.json"):
             if not (directory / required).exists():

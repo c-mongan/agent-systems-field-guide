@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Added a guided idea-to-operations entry point, portable delivery skill, and reusable design and release packet.
+- Added an auditable full-article link inventory and official-source comparisons for five agent frameworks.
+- Added a deterministic support-resolution workflow with approval binding, shadow mode, replay protection, call budgets, and uncertain-write handling.
+- Connected the existing incident example to discovery, evaluation, and operational gates.
+- Added editable, generated draw.io lifecycle and authority diagrams with inspected PNG previews.
+- Extended fail-closed verification to the new example and diagram sources.
+
 ## 0.4.0 — 2026-08-24
 
 - Replaced empty lab, pattern, anti-pattern, eval, and example placeholders with executable content.

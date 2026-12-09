@@ -1,0 +1,80 @@
+{
+  "case_id": "support-refund-001",
+  "limits": [
+    "no model or external provider executed",
+    "approval identity is a trusted fixture, not an authentication implementation",
+    "ledger is in memory; no concurrency or crash-durability claim",
+    "refund eligibility and source freshness require real authoritative systems"
+  ],
+  "proof": "deterministic offline control-flow simulation",
+  "results": [
+    {
+      "case": "shadow",
+      "provider_calls": 0,
+      "reason": "validated proposal; no write attempted",
+      "receipt": null,
+      "status": "shadow"
+    },
+    {
+      "case": "missing-approval",
+      "provider_calls": 0,
+      "reason": "approval required",
+      "receipt": null,
+      "status": "blocked"
+    },
+    {
+      "case": "approved",
+      "provider_calls": 1,
+      "reason": "provider confirmed write",
+      "receipt": "refund-1",
+      "status": "completed"
+    },
+    {
+      "case": "replay",
+      "provider_calls": 1,
+      "reason": "provider confirmed write",
+      "receipt": "refund-1",
+      "status": "completed"
+    },
+    {
+      "case": "changed-payload",
+      "provider_calls": 1,
+      "reason": "idempotency key conflicts with an earlier payload",
+      "receipt": null,
+      "status": "blocked"
+    },
+    {
+      "case": "stale-snapshot",
+      "provider_calls": 1,
+      "reason": "stale snapshot or policy",
+      "receipt": null,
+      "status": "blocked"
+    },
+    {
+      "case": "acknowledgement-lost",
+      "provider_calls": 2,
+      "reason": "write outcome unknown: TimeoutError",
+      "receipt": null,
+      "status": "reconcile"
+    },
+    {
+      "case": "uncertain-replay",
+      "provider_calls": 2,
+      "reason": "write outcome unknown: TimeoutError",
+      "receipt": null,
+      "status": "reconcile"
+    },
+    {
+      "case": "budget-exhausted",
+      "provider_calls": 2,
+      "reason": "tool call budget exhausted",
+      "receipt": null,
+      "status": "blocked"
+    }
+  ],
+  "simulated_write_attempts": [
+    "ticket-demo-refund-1",
+    "uncertain"
+  ],
+  "snapshot_version": "account-v4"
+}

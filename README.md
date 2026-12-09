@@ -8,6 +8,18 @@ A vendor-neutral, executable guide for deciding when to use instructions, skills
 
 The repo combines plain-English architecture guidance with frozen labs, runnable examples, live harness adapters, source-backed claims, and fail-closed verification.
 
+## Start with your idea
+
+Read [Build an agent system](docs/start-here.md) for a guided path through discovery, architecture, tool and authority contracts, evaluation, shadow testing, rollout, and operations.
+
+Point a coding agent at that entry page and the portable [agent-delivery skill](.agents/skills/agent-delivery/SKILL.md). Use the [design packet](docs/delivery/design-packet.md) to record requirements, decisions, acceptance criteria, and named release ownership.
+
+The [support resolution walkthrough](examples/support-resolution/README.md) implements a bounded proposal, approval, and dispatch path. The [incident delivery walkthrough](docs/delivery/incident-walkthrough.md) shows when to remain read-only. Compare [five frameworks against operational requirements](docs/frameworks.md), not popularity.
+
+![Agent delivery lifecycle](diagrams/delivery-lifecycle.png)
+
+Both delivery diagrams have [editable draw.io source and render-review notes](diagrams/delivery-notes.md). The [research coverage index](sources/research-index.md) records complete reads, partial reads, redirects, and source limits.
+
 ## The doctrine
 
 ```text
@@ -94,6 +106,7 @@ The examples are not weather demos or one-call wrappers.
 - [Large code migration](examples/code-migration/README.md) — separate safe codemods from semantic rewrites and rollout risk.
 - [Authentication security review](examples/security-review/README.md) — run exact policy checks before open-ended security judgment.
 - [Release engineering](examples/release-engineering/README.md) — calculate dependency propagation and publish order, then hand side effects to a workflow.
+- [Support resolution](examples/support-resolution/README.md) — validate an untrusted proposal, bind approval, enforce shadow and budgets, and stop uncertain writes for reconciliation.
 
 Each example has a frozen input, deterministic script, expected output, and a clear boundary between code and agent judgment.
 
@@ -105,8 +118,8 @@ patterns/      recommended architecture patterns
 anti-patterns/ failure modes and repair guidance
 labs/          six frozen before/after structural experiments
 evals/         provider-neutral trace schema and paired comparison
-examples/      four runnable real-world examples
-diagrams/      deterministic accessible SVGs
+examples/      five runnable real-world examples
+diagrams/      deterministic SVGs and editable draw.io delivery diagrams
 sources/       dated source and claim ledger
 src/           CLI, validators, adapters, labs and exporters
 tests/         unit, integration and drift tests
@@ -177,16 +190,19 @@ The dated [evidence ledger](sources/README.md) covers Agent Skills, Anthropic, O
 
 ## Read next
 
-1. [Quick reference](docs/quick-reference.md)
-2. [Mental model](docs/mental-model.md)
-3. [Primitive guide](docs/primitives/index.md)
-4. [Decomposition method](docs/decomposition/index.md)
-5. [Evaluation method](docs/evaluation/index.md)
-6. [Vendor matrix](docs/vendor-matrix.md)
-7. [Limits](docs/limits.md)
+1. [Build an agent system](docs/start-here.md)
+2. [Quick reference](docs/quick-reference.md)
+3. [Mental model](docs/mental-model.md)
+4. [Primitive guide](docs/primitives/index.md)
+5. [Decomposition method](docs/decomposition/index.md)
+6. [Evaluation method](docs/evaluation/index.md)
+7. [Vendor matrix](docs/vendor-matrix.md)
+8. [Limits](docs/limits.md)
 
 ## Status
 
 Version `0.4.0` contains a complete structural proof suite and publication-ready field-guide content. The verification report records the checks actually executed for this release. Live model results remain intentionally separate.
+
+The delivery extension adds a source-backed operating method, reusable artifacts, a controlled-write simulation, and official framework comparisons. It does not claim that a real agent or payment integration has been deployed.
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

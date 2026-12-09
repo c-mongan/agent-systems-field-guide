@@ -327,6 +327,7 @@ def render(exporter: str, source: Path) -> None:
             capture_output=True,
             text=True,
             check=False,
+            timeout=60,
         )
         if result.returncode or not rendered.is_file() or rendered.stat().st_size == 0:
             raise RuntimeError(f"draw.io did not export {png.name}:\n{result.stdout}{result.stderr}")
@@ -355,7 +356,7 @@ def main() -> int:
             if exporter:
                 try:
                     render(exporter, source)
-                except (OSError, RuntimeError) as error:
+                except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
                     parser.exit(1, f"{error}\n")
     if stale:
         parser.exit(1, "Stale draw.io source:\n" + "\n".join(stale) + "\n")

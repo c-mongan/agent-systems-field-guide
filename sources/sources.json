@@ -206,5 +206,37 @@
     "title": "About agent skills",
     "type": "official-docs",
     "url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills"
+  },
+  {
+    "id": "anthropic-delivery-2026",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "How Anthropic's engineers turn ideas into AI agents",
+    "type": "official-guide",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+  },
+  {
+    "id": "anthropic-tool-design",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Writing effective tools for agents",
+    "type": "official-guide",
+    "url": "https://www.anthropic.com/research/writing-tools-for-agents"
+  },
+  {
+    "id": "anthropic-agent-evals",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Demystifying evals for AI agents",
+    "type": "official-guide",
+    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+  },
+  {
+    "id": "anthropic-verification-2026",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "How the Claude Code team thinks about verification",
+    "type": "official-guide",
+    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
   }
 ]

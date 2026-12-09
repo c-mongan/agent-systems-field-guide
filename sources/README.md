@@ -2,6 +2,8 @@
 
 The guide separates sourced facts from local advice.
 
+The December delivery upgrade has an [auditable research index](research-index.md), a [primary article and linked-source inventory](article-research.md), and a [framework source audit](framework-research.md). These record actual read scope and limitations. The older catalogue below remains dated separately.
+
 | Label | Meaning |
 |---|---|
 | **Official** | A first-party product document, guide, workshop, or reference implementation states the point. |
@@ -63,6 +65,10 @@ The guide separates sourced facts from local advice.
 | `skill-v-workflow` | official | Use a skill when the model should decide how; use a workflow when order, checkpoints, side effects, or approvals must be controlled. | `microsoft-skills-workflows` |
 | `start-single-agent` | official | Start with one capable agent and add more agents only when complexity or tool overlap causes measured failures. | `openai-practical-agents`, `anthropic-decomposition-workshop` |
 | `subagent-isolation` | official | Subagents are useful for isolated context, specialist tools, or independent parallel work. | `anthropic-subagents`, `github-custom-agents` |
+| `delivery-lifecycle` | official | Five phases and thirteen steps distinguish fit/readiness, discovery/design, build/eval/shadow, sign-off, and sustain. | `anthropic-delivery-2026` |
+| `tool-contracts` | official | Task-shaped tools need clear inputs, actionable errors, realistic evaluation, and explicit read/write entitlements. | `anthropic-tool-design`, `anthropic-delivery-2026` |
+| `agent-eval-design` | official | Version representative cases, inspect traces, hold out cases, and account for corrected ground truth. | `anthropic-agent-evals`, `anthropic-delivery-2026` |
+| `verification-integrity` | heuristic | Protect acceptance checks from candidate changes and review verifier changes separately. | `anthropic-verification-2026` |
 
 ## How to audit a claim
 
