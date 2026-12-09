@@ -79,7 +79,7 @@ Do not hide partial results. An empty result must be distinguishable from a fail
 
 ## Batch repeated operations
 
-A common agent smell is a long sequence of similar calls:
+A long sequence of similar calls can indicate missing batch support:
 
 ```text
 fetch item 1
@@ -104,5 +104,7 @@ Compare:
 - missing or over-truncated evidence.
 
 The repository examples show this split in production incident correlation, code migration, security review, and release ordering.
+
+Use the [official tool examples](../examples-and-templates.md#tools-and-protocols) to inspect schemas and error handling. A schema checks data shape. It does not prove that an action is authorized.
 
 **Evidence:** `scripts-for-determinism`, `progressive-disclosure`

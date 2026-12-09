@@ -1,4 +1,4 @@
-# Harness adapters
+# Command-line agent adapters
 
 The repository includes provider-neutral interfaces and bounded adapters for:
 
@@ -7,7 +7,7 @@ The repository includes provider-neutral interfaces and bounded adapters for:
 - Gemini CLI;
 - frozen replay fixtures.
 
-The adapters serve two different purposes.
+An adapter translates this repository's run request into a provider command and parses its output. It does not implement a provider SDK.
 
 ## Command rendering
 
@@ -52,6 +52,8 @@ The included command builders prefer bounded modes:
 - Gemini: headless JSON output and explicit model support.
 
 These defaults reduce hidden state. They do not guarantee full isolation. Each harness can still have version-specific behaviour, credentials, environment variables, or workspace access.
+
+Use the [glossary](../glossary.md) for runtime terms. For application SDKs rather than command-line tools, use the [framework guide](../frameworks.md) and [official examples](../examples-and-templates.md).
 
 ## Why no Copilot live adapter?
 

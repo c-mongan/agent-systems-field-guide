@@ -1,8 +1,8 @@
 # MCP
 
-Model Context Protocol (MCP) is a protocol boundary for external tools and context sources.
+Model Context Protocol (MCP) gives clients a shared way to access tools and context sources.
 
-Use it when the capability benefits from a reusable client-server contract. Do not use it only because “agent tools should be MCP.”
+Use MCP when several clients need a shared server contract. Do not add a server for a function call that works locally.
 
 ## MCP earns its cost when
 
@@ -44,7 +44,7 @@ Use a local script or library when:
 
 Use MCP when the capability is shared, remote, separately secured, or independently operated.
 
-## Keep the tool surface narrow
+## Expose a small, clear tool set
 
 An MCP server should expose meaningful capability boundaries, not every internal function.
 
@@ -73,6 +73,8 @@ For every server, document:
 
 Treat server output as untrusted external data unless the source and contract justify more trust.
 
+A2A, or Agent2Agent, connects separate agent services. It is not a replacement name for MCP. See the [dated protocol guidance](../vendor-research.md) before choosing either.
+
 ## Measure the boundary
 
 Track:
@@ -85,5 +87,7 @@ Track:
 - authentication failures;
 - duplicate or unsafe side effects;
 - operational burden compared with a local alternative.
+
+Start with the [official MCP SDK and reference servers](../examples-and-templates.md#tools-and-protocols). A reference server is not a production security review.
 
 **Evidence:** `mcp-boundary`, `skill-security-review`

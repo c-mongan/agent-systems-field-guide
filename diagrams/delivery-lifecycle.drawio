@@ -223,7 +223,7 @@
         <mxCell id="decision-revise" value="Revert and revise the candidate" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="418" y="228" width="225" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="operate-to-rollback" edge="1" parent="1" source="operate" target="rollback" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#963D3D;endArrow=block;endFill=1;endSize=7;">
+        <mxCell id="operate-to-rollback" edge="1" parent="1" source="operate" target="rollback" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#963D3D;endArrow=block;endFill=1;endSize=7;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="rollout-to-rollback" edge="1" parent="1" source="rollout" target="rollback" style="noEdgeStyle=1;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.32;entryY=1;entryPerimeter=0;strokeWidth=2;strokeColor=#963D3D;endArrow=block;endFill=1;endSize=7;dashed=1;">
@@ -251,7 +251,7 @@
         <mxCell id="footer-rule" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
           <mxGeometry x="28" y="516" width="738" height="1" as="geometry" />
         </mxCell>
-        <mxCell id="footer" value="Field-guide workflow  /  Solid: advance if the gate passes. Dashed: revise or recover." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="footer" value="Field-guide workflow  /  Advance only after evidence passes. Red paths revise or recover." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="28" y="523" width="738" height="24" as="geometry" />
         </mxCell>
       </root>

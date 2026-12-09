@@ -8,6 +8,8 @@ evidence:
 
 Use one coordinator and a small number of workers with explicit goals and evidence contracts.
 
+An orchestrator is the coordinator. An evidence contract states which result, source IDs, and unknowns a worker must return.
+
 ## Orchestrator owns
 
 - task decomposition;
@@ -47,5 +49,7 @@ Coordinator synthesis
 ## Proof
 
 Compare against the one-agent baseline. Track wall-clock time, total tokens, duplicated calls, contradictory outputs, and final task success.
+
+Inspect the [official coordination examples](../docs/examples-and-templates.md#workflows-and-handoffs). Keep tools and permissions separate from role names.
 
 **Evidence:** `subagent-isolation`, `start-single-agent`

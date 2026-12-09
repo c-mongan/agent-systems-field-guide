@@ -2,6 +2,8 @@
 
 A workflow controls required order, state, checkpointing, retry, approval, and side effects.
 
+A checkpoint saves progress. A side effect changes an external system. See the [glossary](../glossary.md) for recovery terms.
+
 A workflow answers: **what must happen, in what order, and what state is safe to resume from?**
 
 A skill answers: **how should an expert perform this flexible task?**
@@ -79,6 +81,8 @@ Use:
 - compensating actions;
 - manual review for ambiguous outcomes.
 
+A read-before-write check is not sufficient when two workers can write at once. Use an atomic reservation or a provider-enforced idempotency key.
+
 ## Avoid over-specifying reasoning
 
 The workflow should control the path without turning every expert decision into fixed code. Use a skill inside a step when the correct method depends on evidence.
@@ -95,5 +99,7 @@ Track:
 - manual intervention;
 - rollback success;
 - end-to-end task quality.
+
+Compare the [official workflow and handoff examples](../examples-and-templates.md#workflows-and-handoffs). Test their behavior after a process stops during a write.
 
 **Evidence:** `skill-v-workflow`, `microsoft-agent-evaluation`

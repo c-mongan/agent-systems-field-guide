@@ -2,6 +2,8 @@
 
 A large context window is capacity, not a reason to load everything.
 
+Context is the information available to the model for its next decision. A token is a unit of model input or output.
+
 ![Context budget](../../diagrams/context-budget.svg)
 
 ## Track four layers
@@ -13,7 +15,7 @@ For each task, record:
 3. **Conditional evidence:** references, retrieved documents, and tool results.
 4. **Useful context:** the subset that materially supports the final decision.
 
-The gap between loaded and useful context is waste.
+Measure how much loaded context the task actually needs.
 
 ## Useful metrics
 
@@ -37,7 +39,7 @@ A custom agent starts with every assigned skill injected in full. This can be va
 
 ### Reference hoarding
 
-The skill reads all manuals “just in case.” Fix the read conditions and measure missed versus unnecessary reads.
+The skill reads all manuals before it knows which ones apply. Write exact read conditions. Measure both missed reads and unnecessary reads.
 
 ### Raw tool dumps
 
@@ -65,5 +67,7 @@ A long session keeps stale hypotheses and old logs after the task has changed. U
 ## The goal
 
 The goal is not the smallest token count. It is the smallest context that preserves task success, safety, and auditability.
+
+Use the [Agent Skills examples](../examples-and-templates.md#skills-and-references) to inspect on-demand loading. Check actual loading behavior in your chosen runtime.
 
 **Evidence:** `progressive-disclosure`, `copilot-eager-skills`, `scripts-for-determinism`

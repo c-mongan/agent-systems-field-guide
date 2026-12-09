@@ -6,7 +6,7 @@ evidence:
 ---
 # Frozen eval gate
 
-Accept architecture complexity only after a fair baseline-versus-candidate comparison.
+Accept an added component only after a fair comparison with the current or simpler system.
 
 ## Freeze
 
@@ -39,5 +39,7 @@ All six labs store baseline, candidate, cases, results, and SHA-256 manifests. C
 ## Proof
 
 The gate itself should fail closed when cases are missing, IDs differ, validators are unavailable, or committed results no longer match generation code.
+
+Compare the [official evaluation tools](../docs/examples-and-templates.md#evaluation-and-observation). A model grader's threshold needs calibration against reviewed human labels.
 
 **Evidence:** `skill-lift-eval`, `blind-comparison`, `microsoft-agent-evaluation`

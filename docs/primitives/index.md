@@ -4,6 +4,8 @@
 
 A primitive is a basic architecture building block. Pick one based on the problem it owns, not based on what a vendor calls it.
 
+The [glossary](../glossary.md) defines technical terms. Each topic links to relevant [official code examples](../examples-and-templates.md).
+
 | Primitive | Owns | Does not own |
 |---|---|---|
 | [Instructions](instructions.md) | rules needed on most tasks | specialist procedures |
@@ -27,7 +29,7 @@ Skill
   └─ returns evidence to a workflow step
 ```
 
-The question is not “which single primitive wins?” The question is “which primitive should own each responsibility?”
+Assign each responsibility to a component. You do not need to choose one component type for the whole system.
 
 ## Three boundary checks
 

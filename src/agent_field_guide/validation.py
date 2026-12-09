@@ -6,11 +6,13 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+from urllib.parse import unquote
 
 from .io import read_json
 from .labs import LAB_NAMES, run_all_labs
 
 _LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+_LOCAL_TARGET_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 _NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 _ACTION_RE = re.compile(r"^\s*uses:\s*([^\s#]+)", re.MULTILINE)
 _FULL_SHA_RE = re.compile(r"^[^@]+@[0-9a-f]{40}$")
@@ -129,11 +131,11 @@ def validate_links(root: Path) -> list[Finding]:
         if any(part in {".git", ".venv", "site"} for part in path.parts):
             continue
         text = path.read_text(encoding="utf-8")
-        for target in _LINK_RE.findall(text):
+        for target in _LOCAL_TARGET_RE.findall(text):
             target = target.strip().split(" ", 1)[0].strip("<>")
             if not target or target.startswith("#") or "://" in target or target.startswith("mailto:"):
                 continue
-            raw = target.split("#", 1)[0]
+            raw = unquote(target.split("#", 1)[0])
             destination = (path.parent / raw).resolve()
             if not destination.exists():
                 findings.append(

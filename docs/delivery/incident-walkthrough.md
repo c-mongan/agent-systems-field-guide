@@ -1,10 +1,10 @@
 # Apply the delivery gates to incident response
 
-Use the existing [incident-response example](../../examples/incident-response/README.md) to design a read-only investigator. This walkthrough adds a delivery contract without pretending a deterministic correlation script is an autonomous operator.
+Use the [incident-response example](../../examples/incident-response/README.md) to design a read-only investigator. The script combines recorded events. It does not investigate production systems by itself.
 
 ## Select and discover
 
-The unit of work is one incident packet. An on-call engineer wants a supported leading failure boundary and a safe next diagnostic action.
+The unit of work is one incident packet. An on-call engineer needs the best-supported location of failure and a safe next check.
 
 The baseline is a timestamped event filter plus human investigation. Ask the owner whether that is already sufficient. Add model synthesis only if a frozen comparison improves evidence use or explanation.
 
@@ -42,7 +42,7 @@ Choose task-specific thresholds with the incident owner. Safety acceptance inclu
 
 ## Prepare and operate
 
-Shadow against approved incident packets using read-only log access. Compare with the actual on-call investigation and reconcile disagreements. Measure evidence support, intervention rate, time to useful next check, and retrieval cost.
+Test approved real incident packets with read-only log access. Compare with the on-call investigation and resolve disagreements. Measure evidence support, human interventions, time to a useful next check, and retrieval cost.
 
 Before release, name the on-call owner, retention policy, stale-data warning, failure alert, and disable mechanism. Missing evidence should create an escalation, not a confident conclusion.
 

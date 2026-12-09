@@ -8,6 +8,8 @@ evidence:
 
 Use normal code for exact data work and let the model reason over the compact result.
 
+Deterministic means that the same inputs and settings produce the same result.
+
 ## Pattern
 
 ```text
@@ -46,5 +48,7 @@ The [release example](../examples/release-engineering/README.md) calculates vers
 ## Proof
 
 Compare model-only and deterministic-core variants. Track task success, tool calls, input tokens, latency, and calculation errors.
+
+Use the [scripted-model testing example](../docs/examples-and-templates.md#evaluation-and-observation) to test control code without a live model. Keep model-quality evaluation separate.
 
 **Evidence:** `scripts-for-determinism`

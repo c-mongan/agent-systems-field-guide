@@ -2,13 +2,15 @@
 
 Use this guide with a person who owns a real workflow. Finish each gate before increasing the agent's authority.
 
+Use the [glossary](glossary.md) for terms such as checkpoint, idempotency, and shadow mode. A gate is a review that requires evidence before work proceeds.
+
 **Status:** this is a design and delivery method, not a production certification. The offline examples demonstrate control logic. They do not measure model quality.
 
 ## Give a coding agent this task
 
 > Read `AGENTS.md`, then `docs/start-here.md`. Help me turn my idea into the smallest useful system. Ask for the missing workflow, examples, constraints, and owner before choosing a framework. Use `.agents/skills/agent-delivery/SKILL.md` as your procedure. Produce the design packet, implement one bounded path, and run its acceptance checks. Keep unknowns visible. Do not execute live writes, install integrations, or deploy without my authorization.
 
-The [delivery skill](../.agents/skills/agent-delivery/SKILL.md) contains the procedure. It complements the existing [architecture review skill](../.agents/skills/architecture-review/SKILL.md), which decides whether an observed failure needs another boundary.
+The [delivery skill](../.agents/skills/agent-delivery/SKILL.md) contains the procedure. The [architecture review skill](../.agents/skills/architecture-review/SKILL.md) helps decide whether a measured failure needs a separate component.
 
 ## Choose your starting point
 
@@ -20,7 +22,7 @@ The [delivery skill](../.agents/skills/agent-delivery/SKILL.md) contains the pro
 | An agent about to affect real people or systems | [Operations](delivery/operations.md) | Shadow evidence, named sign-off, rollout, and rollback |
 | A system that has become complicated | [Decomposition method](decomposition/index.md) | The cheapest change that fixes an observed failure |
 
-Use the [design packet](delivery/design-packet.md) throughout. Copy it into your own project. Do not fill missing facts with plausible prose.
+Use the [design packet](delivery/design-packet.md) throughout. Copy it into your project. Mark missing facts as unknown.
 
 ## Deliver in gates
 
@@ -46,7 +48,9 @@ The [source map](../sources/article-research.md#1-primary-article-coverage-verdi
 2. Compare the [incident response example](../examples/incident-response/README.md). Correlation can support an investigation without granting remediation authority. Its [delivery walkthrough](delivery/incident-walkthrough.md) shows how the gates apply when the correct action is escalation.
 3. Use the existing [frozen labs](../labs/README.md) to test whether a skill, reference, tool boundary, or subagent earns its cost.
 
-Consult the [official-source framework comparison](frameworks.md) only after control and state requirements are known. A framework is not required for either offline example.
+Use the [framework comparison](frameworks.md) after you know the control and state requirements. Neither offline example requires a framework.
+
+For a live integration, choose one [official example](examples-and-templates.md). Check the [dated vendor guidance](vendor-research.md) before copying version-sensitive APIs. Do not install every framework to complete this guide.
 
 ## Know what has been proved
 

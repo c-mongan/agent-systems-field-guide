@@ -23,11 +23,13 @@ Use synthetic or redacted cases until access and retention are approved. Retriev
 | Inputs vary, but a human owns the decision | Drafting assistant | Measured benefit justifies delegated decisions within explicit limits |
 | Open-ended work needs tools and feedback | One bounded tool-using agent | Evaluation shows this beats simpler alternatives within risk and cost limits |
 
-**Heuristic:** an agent-shaped task is not necessarily ready to build. Missing ground truth, inaccessible data, or unresolved policy can block a useful prototype.
+**Heuristic:** a task can suit an agent but still be unready to build. You may lack accepted answers, data access, or a clear policy.
 
 ## Write the task brief
 
 Complete the first section of the [design packet](design-packet.md). Record the baseline with its measurement method. If no baseline exists, schedule observation rather than inventing a percentage improvement.
+
+A baseline is the current or simpler process used for comparison. An accepted answer is often called *ground truth*. Keep a record of corrections to those answers.
 
 Specify the unit of work. "Resolve one ticket against one account snapshot" is testable. "Improve customer service" is not.
 
@@ -42,5 +44,7 @@ Choose one outcome:
 - **Stop:** the simpler solution is sufficient, the value does not justify the risk, or the task cannot be evaluated.
 
 Do not treat pressure to demonstrate an agent as evidence that an agent is needed.
+
+Read the [official one-agent starting points](../examples-and-templates.md#start-with-one-agent) after writing the task brief. Use the vendor examples to test a specific requirement, not to choose the requirement.
 
 **Evidence:** `delivery-lifecycle`, `start-single-agent`

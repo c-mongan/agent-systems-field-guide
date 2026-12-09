@@ -2,6 +2,8 @@
 
 Audit trail for [docs/frameworks.md](../docs/frameworks.md). Access date: 2026-12-09. Evidence IDs match that page. Classification: official, heuristic, measure. Scope: full, partial, or inaccessible.
 
+This records the original five-SDK review. The later same-day [vendor refresh](vendor-refresh-2026-12-09.md) adds Google ADK, hosting platforms, protocol revisions, and new version warnings. It does not retroactively broaden the read scopes below.
+
 ## Pinned revisions
 
 Heads were read with `git ls-remote` on 2026-12-09.

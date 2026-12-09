@@ -1,6 +1,6 @@
 # Specialist agents
 
-A specialist agent is a durable responsibility boundary with its own prompt, tools, permissions, model policy, and skills.
+A specialist agent has a recurring job and its own prompt, tools, permissions, model policy, and skills.
 
 It is more than a persona. It owns a distinct part of the system.
 
@@ -34,7 +34,7 @@ Tone and quality rules belong in instructions. Procedures belong in skills.
 
 Do not attach every skill to every specialist. Give each agent the smallest catalogue needed for its role.
 
-This matters because harnesses load skills differently. Some use on-demand discovery. Some configurations eagerly inject selected skills into a custom agent at startup. Measure the actual startup context in the target harness.
+Agent applications load skills differently. Some load a skill when needed. Others load selected skills in full at startup. Measure the context actually loaded by your chosen application.
 
 ## Design the routing boundary
 
@@ -69,5 +69,7 @@ Document:
 Start with one capable agent and scoped tools. Add a specialist when routing, permissions, context, or repeated domain work shows a real failure.
 
 Track task success, routing accuracy, context, cost, delegation failures, permission violations, and maintenance burden.
+
+Use the [coordination examples](../examples-and-templates.md#workflows-and-handoffs) only after defining separate responsibilities. Check vendor-specific settings in the [vendor matrix](../vendor-matrix.md).
 
 **Evidence:** `start-single-agent`, `subagent-isolation`, `copilot-eager-skills`

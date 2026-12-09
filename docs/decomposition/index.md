@@ -1,10 +1,12 @@
 # Decomposition method
 
-Do not ask, “How many skills are too many?” Ask, “Where is the measured failure?”
+Start by identifying the measured failure. Skill count alone does not explain a failure.
+
+Decomposition means splitting responsibilities between components. The [glossary](../glossary.md) defines related terms.
 
 ![Decomposition flow](../../diagrams/decomposition-flow.svg)
 
-## Step 1 — Observe the current system
+## Step 1. Observe the current system
 
 Capture representative traces before changing the architecture.
 
@@ -32,7 +34,7 @@ Weak:
 
 > The agent setup feels too large.
 
-## Step 2 — Identify the responsibility that is blurred
+## Step 2. Identify the unclear responsibility
 
 Map the failure to the smallest likely boundary.
 
@@ -47,9 +49,9 @@ Map the failure to the smallest likely boundary.
 | a large independent investigation pollutes the parent | test one subagent |
 | a durable domain needs separate tools or permissions | add a specialist agent |
 
-Do not jump directly from a large instruction file to a fleet of agents. Try the cheapest boundary first.
+Do not replace a large instruction file with many agents without a comparison. Test the smallest suitable change first.
 
-## Step 3 — Freeze the comparison
+## Step 3. Freeze the comparison
 
 Keep these fixed:
 
@@ -65,7 +67,7 @@ Keep these fixed:
 
 Change one architecture variable. For example, keep six skills and rewrite only their descriptions. That is the controlled change in [Lab 04](../../labs/04-overlapping-skills/README.md).
 
-## Step 4 — Measure quality and cost
+## Step 4. Measure quality and cost
 
 Use task-specific quality first. Then include:
 
@@ -84,7 +86,7 @@ Use task-specific quality first. Then include:
 
 A change can improve one metric and still be a bad trade. For example, ten parallel workers may reduce wall-clock time while tripling token cost and increasing contradictory outputs.
 
-## Step 5 — Keep or revert
+## Step 5. Keep or revert
 
 Keep the new boundary when it fixes the target failure without creating an unacceptable regression. Record the decision and the exact cases used.
 
@@ -119,5 +121,7 @@ The trigger starts an investigation. It does not decide the architecture.
 ## Use the scorecards
 
 The [decomposition scorecards](scorecards.md) turn the same method into short review questions for skills, references, scripts, workflows, and subagents.
+
+The [official workflow examples](../examples-and-templates.md#workflows-and-handoffs) show several ways to split work. Copy a pattern only when it addresses your recorded failure.
 
 **Evidence:** `start-single-agent`, `overlap-not-count`, `skill-size-guidance`, `skill-lift-eval`, `skill-v-workflow`

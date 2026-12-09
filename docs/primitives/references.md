@@ -2,7 +2,7 @@
 
 References hold specialist knowledge that only some skill runs need.
 
-They are usually Markdown files near `SKILL.md`, but the architecture idea is broader: load detailed knowledge only after the task has been narrowed enough to justify it.
+References are often Markdown files near `SKILL.md`. Load the detail after the task is narrow enough to show why it is needed.
 
 ## Good reference material
 
@@ -92,5 +92,7 @@ Track:
 - task success with and without the reference.
 
 Lab 03 compares a monolithic skill with a core procedure plus focused references: [mega skill](../../labs/03-mega-skill/README.md).
+
+The [skill examples](../examples-and-templates.md#skills-and-references) show reference directories. Do not copy their entire reference set into every task's context.
 
 **Evidence:** `progressive-disclosure`, `skill-size-guidance`

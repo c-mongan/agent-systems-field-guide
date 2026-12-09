@@ -834,7 +834,7 @@ def delivery_lifecycle(s: Sheet) -> None:
         bold=True,
         color=RED,
     )
-    s.edge("operate", "rollback", color=RED)
+    s.edge("operate", "rollback", color=RED, dashed=True)
     s.edge("rollout", "rollback", BOTTOM, (0.32, 1), (305, 467), (639, 467), color=RED, dashed=True)
     s.text("stop-condition", (382, 449, 220, 17), "Stop condition breached", size=13, bold=True, color=RED)
     s.edge("rollback", "signoff", (0.75, 1), BOTTOM, (712, 500), (123, 500), color=RED, dashed=True)
@@ -846,7 +846,7 @@ def delivery_lifecycle(s: Sheet) -> None:
         bold=True,
         color=RED,
     )
-    s.footer("Field-guide workflow  /  Solid: advance if the gate passes. Dashed: revise or recover.")
+    s.footer("Field-guide workflow  /  Advance only after evidence passes. Red paths revise or recover.")
 
 
 def support_authority(s: Sheet) -> None:

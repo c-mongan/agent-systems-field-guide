@@ -26,8 +26,8 @@ Only the licensed icons are embedded image cells.
 | Context budget | Guide heuristic. [Context budgeting](../docs/decomposition/context.md), including loaded versus useful context. |
 | Progressive disclosure | Specification `progressive-disclosure`. [Agent Skills specification](https://agentskills.io/specification#progressive-disclosure) and the [guide source catalogue](../sources/README.md). The incident example is illustrative. |
 | Routing proof | Deterministic measure. [Lab 04](../labs/04-overlapping-skills/README.md) and its [frozen output](../labs/04-overlapping-skills/results/comparison.json). Correct routes: 9/24 and 23/24. Ambiguous routes: 17/24 and 3/24. Not a live model benchmark. |
-| Delivery lifecycle | Official practice report `delivery-fde`: Abby Sticha, Anthropic, [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), 7 December 2026. Starting small also follows `delivery-effective-agents`, [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents). The guide adds the explicit keep/revert and rollback paths. |
-| Support authority | Local design and code `delivery-refund-contract`: [refund dispatcher](../src/agent_field_guide/delivery.py). The diagram does not describe a deployed system. |
+| Delivery lifecycle | Official practice report `delivery-lifecycle`: Abby Sticha, Anthropic, [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), 7 December 2026. Starting small also follows `start-single-agent`, [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents). The guide adds the explicit keep/revert and rollback paths. |
+| Support authority | Local heuristic design and tested code: [refund dispatcher](../src/agent_field_guide/delivery.py). The diagram does not describe a deployed system. |
 
 The refund dispatcher rejects operation-key conflicts and validates tenant,
 account, snapshot and policy versions, currency, amount limits, and evidence
@@ -107,3 +107,9 @@ the visual structures listed above. Passes 2 and 3 corrected overlaps,
 arrow endpoints, or labels only. Pass 4 traced all 53 arrows and re-exported
 without design changes. The extra refund pass kept all 12 of that sheet's
 routes unchanged.
+
+The host inspected all ten published PNGs after integration. A final
+correction marked the Operate-to-Roll-back arrow as a recovery path and
+changed the legend to identify recovery by red color. The short gap does
+not visibly distinguish dashes at A5 size. Rollback is not a normal next
+step. This did not change the twelve stages or their routes.

@@ -11,6 +11,6 @@ Use diagrams for a disputed boundary, state ownership, an approval path, or reco
 7. Change the source, regenerate, and inspect again. Keep source credits and an honest review record.
 8. Check diagram drift after implementation changes.
 
-If installed, use `drawio-pitch` for an initial proposal and `drawio-iterate` for refinement. Their review requirements apply when invoked. Do not install them globally or infer installation authorization from this checklist.
+If installed, use `drawio-pitch`, then `drawio-assets`, then `drawio-iterate`. Preserve the asset resolver's licenses, source URLs, and checksums. Record a native-shape fallback if resolution fails. Complete at least four rendered review passes for a substantial revision. Do not install these skills globally without authorization.
 
-In the complete field guide, `scripts/build_delivery_diagrams.py` regenerates the delivery diagrams. Its check mode verifies editable source drift. PNG appearance also depends on the draw.io renderer version.
+In the complete field guide, `agent-guide diagrams build --root .` rebuilds all ten sheets. It needs the pinned Draw.io renderer. `agent-guide diagrams check --root .` checks regenerated XML and saved render hashes without launching Draw.io. These hashes do not replace visual inspection. See `docs/delivery/diagrams.md` for the maintained procedure.

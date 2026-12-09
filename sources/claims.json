@@ -179,5 +179,29 @@
     "id": "verification-integrity",
     "sources": ["anthropic-verification-2026"],
     "statement": "Keep protected acceptance checks outside a candidate's unilateral control and review changes to verifiers rather than accepting a passing result alone."
+  },
+  {
+    "class": "official",
+    "id": "vendor-recovery-2026",
+    "sources": ["google-adk-resume-2026", "foundry-resilience-2026", "openai-approval-2026"],
+    "statement": "As checked on 2026-12-09, recovery and approval state do not by themselves guarantee exactly-once external actions; interrupted tools or handlers can run again."
+  },
+  {
+    "class": "official",
+    "id": "vendor-approval-2026",
+    "sources": ["google-adk-confirmation-2026", "openai-approval-2026"],
+    "statement": "As checked on 2026-12-09, confirmation needs backend compatibility and approvals need trusted storage, authenticated reviewers, exact-call binding, and replay handling."
+  },
+  {
+    "class": "official",
+    "id": "vendor-evaluation-2026",
+    "sources": ["openai-evals-2026", "anthropic-harness-design-2026"],
+    "statement": "As checked on 2026-12-09, evaluate intermediate decisions and final outcomes, calibrate graders, and measure each added coordination component rather than assuming it helps."
+  },
+  {
+    "class": "specification",
+    "id": "protocol-revisions-2026",
+    "sources": ["mcp-spec-2026-07-28", "a2a-spec-1"],
+    "statement": "On 2026-12-09 the reviewed protocol pages identified MCP revision 2026-07-28 and A2A release 1.0.0; protocol interoperability does not implement business authorization or durable workflow state."
   }
 ]

@@ -2,6 +2,8 @@
 
 These scorecards are structured review aids. They are not standards and they do not replace an eval.
 
+An eval is a scored test against stated expectations. These point values are local heuristics, not research-derived thresholds. Use the [glossary](../glossary.md) for other terms.
+
 ## Move instructions into a skill
 
 Add one point for each true statement:

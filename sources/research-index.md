@@ -1,6 +1,6 @@
 # Delivery upgrade research index
 
-Reviewed on 2026-12-09. This index covers the December delivery extension. Earlier source reviews retain their original dates.
+Reviewed on 2026-12-09. This index covers the delivery extension and the same-day diagram and vendor refresh. Earlier source reviews retain their original dates.
 
 ## What was read
 
@@ -9,12 +9,24 @@ Reviewed on 2026-12-09. This index covers the December delivery extension. Earli
 | Abby Sticha's December 7 article | [Article inventory](article-research.md) | Entire primary article, including additional resources and related cards |
 | Direct substantive links | [Per-source read scopes](article-research.md#3-per-source-coverage-and-what-each-supports) | Eleven distinct linked documents, with repeated URL aliases deduplicated |
 | Related cards | [Related inventory](article-research.md#2b-related-article-cards-at-the-foot-of-the-page-read-because-they-match-verification-security-operations) | Four relevant verification, migration, security, and chaos-testing articles |
-| Five frameworks | [Framework source audit](framework-research.md) | Official docs and revision-linked examples. Targeted partial reads, not whole documentation sites |
-| Aymen Furter's skills | [Provenance and read scope](article-research.md#4-aymenfurterskills-drawio--investigation) | README, draw.io pitch/iteration guidance, selected related skills and metadata. No installation |
+| Original five frameworks | [Framework source audit](framework-research.md) | Official docs and revision-linked examples. Google ADK is added in the refresh below. Targeted partial reads, not whole documentation sites |
+| Four-vendor refresh | [Dated primary-source audit](vendor-refresh-2026-12-09.md) | Google ADK and managed runtime, Anthropic research and SDK, Microsoft Agent Framework and Foundry, OpenAI SDK and Responses, MCP and A2A. Exact read limits recorded. |
+| Official example repositories | [Practical catalogue](../docs/examples-and-templates.md) | Pinned examples, setup needs, stale APIs, missing controls, and licensing cautions. Read, not executed. |
+| Aymen Furter's skills | [Workflow and source provenance](../docs/examples-and-templates.md#skills-and-references) | Complete local pitch, assets, iterate skill files at local-only revision. Public revision differs. No global installation. |
+| Ten diagram sheets | [Render and review record](../diagrams/delivery-notes.md), [asset credits](../diagrams/ASSETS.md) | Ten pitches, four rendered review passes each, an extra support correction, and host review of all final PNGs. Editable source and PNG/SVG renders are committed. |
+| Reference links | [HTTP check report](reference-link-checks.json) | Public GET status and redirects for URLs outside fenced code in the guide and source audits. No fragment or claim-support verification. |
 
 The eleven linked documents and four related cards are fifteen documents **in addition to the primary article**. Linked prose was followed to the end. The long develop-tests page has repeated language examples that were not all read line by line; its row records the exact limit. Figures and images were not inspected. A deeper sandboxing page was only partially read.
 
 Do not interpret this as an exhaustive recursive crawl. Managed Agents sub-pages, linked vendor studies, and unrelated navigation were not followed. The source audits name these boundaries.
+
+## Same-day refresh
+
+The [dated vendor guide](../docs/vendor-research.md) applies the new findings. It distinguishes model APIs, SDKs, hosted services, protocols, skills, and channel integration.
+
+Important version warnings include ADK confirmation/backend limits, repeated execution during recovery, Agent Builder retirement, Claude V2 session removal, and MCP revision changes. Preview and experimental features are labeled beside the claim.
+
+The source audit includes official visual references. Those research reads inspected SVG or Mermaid source, or page descriptions, not rendered screenshots. The separate diagram review record identifies actual rendered-image inspections.
 
 ## What changed because of the sources
 

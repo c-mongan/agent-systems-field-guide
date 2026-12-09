@@ -64,7 +64,7 @@ Use this pattern when the model must:
 - combine several exact results;
 - escalate when evidence is missing.
 
-Do not add a skill when its only content is “run `format.py`” and the command is already directly exposed, safe, and self-explanatory. A tiny discovery skill can still be valid when the capability would otherwise be invisible, but measure whether it improves routing.
+Do not add a skill that only says "run `format.py`" when the command is already visible and safe to call directly. A short skill can help the model discover a command. Measure whether it selects the right command more often.
 
 ## When a skill needs references
 
@@ -111,5 +111,7 @@ A skill eval should include:
 Compare against a baseline without the skill or against the previous version. Track activation, task success, cost, tool use, and new failure modes.
 
 Lab 04 keeps the same six skills and changes only their routing boundaries: [overlapping skills](../../labs/04-overlapping-skills/README.md).
+
+Use the [Agent Skills specification and examples](../examples-and-templates.md#skills-and-references) to build the folder structure. Review third-party scripts before you run them.
 
 **Evidence:** `skill-size-guidance`, `progressive-disclosure`, `skill-lift-eval`, `overlap-not-count`

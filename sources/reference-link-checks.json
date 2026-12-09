@@ -1,0 +1,1389 @@
+{
+  "checked_at": "2026-12-09T15:35:48.800986+00:00",
+  "method": "HTTP GET, follow redirects, 20-second timeout, response headers only",
+  "scope": "HTTP URLs outside fenced code in README, docs, patterns, anti-patterns, examples, .agents, sources, diagrams, and the diagram asset manifest",
+  "limits": "Does not validate fragments, execute examples, or prove that text supports a claim.",
+  "links": [
+    {
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "status": 200,
+      "final_url": "https://a2a-protocol.org/latest/specification/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/",
+      "status": 200,
+      "final_url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://adk.dev/evaluate/",
+      "status": 200,
+      "final_url": "https://adk.dev/evaluate/",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://adk.dev/runtime/resume/",
+      "status": 200,
+      "final_url": "https://adk.dev/runtime/resume/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://adk.dev/sessions/session/",
+      "status": 200,
+      "final_url": "https://adk.dev/sessions/session/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://adk.dev/tools-custom/authentication/",
+      "status": 200,
+      "final_url": "https://adk.dev/tools-custom/authentication/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://adk.dev/tools-custom/confirmation/",
+      "status": 200,
+      "final_url": "https://adk.dev/tools-custom/confirmation/",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://agentskills.io/skill-creation/best-practices",
+      "status": 200,
+      "final_url": "https://agentskills.io/skill-creation/best-practices",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://agentskills.io/specification",
+      "status": 200,
+      "final_url": "https://agentskills.io/specification",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "sources/README.md",
+        "sources/vendor-refresh-2026-12-09.md",
+        "diagrams/delivery-notes.md"
+      ]
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/function-calling",
+      "status": 200,
+      "final_url": "https://aistudio.google.com/docs/function-calling",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "status": 200,
+      "final_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "error": null,
+      "referenced_by": [
+        "sources/article-research.md",
+        "diagrams/delivery-notes.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/hosting.md",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/hosting.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/observability.md",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/observability.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/permissions",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/permissions",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md",
+        "diagrams/delivery-notes.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/permissions.md",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/permissions.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/session-storage.md",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/session-storage.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/sessions",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/sessions",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/sessions.md",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/sessions.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-sdk/user-input.md",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/agent-sdk/user-input.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/cli-usage",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/cli-reference",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/headless",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/headless",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/sandboxing",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/sandboxing",
+      "error": null,
+      "referenced_by": [
+        "sources/article-research.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/sub-agents",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://cursor.com/docs/skills",
+      "status": 200,
+      "final_url": "https://docs.grok.com/build/agents-window/skills",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://daily.dev/posts/automating-eval-design-and-hillclimbing-with-claude-9uqkcjxsv",
+      "status": 200,
+      "final_url": "https://daily.dev/posts/automating-eval-design-and-hillclimbing-with-claude-9uqkcjxsv",
+      "error": null,
+      "referenced_by": [
+        "sources/article-research.md"
+      ]
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/evaluating-ai-agent-skill-performance-with-nvidia-skillevaluator/",
+      "status": 200,
+      "final_url": "https://developer.nvidia.com/blog/evaluating-ai-agent-skill-performance-with-nvidia-skillevaluator/",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/agent-evals",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/agent-evals",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/agents",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/agents",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/background",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/background",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/your-data",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/your-data",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/blog/eval-skills",
+      "status": 200,
+      "final_url": "https://developers.openai.com/blog/eval-skills",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale",
+      "status": 200,
+      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/deploy-an-agent",
+      "status": 200,
+      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/deploy-an-agent",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/tracing",
+      "status": 200,
+      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/tracing",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills",
+      "status": 200,
+      "final_url": "https://docs.github.com/en/copilot/concepts/customizations/agent-skills",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/create-custom-agents-for-cli",
+      "status": 200,
+      "final_url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/create-custom-agents-for-cli",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/custom-agents",
+      "status": 200,
+      "final_url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/custom-agents",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/reference/customization-cheat-sheet",
+      "status": 200,
+      "final_url": "https://docs.github.com/en/copilot/reference/customization-cheat-sheet",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://docs.langchain.com/langsmith/evaluation.md",
+      "status": 200,
+      "final_url": "https://docs.langchain.com/langsmith/evaluation.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://docs.langchain.com/langsmith/trace-with-langgraph.md",
+      "status": 200,
+      "final_url": "https://docs.langchain.com/langsmith/trace-with-langgraph.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/checkpointers.md",
+      "status": 200,
+      "final_url": "https://docs.langchain.com/oss/python/langgraph/checkpointers.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts.md",
+      "status": 200,
+      "final_url": "https://docs.langchain.com/oss/python/langgraph/interrupts.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence.md",
+      "status": 200,
+      "final_url": "https://docs.langchain.com/oss/python/langgraph/persistence.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://docs.nvidia.com/skills/skillevaluator",
+      "status": 200,
+      "final_url": "https://docs.nvidia.com/skills/skillevaluator",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://geminicli.com/docs/cli/headless/",
+      "status": 200,
+      "final_url": "https://geminicli.com/docs/cli/headless/",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://geminicli.com/docs/cli/skills/",
+      "status": 200,
+      "final_url": "https://geminicli.com/docs/cli/skills/",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/",
+      "status": 200,
+      "final_url": "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/agent-starter-pack/tree/0db0669e17a61c4581075fd0a258b8b8153ac812",
+      "status": 200,
+      "final_url": "https://github.com/GoogleCloudPlatform/agent-starter-pack/tree/0db0669e17a61c4581075fd0a258b8b8153ac812",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/open-knowledge-format",
+      "status": 200,
+      "final_url": "https://github.com/GoogleCloudPlatform/open-knowledge-format",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+      "status": 200,
+      "final_url": "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/agent-sh/agnix/releases/tag/v0.49.0",
+      "status": 200,
+      "final_url": "https://github.com/agent-sh/agnix/releases/tag/v0.49.0",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/examples/hooks.py",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/examples/hooks.py",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/src/claude_agent_sdk/types.py",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/src/claude_agent_sdk/types.py",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/autonomous-coding",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/autonomous-coding",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/managed-agents/self-hosted-sandboxes/docker",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/managed-agents/self-hosted-sandboxes/docker",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/cwc-workshops/tree/main/agent-decomposition",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/cwc-workshops/tree/main/agent-decomposition",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/template/SKILL.md",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/template/SKILL.md",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator",
+      "status": 200,
+      "final_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/aymenfurter/skills",
+      "status": 200,
+      "final_url": "https://github.com/aymenfurter/skills",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "sources/article-research.md",
+        "diagrams/ASSETS.md"
+      ]
+    },
+    {
+      "url": "https://github.com/google/adk-recipes",
+      "status": 200,
+      "final_url": "https://github.com/google/adk-recipes",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/google/adk-recipes/tree/07efa977fbb342aff4393c474bfebc737ed091c5/core/python/cross-session-memory",
+      "status": 200,
+      "final_url": "https://github.com/google/adk-recipes/tree/07efa977fbb342aff4393c474bfebc737ed091c5/core/python/cross-session-memory",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/google/agents-cli",
+      "status": 200,
+      "final_url": "https://github.com/google/agents-cli",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/google/agents-cli/tree/75e3caa3ef729da3bcde6bf3cb8f572f2bd47f4d/src/google/agents/cli/scaffold/agents/adk_python",
+      "status": 200,
+      "final_url": "https://github.com/google/agents-cli/tree/75e3caa3ef729da3bcde6bf3cb8f572f2bd47f4d/src/google/agents/cli/scaffold/agents/adk_python",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/blob/bc56b63c56c1138c2e0c27620737eb2cc645306e/libs/langgraph/tests/test_pregel.py",
+      "status": 200,
+      "final_url": "https://github.com/langchain-ai/langgraph/blob/bc56b63c56c1138c2e0c27620737eb2cc645306e/libs/langgraph/tests/test_pregel.py",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft-foundry/foundry-samples/tree/34a6cdbc803d7da90596064baec149593669a427/samples/python/hosted-agents/agent-framework/responses/01-basic",
+      "status": 200,
+      "final_url": "https://github.com/microsoft-foundry/foundry-samples/tree/34a6cdbc803d7da90596064baec149593669a427/samples/python/hosted-agents/agent-framework/responses/01-basic",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/Agents/tree/0ad4a2a142d9fe5fe2d4a2a4955386a55d5429ae/samples/python/quickstart",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/Agents/tree/0ad4a2a142d9fe5fe2d4a2a4955386a55d5429ae/samples/python/quickstart",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/CopilotStudioSamples/tree/92254aa1cfa7c885732cbe4e1b424cad05a77e81/testing/functional/PytestAgentsSDK",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/CopilotStudioSamples/tree/92254aa1cfa7c885732cbe4e1b424cad05a77e81/testing/functional/PytestAgentsSDK",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/agent-framework/blob/8e27f0fbd203362b30e97ebfd3d332758d6aa736/python/samples/03-workflows/checkpoint/checkpoint_with_human_in_the_loop.py",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/agent-framework/blob/8e27f0fbd203362b30e97ebfd3d332758d6aa736/python/samples/03-workflows/checkpoint/checkpoint_with_human_in_the_loop.py",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/microsoft/agent-framework/tree/8e27f0fbd203362b30e97ebfd3d332758d6aa736/python/samples/autogen-migration",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/agent-framework/tree/8e27f0fbd203362b30e97ebfd3d332758d6aa736/python/samples/autogen-migration",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "status": 200,
+      "final_url": "https://github.com/modelcontextprotocol/python-sdk",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "status": 200,
+      "final_url": "https://github.com/modelcontextprotocol/servers",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-js/tree/f45a86364826d900910b859f7c2c489741190ecf/examples/agent-patterns",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-js/tree/f45a86364826d900910b859f7c2c489741190ecf/examples/agent-patterns",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/guardrails.md",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/guardrails.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/human_in_the_loop.md",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/human_in_the_loop.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/running_agents.md",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/running_agents.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/sessions/index.md",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/sessions/index.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/testing.md",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/testing.md",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "docs/frameworks.md",
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/tracing.md",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/docs/tracing.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/agent_patterns/human_in_the_loop.py",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/agent_patterns/human_in_the_loop.py",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/agent_patterns/human_in_the_loop_server.py",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/agent_patterns/human_in_the_loop_server.py",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/basic/trace_redaction.py",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/basic/trace_redaction.py",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/tree/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/agent_patterns",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-agents-python/tree/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/agent_patterns",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-cs-agents-demo/tree/bd7bfca0f5abf50529370814c3e7c88542011925",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-cs-agents-demo/tree/bd7bfca0f5abf50529370814c3e7c88542011925",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-realtime-agents/blob/94c9e9116b581052655cff7b756cc5e02771cda1/README.md",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-realtime-agents/blob/94c9e9116b581052655cff7b756cc5e02771cda1/README.md",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/openai-realtime-agents/tree/94c9e9116b581052655cff7b756cc5e02771cda1",
+      "status": 200,
+      "final_url": "https://github.com/openai/openai-realtime-agents/tree/94c9e9116b581052655cff7b756cc5e02771cda1",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md"
+      ]
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/deferred-tools.md",
+      "status": 200,
+      "final_url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/deferred-tools.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/durable_execution/overview.md",
+      "status": 200,
+      "final_url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/durable_execution/overview.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/evals/quick-start.md",
+      "status": 200,
+      "final_url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/evals/quick-start.md",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/logfire.md",
+      "status": 200,
+      "final_url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/logfire.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/output.md",
+      "status": 200,
+      "final_url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/output.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/persistence.md",
+      "status": 200,
+      "final_url": "https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/persistence.md",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://github.com/tabler/tabler-icons",
+      "status": 200,
+      "final_url": "https://github.com/tabler/tabler-icons",
+      "error": null,
+      "referenced_by": [
+        "diagrams/ASSETS.md"
+      ]
+    },
+    {
+      "url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "status": 200,
+      "final_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/non-interactive-mode",
+      "status": 200,
+      "final_url": "https://learn.chatgpt.com/docs/non-interactive-mode",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/conversations/session",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/concepts/agents/conversations/session",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/evaluation",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/agents/evaluation",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/README.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/observability",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/agents/observability",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/skills",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/agents/skills",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md",
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/checkpoints",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/workflows/checkpoints",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md",
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/human-in-the-loop",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/agent-framework/workflows/human-in-the-loop",
+      "error": null,
+      "referenced_by": [
+        "docs/frameworks.md",
+        "sources/framework-research.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md",
+        "diagrams/delivery-notes.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-resilience",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-resilience",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/media/hosted-agents/hosted-agent-architecture.svg",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/foundry/agents/media/hosted-agents/hosted-agent-architecture.svg",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/architecture-overview",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/architecture-overview",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md",
+        "diagrams/delivery-notes.md"
+      ]
+    },
+    {
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+      "status": 200,
+      "final_url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification",
+      "status": 200,
+      "final_url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "status": 200,
+      "final_url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "error": null,
+      "referenced_by": [
+        "docs/examples-and-templates.md",
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
+      "status": 200,
+      "final_url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "status": 200,
+      "final_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "error": null,
+      "referenced_by": [
+        "sources/README.md"
+      ]
+    },
+    {
+      "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+      "status": 200,
+      "final_url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://openai.github.io/openai-agents-python/sessions/",
+      "status": 200,
+      "final_url": "https://openai.github.io/openai-agents-python/sessions/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "status": 200,
+      "final_url": "https://openai.github.io/openai-agents-python/tracing/",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "status": 200,
+      "final_url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "error": null,
+      "referenced_by": [
+        "sources/article-research.md"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/activity.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/activity.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/api.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/api.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/bell.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/bell.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/book.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/book.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/box.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/box.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/brain.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/brain.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/chart-bar.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/chart-bar.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/circle-check.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/circle-check.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/cpu.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/cpu.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/database.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/database.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/file-search.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/file-search.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/files.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/files.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/folder-open.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/folder-open.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/list-details.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/list-details.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/refresh.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/refresh.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/rocket.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/rocket.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/route.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/route.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/shield-lock.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/shield-lock.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/test-pipe.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/test-pipe.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/tools.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/tools.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/user-check.svg",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/user-check.svg",
+      "error": null,
+      "referenced_by": [
+        "diagrams/assets-manifest.json"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/research/building-effective-agents",
+      "error": null,
+      "referenced_by": [
+        "diagrams/delivery-notes.md"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/research/building-effective-agents",
+      "error": null,
+      "referenced_by": [
+        "sources/article-research.md"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "error": null,
+      "referenced_by": [
+        "sources/vendor-refresh-2026-12-09.md"
+      ]
+    },
+    {
+      "url": "https://xiaohu.ai/en/article/anthropic-ideas-to-agents/",
+      "status": 200,
+      "final_url": "https://xiaohu.ai/en/article/anthropic-ideas-to-agents/",
+      "error": null,
+      "referenced_by": [
+        "sources/article-research.md"
+      ]
+    }
+  ]
+}

@@ -238,5 +238,69 @@
     "title": "How the Claude Code team thinks about verification",
     "type": "official-guide",
     "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
+  },
+  {
+    "id": "google-adk-resume-2026",
+    "publisher": "Google",
+    "reviewed": "2026-12-09",
+    "title": "ADK resumability",
+    "type": "official-docs",
+    "url": "https://adk.dev/runtime/resume/"
+  },
+  {
+    "id": "google-adk-confirmation-2026",
+    "publisher": "Google",
+    "reviewed": "2026-12-09",
+    "title": "ADK tool confirmation",
+    "type": "official-docs",
+    "url": "https://adk.dev/tools-custom/confirmation/"
+  },
+  {
+    "id": "foundry-resilience-2026",
+    "publisher": "Microsoft",
+    "reviewed": "2026-12-09",
+    "title": "Long-running agent resilience",
+    "type": "official-docs",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-resilience"
+  },
+  {
+    "id": "openai-approval-2026",
+    "publisher": "OpenAI",
+    "reviewed": "2026-12-09",
+    "title": "Human-in-the-loop approval state and recovery",
+    "type": "official-docs",
+    "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/"
+  },
+  {
+    "id": "openai-evals-2026",
+    "publisher": "OpenAI",
+    "reviewed": "2026-12-09",
+    "title": "Evaluation best practices",
+    "type": "official-docs",
+    "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+  },
+  {
+    "id": "anthropic-harness-design-2026",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Harness design for long-running apps",
+    "type": "official-research",
+    "url": "https://www.anthropic.com/research/harness-design-long-running-apps"
+  },
+  {
+    "id": "mcp-spec-2026-07-28",
+    "publisher": "MCP",
+    "reviewed": "2026-12-09",
+    "title": "MCP architecture, revision 2026-07-28",
+    "type": "specification",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture"
+  },
+  {
+    "id": "a2a-spec-1",
+    "publisher": "A2A Project",
+    "reviewed": "2026-12-09",
+    "title": "A2A specification, observed release 1.0.0",
+    "type": "specification",
+    "url": "https://a2a-protocol.org/latest/specification/"
   }
 ]

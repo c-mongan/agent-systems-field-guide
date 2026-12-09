@@ -1,6 +1,8 @@
 # Agent system design packet
 
-Copy this template into your project. Replace each `UNKNOWN` with evidence or keep it as an explicit gap with an owner. Checkboxes record decisions, not certification.
+Copy this template into your project. Replace each `UNKNOWN` with evidence, or name who will investigate it. Checkboxes record decisions, not certification.
+
+Use the [glossary](../glossary.md) for technical terms. Select a relevant [upstream example](../examples-and-templates.md) only after recording the requirements.
 
 ## Task brief
 
@@ -24,6 +26,7 @@ Copy this template into your project. Replace each `UNKNOWN` with evidence or ke
 - **Candidate design:** UNKNOWN.
 - **Chosen boundaries:** UNKNOWN. Map judgment, code, references, tools, control flow, and permissions separately.
 - **State owners:** UNKNOWN. Identify the conversation, evidence, checkpoint, approval, and side-effect stores.
+- **Version-sensitive dependencies:** UNKNOWN. Record SDK, protocol, checkpoint schema, model, and skill revisions. Mark Preview or experimental features.
 - **Tradeoff and rejected alternatives:** UNKNOWN.
 - **Change hypothesis and frozen comparison:** UNKNOWN.
 - **Keep-or-revert rule:** UNKNOWN.
@@ -48,7 +51,7 @@ Repeat this table for each tool, including read tools.
 
 ## Shared platform responsibilities
 
-Record a named owner and evidence for identity, secret storage, isolation, tenancy, persistence, dispatch, tracing, deployment, and incident handling. Mark a dependency as not applicable with a reason rather than inventing infrastructure.
+Name an owner for identity, secrets, process separation, customer separation, storage, action dispatch, traces, deployment, and incidents. Record evidence for each responsibility. Mark a dependency as not applicable with a reason.
 
 ## Evaluation contract
 
@@ -80,7 +83,7 @@ Record a named owner and evidence for identity, secret storage, isolation, tenan
 - [ ] The human fallback and operating procedure match current behavior.
 - [ ] A named owner has signed off on this exact scope and date.
 
-**Decision:** UNKNOWN. Record approve, reject, or investigate, with approver identity and evidence. Do not have a model manufacture the human sign-off.
+**Decision:** UNKNOWN. Record approve, reject, or investigate. Include the approver's identity and evidence. A model must not invent human approval.
 
 ## Change log
 

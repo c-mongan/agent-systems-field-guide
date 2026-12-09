@@ -6,7 +6,7 @@ evidence:
 ---
 # Compact evidence contract
 
-Pass conclusions with traceable evidence, not raw context dumps.
+Pass a conclusion with source IDs and unknowns. Keep raw records available outside the model's active context.
 
 ## Contract fields
 
@@ -48,5 +48,7 @@ Do not remove details needed to verify the conclusion. Store raw artifacts outsi
 ## Proof
 
 Track context saved, handoff errors, missing-evidence rate, and human audit time.
+
+The [trace contract](../docs/evaluation/traces.md) defines this repository's run record. The [official examples](../docs/examples-and-templates.md#workflows-and-handoffs) show how requests and results cross agent boundaries.
 
 **Evidence:** `scripts-for-determinism`, `headless-adapter-controls`

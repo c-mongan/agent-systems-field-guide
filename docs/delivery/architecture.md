@@ -2,6 +2,8 @@
 
 Start with the task brief and representative cases from [discovery](discovery.md).
 
+A contract states what a component accepts, returns, and may change. See the [glossary](../glossary.md) for identity, state, and recovery terms.
+
 ## Separate responsibilities
 
 | Responsibility | Default owner | Example |
@@ -14,11 +16,11 @@ Start with the task brief and representative cases from [discovery](discovery.md
 | Commit an external effect | Restricted tool | Submit one idempotent refund operation |
 | Judge quality | Independent grader and accountable reviewer | Compare resolution against the case rubric |
 
-Do not make the model both request and grant authority. Tool availability is not permission. An MCP server exposes capability but still needs authentication, authorization, error semantics, and operational ownership.
+Do not let the model both request and grant permission. Access to a tool does not authorize every use. An MCP server still needs identity checks, permission checks, explicit errors, and a named operator.
 
 ## Describe two designs
 
-Sketch a simpler baseline and one candidate. For each, record state ownership, tool set, permissions, recovery behavior, cost, and the failure it addresses.
+Sketch a simpler baseline and one proposed design. For each design, name who owns the state, tools, permissions, and recovery. Record its cost and the failure it addresses.
 
 Use a single agent unless the [decomposition method](../decomposition/index.md) identifies an actual need for independent context or a separate permission boundary.
 
@@ -37,7 +39,7 @@ Complete one row per tool in the [design packet](design-packet.md). Each contrac
 - observable errors that distinguish denied, invalid, unavailable, and unknown outcomes;
 - retention and redaction rules for arguments, results, and traces.
 
-Prefer task-shaped tools over a large collection of near-duplicates. Test tool descriptions and error messages using representative calls.
+Give each tool a clear task. Avoid many tools that differ only slightly. Test descriptions and error messages with representative calls.
 
 ## Specify state and recovery
 
@@ -49,13 +51,13 @@ Prefer task-shaped tools over a large collection of near-duplicates. Test tool d
 | Approval | Which actor approved which exact payload and snapshot, until when? |
 | Side-effect ledger | Which operation is pending, completed, denied, or awaiting reconciliation? |
 
-Persisting conversation messages does not make tool side effects transactional. Checkpoint replay can repeat a tool call. Use a provider-supported idempotency key and a durable ledger, or stop for reconciliation when success is uncertain.
+Saving conversation messages does not make external writes safe to retry. Resuming a checkpoint can repeat a tool call. Use a provider-supported idempotency key and a persistent operation record. When success is uncertain, check the external system before retrying.
 
 If evidence, policy, account identity, or the action changes, invalidate the old approval. Do not allow the same idempotency key to represent a different payload.
 
 ## Separate task design from platform design
 
-The task design owns inputs, decisions, success criteria, tools, and exclusions. Shared platform design owns identity, secrets, isolation, scheduling, persistence, tracing, tenancy, and deployment.
+The task design defines inputs, decisions, success criteria, tools, and excluded actions. Shared platform design covers identity, secrets, process separation, scheduling, storage, traces, customer separation, and deployment.
 
 Reuse shared infrastructure where it already exists. Do not create a platform solely to prove one task. Assign an owner to every shared dependency and test what happens when it fails.
 
@@ -64,5 +66,7 @@ Reuse shared infrastructure where it already exists. Do not create a platform so
 Use editable draw.io diagrams when authority, state, or recovery is hard to explain. Follow the [diagram workflow](diagrams.md). Show the system that is implemented.
 
 Compare frameworks only after these requirements are explicit. See the [framework guide](../frameworks.md).
+
+Use the [tool, protocol, and workflow examples](../examples-and-templates.md#tools-and-protocols) to inspect an implementation. The [dated vendor guidance](../vendor-research.md) separates SDK behavior from hosted-service features.
 
 **Evidence:** `delivery-lifecycle`, `tool-contracts`, `skill-v-workflow`, `headless-adapter-controls`

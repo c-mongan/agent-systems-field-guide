@@ -1,6 +1,6 @@
 # Mental model
 
-An agent system becomes easier to design when each primitive owns one type of problem.
+A building block should own one kind of problem. This guide also calls a building block a *primitive*. The [glossary](glossary.md) defines the other technical terms.
 
 ```text
 Knowledge   → reference
@@ -10,7 +10,7 @@ Control     → workflow
 Isolation   → subagent or specialist agent
 ```
 
-The primitives can compose. They should not collapse into one large prompt.
+You can combine these parts. Do not put all their responsibilities in one large prompt.
 
 ![Primitive map](../diagrams/primitive-map.svg)
 
@@ -20,7 +20,7 @@ Ask these questions in order.
 
 ### 1. Can normal code do it exactly?
 
-Use code for parsing, filtering, joins, graph traversal, validation, counting, ordering, and other bounded work. Code is easier to test and cheaper to repeat. Let the model interpret the compact result instead of making it perform the mechanics.
+Use code to parse, filter, combine, validate, count, and order data. Code is easier to test and cheaper to repeat for these tasks. Let the model interpret the result.
 
 Example: a release agent should not manually infer a package publish order from 300 dependency records. A script should calculate the directed graph and return the ordered packages, cycles, and blocked nodes.
 
@@ -46,7 +46,7 @@ Example: publishing a release, updating a registry, posting an announcement, and
 
 Use a subagent for a large independent reasoning task that benefits from separate context or parallel execution. Use a specialist agent when that boundary becomes durable and owns different tools, permissions, or model policy.
 
-Example: during a production incident, an application investigator and a database investigator may work independently. They should return compact evidence contracts to one coordinator rather than passing full raw logs between agents.
+Example: an application investigator and a database investigator can inspect separate incident evidence. Each returns a short result with source IDs to one coordinator. Neither needs the other's full logs.
 
 ## The smallest suitable primitive
 
@@ -62,7 +62,7 @@ Example: during a production incident, an application investigator and a databas
 
 ## Complexity has a carrying cost
 
-Every extra primitive adds one or more costs:
+Every extra component adds costs:
 
 - another routing decision;
 - more context or schemas;
@@ -107,6 +107,8 @@ Each layer has a clear job. Removing a layer should have a clear consequence.
 
 ## The default stance
 
-Start with one capable agent, a small instruction file, and deterministic tools. Add a skill when a repeatable method appears. Add references when only some cases need deep knowledge. Add isolation only after traces show context pollution, tool conflicts, or independent work that can run in parallel.
+Start with one capable agent, a small instruction file, and tools for exact work. Add a skill when a repeatable method appears. Add references when only some cases need detailed knowledge. Add a separate worker when traces show conflicting context, tool conflicts, or independent work.
+
+Compare this approach with the [official agent-building examples](examples-and-templates.md#start-with-one-agent). The examples are starting points, not proof that your deployment is safe.
 
 **Evidence:** `start-single-agent`, `scripts-for-determinism`, `progressive-disclosure`, `skill-v-workflow`, `subagent-isolation`

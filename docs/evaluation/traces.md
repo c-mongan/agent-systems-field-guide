@@ -2,6 +2,8 @@
 
 A trace should let another engineer understand and reproduce a run without exposing unnecessary secrets.
 
+A trace is the record of a run. It is not a score. A separate grader decides whether the result meets the task's criteria.
+
 ## Minimum record
 
 ```json
@@ -76,5 +78,7 @@ Do not combine results when these changed without a separate analysis:
 - store allowed tools and permissions explicitly;
 - record side-effect identifiers for audit and deduplication;
 - keep provenance for every evidence item.
+
+The [trace-redaction example](../examples-and-templates.md#evaluation-and-observation) shows why adding one filter does not necessarily remove other exporters. Check every destination that can receive trace content.
 
 **Evidence:** `headless-adapter-controls`, `skill-lift-eval`, `skill-security-review`

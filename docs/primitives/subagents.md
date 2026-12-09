@@ -1,6 +1,6 @@
 # Subagents
 
-A subagent is a separate context used for a large independent reasoning task.
+A subagent is a worker with separate model context and one bounded task.
 
 The main value is isolation. Parallelism is useful only when the work is actually independent.
 
@@ -79,7 +79,7 @@ worker 2 needs that hypothesis
 worker 3 needs worker 2's result
 ```
 
-That is a sequence, not a parallel fan-out.
+That is a sequence. Run the steps in order.
 
 ## Measure the isolation benefit
 
@@ -96,5 +96,7 @@ Track:
 - task success versus one-agent baseline.
 
 Lab 05 models the cost of creating workers for work that code can perform: [premature subagents](../../labs/05-premature-subagents/README.md).
+
+The [official agent coordination examples](../examples-and-templates.md#workflows-and-handoffs) show several transfer patterns. A transfer of context does not grant access to data or tools.
 
 **Evidence:** `subagent-isolation`, `start-single-agent`

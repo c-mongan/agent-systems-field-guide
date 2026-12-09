@@ -1,10 +1,10 @@
-# Framework decision guide — reviewed December 9, 2026
+# Choose a framework
 
-Use this page after the portable design is settled. It compares five agent SDKs on five operating questions. It does not rank them, and it does not say any of them is production-ready for your case.
+Reviewed on 2026-12-09. Use this page after you define the task, state, permissions, and recovery rules. An SDK is a software development kit. It does not make an application production-ready.
 
-Framework APIs change fast. Every API name below was checked against the docs or source listed in [sources/framework-research.md](../sources/framework-research.md) on 2026-12-09. Re-check the linked source before you copy any call. This guide has no local code snippets on purpose: follow the upstream example links.
+All feature claims on this page are dated 2026-12-09 and are version-sensitive. Sources for the original five SDKs are in the [framework audit](../sources/framework-research.md). The [vendor refresh](../sources/vendor-refresh-2026-12-09.md) adds Google and hosted-service guidance. Recheck the upstream source before copying an API call.
 
-**Read scope: partial.** The evaluation and tracing pages behind the tracing/eval row were read through to their setup and concept sections, but several other pages were read as targeted excerpts, not end to end. No example was run. The index lists exactly what was and was not read.
+**Read scope is partial.** The audits name the sections read, revisions, and limits. No upstream framework example was executed. Use the [glossary](glossary.md) for unfamiliar terms.
 
 ## Evidence labels
 
@@ -38,32 +38,90 @@ These are heuristic starting points, not rankings. Prove the required behavior i
 | Explicit branching state with pause and replay | LangGraph | Checkpointer operations, resume authorization, and replay-safe nodes |
 | Agent and workflow integration with Microsoft services | Microsoft Agent Framework | Stable workflow identities, trusted checkpoints, and release/migration discipline |
 | Typed Python dependencies, deferred tools, and separate evals | PydanticAI | Backend authorization, persistence choices, and evaluation data |
+| An ADK application with separate session, tool, and evaluation services | Google ADK | Session-backend compatibility, repeated tool execution, identity, and hosting decisions |
 | A deterministic task or one bounded model call | Ordinary code or direct API | A small validation and operational contract |
 
-## Comparison
+## Runtime details
 
-The detailed matrix below is reference material. Use one column after selecting a candidate, not as a requirement to adopt all five.
+Read the section for your candidate. You do not need all of these frameworks.
 
-| | Claude Agent SDK | OpenAI Agents SDK | LangGraph | Microsoft Agent Framework | PydanticAI |
-|---|---|---|---|---|---|
-| **State and durability** | Session history is written as JSONL on local disk [CL-1][CL-2]. Resume across hosts needs a `SessionStore`, which mirrors transcripts best-effort; on failure the SDK emits `mirror_error` and continues [CL-2][CL-3]. It stores transcripts only, not files or memory files [CL-2]. No step-level replay of side effects is described [heuristic]. | Sessions are client-side history: in-memory SQLite is lost on exit; file, Redis, SQLAlchemy and others persist it [OA-1]. `RunState` can be serialized to resume a paused approval run [OA-2][OA-3]. Crash recovery for in-flight runs is delegated to Temporal, Restate, DBOS or Dapr integrations [OA-4]. | A checkpointer persists thread state, keyed by `thread_id`. `InMemorySaver` is lost on restart [LG-1]. Durability mode `exit`, `async` or `sync` sets how often checkpoints are written; `exit` cannot recover from a mid-run crash and `async` can lose a checkpoint on crash [LG-2]. | Workflows checkpoint at superstep ends. Python 1.13.0+ also records entry checkpoints [MF-1]. Built-in stores: in-memory, file, Cosmos DB [MF-1]. Resume needs the same workflow structure and executor ids [MF-1]. `AgentSession` is separate conversation state [MF-3]. | Durability is delegated to engines such as Temporal, DBOS, Prefect, Restate. They journal wrapped model and tool calls [PY-3]. Saving a conversation needs no engine: store the `Conversation` yourself or use a conversation store. `StepPersistence` snapshots settled steps but does not recover a crash inside a step [PY-4]. Both live partly in the separate Harness package [PY-4]. One engine per agent [PY-3]. |
-| **Approval and side-effect boundary** | Ordered flow: hooks, deny rules, ask rules, mode, allow rules, `canUseTool` [CL-4]. Auto-approved calls never reach `canUseTool` [CL-4]. A `PreToolUse` hook is the way to check auto-approved calls; deny rules apply even in `bypassPermissions` [CL-4]. The docs and the `types.py` docstring differ on whether a hook `allow` skips the callback; test it [CL-4][CL-6]. `allowed_tools` does not constrain `bypassPermissions` [CL-4]. The callback can wait indefinitely; for long waits, use a `PreToolUse` `defer` decision [CL-5][CL-6]. | `needs_approval` on a tool pauses the run and returns `interruptions` [OA-2]. Callable rules fail closed on malformed arguments [OA-2]. Sticky `always_approve` decisions persist in `RunState`; for shell and apply_patch they match tool type and name, not the agent [OA-2]. Saved state must stay under trusted control [OA-3]. Guardrails run at set points; input guardrails run only on the first agent by default [OA-5]. | `interrupt()` pauses; `Command(resume=...)` continues [LG-3]. The node restarts from its beginning on resume, so code before `interrupt` re-runs and side effects there should be idempotent [LG-3]. Resume values are not authenticated by the framework [heuristic]. | `approval_mode="always_require"` on a tool requests approval [MF-4]. Standing approvals persist in `AgentSession` and are not bound to the tool instance; a same-named replacement tool can match [MF-4]. Workflow `request_info` and `response_handler` carry human requests; pending requests are saved in checkpoints and re-emitted on restore [MF-5]. | `requires_approval=True` or `ApprovalRequired` defers a call. Resolve inline with a handler, or end the run with `DeferredToolRequests` and resume with `DeferredToolResults` [PY-1]. Docs warn that a client that can reach a UI adapter can approve its own call; authorize inside the tool [PY-1]. |
-| **Tracing and eval** | OpenTelemetry via environment variables: metrics and logs, and traces behind a beta flag. Prompt text and tool inputs are off by default [CL-7]. No Agent SDK eval harness found [measure]. | Tracing is on by default and unavailable under Zero Data Retention. It records generations, tool calls, handoffs, guardrails. `trace_include_sensitive_data` defaults to `True` [OA-6]. Third-party processors are listed [OA-6]. `ScriptedModel` gives deterministic offline tests of orchestration [OA-7]. No built-in dataset eval runner found in the docs read [measure]. | Tracing is LangSmith, a hosted product: set `LANGSMITH_TRACING` and an API key, and LangGraph runs are traced [LG-4]. Evals are also LangSmith: datasets of examples, evaluators, offline runs before release, online scoring of live traffic, and a path to turn a traced failure into a dataset example [LG-5]. So the open-source runtime gives you neither; you adopt, or replace, the product [LG-4][LG-5]. | Telemetry follows OpenTelemetry GenAI conventions; sensitive data capture is opt-in and flagged dev-only [MF-6]. Evals are built in: `evaluate_agent()` and `evaluate_workflow()` run `LocalEvaluator` checks (keywords, tool called, tool args match, your own functions) with no model call, or `FoundryEvals` LLM-judge scoring that needs a Foundry project and a judge model deployment [MF-7]. Local checks test behavior you can state exactly. Judge scores are model opinions: measure agreement with human labels [measure]. | Traces are OpenTelemetry, shown in Logfire or any backend; nothing is sent unless `logfire` is installed, configured and instrumentation is on [PY-6]. `include_content=False` leaves prompts, completions and tool arguments out of telemetry [PY-6]. Evals are a separate package: `Dataset`, `Case`, `Evaluator` and `EvaluationReport`, with deterministic checks, `LLMJudge` and latency checks [PY-7]. Output validators with `ModelRetry` check shape and rules you write, not task success [PY-5]. |
-| **Operational owner** | You run the CLI subprocess per session, its working directory, transcript store, permission config, sandbox and OTel collector [CL-2]. | You own the session backend, approval UI, trace destination, redaction, and any durability engine [OA-1][OA-4][OA-6]. | You own the checkpointer database, `thread_id` scheme, resume authorization and idempotency of nodes [LG-1][LG-3]. | You own checkpoint storage access control, stable executor ids, session scope for standing approvals, and the approval UI [MF-1][MF-4]. Checkpoints are a trust boundary [MF-1]. | You own the durable engine, approval policy inside tools, conversation store and eval datasets [PY-1][PY-3][PY-4]. |
-| **When unnecessary** | One-shot model call, no files or shell [heuristic]. | One call or a fixed pipeline with no tools or handoffs [heuristic]. | Short linear call with no pause, branch or resume [heuristic]. | Microsoft says to write a function if a function handles the task, and a single LLM call with tools suffices for many cases [MF-2]. | Single typed call with no tools, approvals or evals [heuristic]. |
-| **Official example inspected** | `examples/hooks.py`, a `PreToolUse` hook that denies writes to a path pattern [CL-8]. A toy substring check, not a policy. | `examples/agent_patterns/human_in_the_loop.py`: pause, serialize, approve, resume [OA-3]. | `libs/langgraph/tests/test_pregel.py` interrupt tests: interrupt, then resume with `Command` [LG-6]. A test, not a tutorial. | `python/samples/03-workflows/checkpoint/checkpoint_with_human_in_the_loop.py`: checkpointed workflow with approval request [MF-5]. Needs Foundry and Azure CLI to run. | `docs/deferred-tools.md`: inline handler and stop-the-world flow [PY-1]. |
+### Claude Agent SDK
+
+**Official, version-sensitive.** Sessions save conversation history as local JSONL files [CL-1][CL-2]. `SessionStore` copies transcripts across hosts on a best-effort basis. A failed copy emits `mirror_error` and execution continues [CL-2][CL-3]. It does not save the working files.
+
+Permission checks have an order. Hooks run before deny rules, ask rules, permission mode, allow rules, and `canUseTool` [CL-4]. Automatically approved calls do not reach that callback. `allowed_tools` does not restrict `bypassPermissions`. The docs and source disagree about whether a hook's `allow` skips the callback. Test the exact version [CL-4][CL-6].
+
+The callback can wait without a fixed limit. The docs describe a `PreToolUse` `defer` decision for long waits [CL-5][CL-6]. Metrics and logs use OpenTelemetry. Traces require a beta flag in the reviewed docs. Prompt and tool content capture is off by default [CL-7].
+
+You operate the CLI subprocess, working directory, transcript store, permissions, sandbox, and telemetry collector [CL-2]. Inspect the [hook example](https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/examples/hooks.py). Its path substring check is a demonstration, not a complete file-access policy.
+
+### OpenAI Agents SDK
+
+**Official, version-sensitive.** Sessions store conversation history. In-memory SQLite is lost when the process exits. File-backed and other session stores can persist history [OA-1]. `RunState` can save a run paused for approval [OA-2][OA-3]. The docs use integrations such as Temporal, Restate, DBOS, or Dapr for recovery of in-flight runs [OA-4].
+
+`needs_approval` pauses a tool call and returns `interruptions`. Callable approval rules reject malformed arguments. Repeated `always_approve` decisions persist in `RunState`. Shell and apply-patch approvals match tool type and name, not the agent [OA-2]. Protect saved state and authenticate the caller that resumes it [OA-3]. Input guardrails run on the first agent by default, not every handoff [OA-5].
+
+Tracing is on by default. `trace_include_sensitive_data` defaults to `True`. The reviewed docs say tracing is unavailable under Zero Data Retention [OA-6]. `ScriptedModel` supports offline tests of agent coordination [OA-7]. Use the separate [evaluation references](examples-and-templates.md#evaluation-and-observation) for scored datasets.
+
+You own storage, approval UI, trace privacy, and recovery integration. Start with the [approval example](https://github.com/openai/openai-agents-python/blob/d26483a82ca86d470f46c90f2a2631f1543c12dc/examples/agent_patterns/human_in_the_loop.py). The Responses API is a lower-level API, not the same package as Agents SDK. See the [dated vendor guide](vendor-research.md).
+
+### LangGraph
+
+**Official, version-sensitive.** A checkpointer saves state under a `thread_id`. `InMemorySaver` does not survive process exit [LG-1]. The `exit`, `async`, and `sync` durability modes set when checkpoints are saved. `exit` cannot recover from a mid-run crash. `async` can lose the latest checkpoint [LG-2].
+
+`interrupt()` pauses execution. `Command(resume=...)` resumes it. The node starts again from its beginning. Code before the interrupt runs again [LG-3]. Put repeatable work there or protect effects against duplicates. A resume value is not proof of the caller's authority [heuristic].
+
+The reviewed docs use LangSmith for traces and dataset evaluations [LG-4][LG-5]. LangSmith is separate from the open-source runtime. You can choose another tracing or evaluation system. You still own the checkpoint database, resume permissions, and safe retries.
+
+The [interrupt tests](https://github.com/langchain-ai/langgraph/blob/bc56b63c56c1138c2e0c27620737eb2cc645306e/libs/langgraph/tests/test_pregel.py) show exact pause behavior. They are tests, not a deployment tutorial.
+
+### Microsoft Agent Framework
+
+**Official, version-sensitive.** Workflow checkpoints are saved at the end of coordinated execution rounds, called supersteps. Python 1.13.0 and later also record entry checkpoints [MF-1]. Stores include memory, files, and Cosmos DB. Resume needs the same workflow structure and executor IDs. `AgentSession` stores conversation state separately [MF-3].
+
+`approval_mode="always_require"` requests approval for a tool [MF-4]. Standing approvals remain in `AgentSession`. They can match a replacement tool with the same name. Scope sessions and approvals carefully. Workflow requests use `request_info` and `response_handler`. Pending requests are saved and emitted again after restore [MF-5].
+
+Telemetry uses OpenTelemetry GenAI conventions. Sensitive content capture is opt-in and marked for development in the reviewed docs [MF-6]. `LocalEvaluator` supports exact local checks. `FoundryEvals` needs a Foundry project and judge model [MF-7]. Calibrate model scores against reviewed human labels [measure].
+
+You own checkpoint access, stable executor IDs, approval UI, and business permissions. Inspect the [checkpoint and human-review sample](https://github.com/microsoft/agent-framework/blob/8e27f0fbd203362b30e97ebfd3d332758d6aa736/python/samples/03-workflows/checkpoint/checkpoint_with_human_in_the_loop.py). Agent Framework is an SDK. Foundry Agent Service is a hosted service with its own limits. See the [dated vendor guide](vendor-research.md).
+
+### PydanticAI
+
+**Official, version-sensitive.** Durable execution uses an external engine such as Temporal, DBOS, Prefect, or Restate [PY-3]. Saving conversation history alone does not require that engine. `StepPersistence` saves completed steps but cannot recover a crash inside a step. Some persistence features live in the separate Harness package [PY-4].
+
+`requires_approval=True` or `ApprovalRequired` defers a call. The app can handle approval inline or resume with `DeferredToolResults` [PY-1]. The docs warn that an untrusted UI client can approve its own request. Check authorization inside the tool.
+
+Tracing uses OpenTelemetry. Logfire receives data only after it is installed, configured, and instrumented. `include_content=False` omits prompts, completions, and tool arguments [PY-6]. Pydantic Evals is a separate package with cases, datasets, and graders [PY-7]. Output validation checks shape and rules you write. It does not prove task success or make model confidence trustworthy [PY-5].
+
+You own the recovery engine, conversation store, permissions, and evaluation data. Inspect the [deferred-tool examples](https://github.com/pydantic/pydantic-ai/blob/42505813425d11cb590a73ab7ceb65d47b35f071/docs/deferred-tools.md).
+
+### Google ADK
+
+**Official, checked 2026-12-09, version-sensitive.** Session services store events and state. Opt-in resumability reconstructs completed workflow progress. Interrupted tools can execute again. Custom agents need explicit support for resumable state. Sources G1 and G3 in the [vendor audit](../sources/vendor-refresh-2026-12-09.md).
+
+`FunctionTool(..., require_confirmation=True)` requests confirmation. The current docs exclude `DatabaseSessionService` and `VertexAiSessionService` from that feature. Confirmation support is experimental in TypeScript, Go, and Kotlin. Do not assume approval and persistent sessions work together on every backend. Source G2.
+
+ADK evaluation scores tool trajectory and final responses. Managed runtime tracing is a separate setup. Message-content capture includes private data and needs its own decision. Sources G5 and G8.
+
+You own durable storage, safe write retries, user identity, and confirmation compatibility. Google's managed runtime is a separate hosting choice. Start with the [ADK project template and recipes](examples-and-templates.md#start-with-one-agent). Ordinary code or a direct model call is sufficient when no measured need justifies an agent runtime [heuristic].
 
 ## Microsoft lineage
 
-Microsoft Agent Framework is described as the direct successor to AutoGen and Semantic Kernel, built by the same teams [MF-2]. Migration guides and side-by-side migration samples exist for both [MF-8]. The AutoGen guide says an Agent Framework `Agent` keeps no history between calls (use `AgentSession`), and that `Workflow` adds request/response pauses and checkpointing [MF-8]. Treat Semantic Kernel and AutoGen APIs as legacy and do not mix their types with Agent Framework types. Do not cite a Semantic Kernel or AutoGen doc as evidence for Agent Framework behavior. The AutoGen guide also says distributed execution is "planned"; that line may be stale, so confirm before relying on it either way [MF-8].
+Microsoft describes Agent Framework as the successor to AutoGen and Semantic Kernel [MF-2]. Migration guides and samples exist for both [MF-8].
+
+The AutoGen migration guide says an Agent Framework `Agent` keeps no history between calls. Use `AgentSession` for history. `Workflow` adds pauses and checkpoints [MF-8].
+
+Treat Semantic Kernel and AutoGen APIs as legacy in an Agent Framework design. Do not mix their types or cite their docs as evidence for Agent Framework behavior. The migration guide calls distributed execution "planned". Confirm current support before relying on that statement [MF-8].
 
 ## How to choose
 
-1. **Where does replay live?** Framework checkpoint (LangGraph, MAF workflows), external engine (OpenAI Agents or PydanticAI plus Temporal or similar), or nowhere (Claude sessions). Then prove it with a forced kill during a side effect.
-2. **Where is the authorization check?** Put it in the tool or backend, keyed to an authenticated approver. Use the framework pause only to carry the request.
-3. **What does a stale approval do?** LangGraph re-runs code before the interrupt [LG-3]. OpenAI sticky approvals and MAF standing approvals outlive one call [OA-2][MF-4]. Decide the lifetime on purpose.
-4. **Pick the eval tool before the runtime.** Traces alone are not evals.
-5. **If a function or one model call does the job, use that.**
+1. Locate recovery state. Separate conversation history from resumable workflow state and the external action record. Force a process stop during a write.
+2. Locate permission checks. Put them in the trusted tool or backend. Authenticate the approver. Use a pause to carry the request, not to prove authority.
+3. Set approval lifetime. LangGraph reruns code before an interrupt [LG-3]. OpenAI and Microsoft can retain approval rules beyond one call [OA-2][MF-4].
+4. Choose the evaluation method before the runtime. Traces record actions. Graders score results.
+5. Use a function or one model call when that meets the task's requirements.
+
+Select one [official example](examples-and-templates.md). Check its version warnings and missing production controls before you adopt it.
 
 ## Evidence
 
