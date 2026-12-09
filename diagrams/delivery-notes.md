@@ -16,6 +16,12 @@ and violet palette from [`diagrams.py`](../src/agent_field_guide/diagrams.py).
 The source article's illustrations and logos were not reused.
 These are design diagrams, not live provider or production evidence.
 
+The refund diagram summarizes the controls, not their exact execution order.
+After validation, read-only shadow returns without requiring approval.
+On the write path, an identical replay with a completed or unknown outcome
+returns that outcome before approval or the budget check. The tool budget
+blocks new provider calls only. An unknown outcome is never resent.
+
 ## Reproduce and check
 
 From the repository root:
@@ -45,6 +51,7 @@ from the 2× export. I did not verify a physical print.
 | Pass 2 | Separated the continue, revert, and rollback routes and moved the obstructed lane headings. Separated invalid and denied routes, connected completed replay directly to its saved result, and resized clipped cards. The enlarged refund view still showed the ledger's last word brushing its border. |
 | Pass 3 | Reflowed the ledger text so all lines fit. Made the snapshot version, integer amount limit, and proposal digest explicit without changing the routes. No lifecycle changes were needed. Viewed both sheets again at print scale and in detail. |
 | Pass 4 | Re-exported both sheets with no source changes. Traced all 14 arrows on each sheet; verified that denied and shadow paths cannot reach the provider, completed replays bypass the provider, and uncertain outcomes stop at reconciliation. Inspected both PNGs at print scale and in detail. |
+| Authority correction | Moved the shadow branch from approval to validation and rearranged the stop and shadow cards to avoid crossing arrows. Inspected the new support PNG at print scale and in an enlarged crop. The shadow path now ends before approval, while the write path still passes through approval. The lifecycle sheet was unchanged. |
 
 The pitch, four review pairs, and their preview images were saved separately
 outside the repository. Growth was measured as non-whitespace characters in
@@ -54,7 +61,7 @@ images.
 | Sheet | Pitch | Pass 1 | Final | Final / pitch |
 | --- | ---: | ---: | ---: | ---: |
 | Lifecycle | 625 | 14,147 | 14,145 | 22.63× |
-| Support authority | 623 | 15,750 | 16,188 | 25.98× |
+| Support authority | 623 | 15,750 | 16,186 | 25.98× |
 
 XML checks confirmed that all process nodes fit on the page, no process cards
 overlap, all arrow endpoints reference process cards, and routes stay within

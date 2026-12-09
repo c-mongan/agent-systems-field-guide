@@ -27,7 +27,7 @@
           <mxGeometry as="geometry" x="24" y="419" width="746" height="16" />
         </mxCell>
         <mxCell id="dispatch-header" value="B   CONTROLLED EXECUTION" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#172033;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="150" y="267" width="185" height="19" />
+          <mxGeometry as="geometry" x="350" y="263" width="185" height="16" />
         </mxCell>
         <mxCell id="ticket" value="&lt;b style=&quot;font-size:15px&quot;&gt;Ticket evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Untrusted input&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="24" y="110" width="164" height="48" />
@@ -44,10 +44,10 @@
         <mxCell id="approval" value="&lt;b style=&quot;font-size:15px&quot;&gt;Approve exactly&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Authenticated approval;&lt;br&gt;proposal digest + expiry&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="606" y="134" width="164" height="72" />
         </mxCell>
-        <mxCell id="reject" value="&lt;b style=&quot;font-size:15px&quot;&gt;Stop&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Invalid, denied, or expired:&lt;br&gt;no write dispatch&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1;" vertex="1" parent="1">
+        <mxCell id="shadow" value="&lt;b style=&quot;font-size:15px&quot;&gt;Read-only shadow&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Log what would happen;&lt;br&gt;never call refund API&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#0F9D8A;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="24" y="302" width="164" height="72" />
         </mxCell>
-        <mxCell id="shadow" value="&lt;b style=&quot;font-size:15px&quot;&gt;Read-only shadow&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Log what would happen;&lt;br&gt;never call refund API&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#0F9D8A;strokeWidth=1;" vertex="1" parent="1">
+        <mxCell id="reject" value="&lt;b style=&quot;font-size:15px&quot;&gt;Stop&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Invalid, denied, or expired:&lt;br&gt;no write dispatch&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="218" y="302" width="164" height="72" />
         </mxCell>
         <mxCell id="dispatch" value="&lt;b style=&quot;font-size:15px&quot;&gt;Write dispatcher&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Budget exhausted?&lt;br&gt;Block new tool calls&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#0F9D8A;strokeWidth=2;" vertex="1" parent="1">
@@ -87,27 +87,27 @@
         <mxCell id="validate-to-approval" edge="1" parent="1" source="validate" target="approval" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="validate-to-reject" edge="1" parent="1" source="validate" target="reject" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#D97706;dashed=1;exitX=0.25;exitY=1;exitPerimeter=0;entryX=0.4;entryY=0;entryPerimeter=0;">
+        <mxCell id="validate-to-shadow" edge="1" parent="1" source="validate" target="shadow" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=0.15;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="453" y="233" />
-              <mxPoint x="90" y="233" />
+              <mxPoint x="437" y="233" />
+              <mxPoint x="106" y="233" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="validate-to-reject" edge="1" parent="1" source="validate" target="reject" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#D97706;dashed=1;exitX=0.48;exitY=1;exitPerimeter=0;entryX=0.32;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="491" y="249" />
+              <mxPoint x="270" y="249" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="approval-to-reject" edge="1" parent="1" source="approval" target="reject" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#D97706;dashed=1;exitX=0.18;exitY=1;exitPerimeter=0;entryX=0.65;entryY=0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="636" y="249" />
-              <mxPoint x="131" y="249" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="approval-to-shadow" edge="1" parent="1" source="approval" target="shadow" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=0.42;exitY=1;exitPerimeter=0;entryX=0.75;entryY=0;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1">
-            <Array as="points">
-              <mxPoint x="675" y="263" />
-              <mxPoint x="341" y="263" />
+              <mxPoint x="636" y="263" />
+              <mxPoint x="325" y="263" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -152,14 +152,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="shadow-label" value="Valid · read-only" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="159" y="216" width="180" height="16" />
+        </mxCell>
         <mxCell id="invalid" value="Invalid" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="266" y="216" width="120" height="16" />
+          <mxGeometry as="geometry" x="342" y="233" width="120" height="16" />
         </mxCell>
         <mxCell id="denied" value="Denied or expired" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="151" y="233" width="200" height="16" />
-        </mxCell>
-        <mxCell id="shadow-label" value="Approved • read-only" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="397" y="247" width="180" height="16" />
+          <mxGeometry as="geometry" x="390" y="247" width="200" height="16" />
         </mxCell>
         <mxCell id="write-label" value="Approved • write enabled" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="559" y="262" width="160" height="16" />

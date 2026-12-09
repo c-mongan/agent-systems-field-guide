@@ -216,7 +216,7 @@ def authority() -> bytes:
     sheet.lane("inputs-lane", 88, 136, "A   EVIDENCE, PROPOSAL, AND AUTHORIZATION", BLUE)
     sheet.lane("dispatch-lane", 288, 97, "", TEAL)
     sheet.lane("result-lane", 414, 105, "C   PROVIDER OUTCOMES", VIOLET)
-    sheet.text("dispatch-header", 150, 267, 185, 19, "B   CONTROLLED EXECUTION", bold=True)
+    sheet.text("dispatch-header", 350, 263, 185, 16, "B   CONTROLLED EXECUTION", bold=True)
     sheet.card("ticket", 24, 110, "Ticket evidence", "Untrusted input", BLUE, h=48)
     sheet.card("snapshot", 24, 169, "Account snapshot", "Versioned facts", BLUE, h=48)
     sheet.card(
@@ -241,10 +241,8 @@ def authority() -> bytes:
         AMBER,
         gate=True,
     )
-    sheet.card("reject", 24, 302, "Stop", "Invalid, denied, or expired:<br>no write dispatch", AMBER)
-    sheet.card(
-        "shadow", 218, 302, "Read-only shadow", "Log what would happen;<br>never call refund API", TEAL
-    )
+    sheet.card("shadow", 24, 302, "Read-only shadow", "Log what would happen;<br>never call refund API", TEAL)
+    sheet.card("reject", 218, 302, "Stop", "Invalid, denied, or expired:<br>no write dispatch", AMBER)
     sheet.card(
         "dispatch", 412, 302, "Write dispatcher", "Budget exhausted?<br>Block new tool calls", TEAL, gate=True
     )
@@ -281,9 +279,9 @@ def authority() -> bytes:
     sheet.edge("snapshot", "proposal", "r", (0, 0.75), (204, 193), (204, 188))
     sheet.edge("proposal", "validate", "r", "l")
     sheet.edge("validate", "approval", "r", "l")
-    sheet.edge("validate", "reject", (0.25, 1), (0.40, 0), (453, 233), (90, 233), loop=True)
-    sheet.edge("approval", "reject", (0.18, 1), (0.65, 0), (636, 249), (131, 249), loop=True)
-    sheet.edge("approval", "shadow", (0.42, 1), (0.75, 0), (675, 263), (341, 263))
+    sheet.edge("validate", "shadow", (0.15, 1), "t", (437, 233), (106, 233))
+    sheet.edge("validate", "reject", (0.48, 1), (0.32, 0), (491, 249), (270, 249), loop=True)
+    sheet.edge("approval", "reject", (0.18, 1), (0.65, 0), (636, 263), (325, 263), loop=True)
     sheet.edge("approval", "dispatch", (0.78, 1), "t", (734, 280), (494, 280))
     sheet.edge("dispatch", "ledger", "r", (0, 0.41))
     sheet.edge("ledger", "reconcile", (0.10, 1), "t", (622, 400), (300, 400), loop=True)
@@ -291,9 +289,9 @@ def authority() -> bytes:
     sheet.edge("ledger", "provider", "b", "t")
     sheet.edge("provider", "completed", "l", "r")
     sheet.edge("provider", "reconcile", "b", "b", (688, 526), (300, 526), loop=True)
-    sheet.text("invalid", 266, 216, 120, 16, "Invalid")
-    sheet.text("denied", 151, 233, 200, 16, "Denied or expired")
-    sheet.text("shadow-label", 397, 247, 180, 16, "Approved • read-only")
+    sheet.text("shadow-label", 159, 216, 180, 16, "Valid · read-only")
+    sheet.text("invalid", 342, 233, 120, 16, "Invalid")
+    sheet.text("denied", 390, 247, 200, 16, "Denied or expired")
     sheet.text("write-label", 559, 262, 160, 16, "Approved • write enabled")
     sheet.text("existing", 352, 383, 220, 16, "Existing pending or unknown")
     sheet.text("replay", 523, 400, 126, 16, "Completed replay")
