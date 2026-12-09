@@ -1,6 +1,8 @@
 # Evaluation method
 
-An architecture eval asks whether a boundary improves the system. It does not ask whether one answer looks impressive.
+An architecture evaluation tests whether a component or responsibility change improves the system. One good answer is not enough.
+
+An eval is a scored test. A grader applies the scoring rules. A trace records what happened. See the [glossary](../glossary.md) for related terms.
 
 ## Freeze the comparison
 
@@ -97,5 +99,7 @@ agent-guide eval compare baseline.jsonl candidate.jsonl
 ```
 
 Read the [trace contract](traces.md), [lab results](lab-results.md), and [live provider protocol](live-provider-protocol.md).
+
+Use the [official evaluation examples](../examples-and-templates.md#evaluation-and-observation) to implement graders. The [dated vendor guidance](../vendor-research.md) records current product-specific options.
 
 **Evidence:** `skill-lift-eval`, `blind-comparison`, `microsoft-agent-evaluation`

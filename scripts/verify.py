@@ -143,6 +143,7 @@ def _markdown(report: dict[str, Any]) -> str:
         f"- Profile: `{report['profile']}`",
         f"- Generated: `{report['generated_at']}`",
         f"- Source commit: `{report['source_commit']}`",
+        f"- Working tree changes present: `{report['source_dirty']}`",
         f"- Python: `{report['python']}`",
         f"- Platform: `{report['platform']}`",
         f"- Result: **{'PASS' if report['ok'] else 'FAIL'}**",
@@ -198,6 +199,11 @@ def _markdown(report: dict[str, Any]) -> str:
 def _git_commit(env: dict[str, str]) -> str:
     step = _run("git-head", ["git", "rev-parse", "HEAD"], env=env)
     return step.stdout.strip() if step.ok else "uncommitted"
+
+
+def _git_dirty(env: dict[str, str]) -> bool | None:
+    step = _run("git-status", ["git", "status", "--porcelain"], env=env)
+    return bool(step.stdout.strip()) if step.ok else None
 
 
 def run(profile: str, report_dir: Path) -> int:
@@ -261,6 +267,9 @@ def run(profile: str, report_dir: Path) -> int:
             _run("repository", [*cli, "check", "."], env=env),
             _run("frozen-labs", [*cli, "lab", "run", "all", "--root", "."], env=env),
             _run("diagram-drift", [*cli, "diagrams", "check", "--root", "."], env=env),
+            _run(
+                "delivery-diagram-drift", [PYTHON, "scripts/build_delivery_diagrams.py", "--check"], env=env
+            ),
         ]
     )
 
@@ -271,6 +280,7 @@ def run(profile: str, report_dir: Path) -> int:
             "code-migration",
             "security-review",
             "release-engineering",
+            "support-resolution",
         ):
             steps.append(_example_step(example, env=env, work_dir=work_dir))
         steps.append(
@@ -293,6 +303,7 @@ def run(profile: str, report_dir: Path) -> int:
         "profile": profile,
         "generated_at": datetime.now(UTC).isoformat(),
         "source_commit": _git_commit(env),
+        "source_dirty": _git_dirty(env),
         "python": platform.python_version(),
         "platform": platform.platform(),
         "ok": all(step.ok for step in steps),

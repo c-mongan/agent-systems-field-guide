@@ -1,6 +1,6 @@
 # Routing boundaries
 
-Raw catalogue count is a weak metric. Overlap is the stronger signal.
+Routing selects a tool, skill, or agent for a request. Count how often descriptions match the same task, not only how many descriptions exist.
 
 Fifty skills can work well when a normal request clearly matches one or two. Ten skills can fail when six descriptions claim the same work.
 
@@ -61,5 +61,7 @@ Do not test only with prompts copied from the descriptions. Use natural requests
 ## The flagship lab
 
 [Lab 04](../../labs/04-overlapping-skills/README.md) keeps six capabilities constant and changes only descriptions and boundaries. Its deterministic router improves from 37.5% to 95.8% accuracy on 24 frozen cases. This is a reproducible structural result, not a claim about every model.
+
+Compare the [official handoff examples](../examples-and-templates.md#workflows-and-handoffs) when your task needs an agent-to-agent transfer. A handoff is not a permission grant.
 
 **Evidence:** `overlap-not-count`, `skill-lift-eval`, `skill-catalog-filtering`

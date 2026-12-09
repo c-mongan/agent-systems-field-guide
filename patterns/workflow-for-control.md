@@ -8,6 +8,8 @@ evidence:
 
 Use a workflow when the system must guarantee order, state, approval, retry, or side effects.
 
+A side effect changes an external system. A saved checkpoint alone does not prevent the change from happening twice.
+
 ## Pattern
 
 ```text
@@ -50,5 +52,7 @@ Do not encode the whole reasoning method into fixed workflow code. Let a skill o
 ## Proof
 
 Inject a failure after every step. Verify resume, no duplicate side effects, preserved approvals, and correct rollback.
+
+The [approval and checkpoint samples](../docs/examples-and-templates.md#workflows-and-handoffs) provide concrete implementation starting points. Test the actual storage backend before production use.
 
 **Evidence:** `skill-v-workflow`, `microsoft-agent-evaluation`

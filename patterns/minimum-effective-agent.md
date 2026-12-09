@@ -46,4 +46,6 @@ A single agent is not a rule forever. Split when evidence shows a real permissio
 
 Compare the one-agent baseline with the proposed boundary on the same cases. Track task success, latency, tokens, tool calls, and new failure modes.
 
+The [official one-agent starting points](../docs/examples-and-templates.md#start-with-one-agent) let you test a tool loop before adding separate workers.
+
 **Evidence:** `start-single-agent`, `subagent-isolation`

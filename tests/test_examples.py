@@ -18,7 +18,13 @@ def load_module(name: str) -> ModuleType:
 
 
 def test_examples_match_frozen_output() -> None:
-    for name in ("incident-response", "code-migration", "security-review", "release-engineering"):
+    for name in (
+        "incident-response",
+        "code-migration",
+        "security-review",
+        "release-engineering",
+        "support-resolution",
+    ):
         module = load_module(name)
         data = json.loads((ROOT / "examples" / name / "fixtures" / "input.json").read_text())
         expected = json.loads((ROOT / "examples" / name / "expected" / "output.json").read_text())

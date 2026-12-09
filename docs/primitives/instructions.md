@@ -61,7 +61,7 @@ These are heuristics, not limits:
 - changing one procedure breaks unrelated work;
 - maintainers cannot say which rules are universal.
 
-A rough size of 150–200 lines is a useful review point for many repositories, but the activation pattern matters more than the number.
+A rough size of 150 to 200 lines is a local review prompt, not a limit. Which tasks need the rules matters more than line count.
 
 ## Verification
 
@@ -95,5 +95,7 @@ migration skill
 ```
 
 The instructions define the ground rules. The skill owns the specialist method.
+
+See the [instruction and skill examples](../examples-and-templates.md#skills-and-references). Keep product-specific file names and loading rules in the [vendor matrix](../vendor-matrix.md).
 
 **Evidence:** `progressive-disclosure`, `start-single-agent`

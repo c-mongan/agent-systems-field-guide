@@ -206,5 +206,149 @@
     "title": "About agent skills",
     "type": "official-docs",
     "url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills"
+  },
+  {
+    "id": "anthropic-delivery-2026",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "How Anthropic's engineers turn ideas into AI agents",
+    "type": "official-guide",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+  },
+  {
+    "id": "anthropic-tool-design",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Writing effective tools for agents",
+    "type": "official-guide",
+    "url": "https://www.anthropic.com/research/writing-tools-for-agents"
+  },
+  {
+    "id": "anthropic-agent-evals",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Demystifying evals for AI agents",
+    "type": "official-guide",
+    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+  },
+  {
+    "id": "anthropic-verification-2026",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "How the Claude Code team thinks about verification",
+    "type": "official-guide",
+    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
+  },
+  {
+    "id": "google-adk-resume-2026",
+    "publisher": "Google",
+    "reviewed": "2026-12-09",
+    "title": "ADK resumability",
+    "type": "official-docs",
+    "url": "https://adk.dev/runtime/resume/"
+  },
+  {
+    "id": "google-adk-confirmation-2026",
+    "publisher": "Google",
+    "reviewed": "2026-12-09",
+    "title": "ADK tool confirmation",
+    "type": "official-docs",
+    "url": "https://adk.dev/tools-custom/confirmation/"
+  },
+  {
+    "id": "foundry-resilience-2026",
+    "publisher": "Microsoft",
+    "reviewed": "2026-12-09",
+    "title": "Long-running agent resilience",
+    "type": "official-docs",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-resilience"
+  },
+  {
+    "id": "openai-approval-2026",
+    "publisher": "OpenAI",
+    "reviewed": "2026-12-09",
+    "title": "Human-in-the-loop approval state and recovery",
+    "type": "official-docs",
+    "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/"
+  },
+  {
+    "id": "openai-evals-2026",
+    "publisher": "OpenAI",
+    "reviewed": "2026-12-09",
+    "title": "Evaluation best practices",
+    "type": "official-docs",
+    "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+  },
+  {
+    "id": "anthropic-harness-design-2026",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Harness design for long-running apps",
+    "type": "official-research",
+    "url": "https://www.anthropic.com/research/harness-design-long-running-apps"
+  },
+  {
+    "id": "mcp-spec-2026-07-28",
+    "publisher": "MCP",
+    "reviewed": "2026-12-09",
+    "title": "MCP architecture, revision 2026-07-28",
+    "type": "specification",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture"
+  },
+  {
+    "id": "a2a-spec-1",
+    "publisher": "A2A Project",
+    "reviewed": "2026-12-09",
+    "title": "A2A specification, observed release 1.0.0",
+    "type": "specification",
+    "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+    "id": "anthropic-single-loop-kit",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Single agent loop kit, release c43796287b83bec847db923f07131d1cc8de750d",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/single-agent-loop-kit/tree/c43796287b83bec847db923f07131d1cc8de750d"
+  },
+  {
+    "id": "anthropic-fold-subagents",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Building agents: When to fold subagents into your main agent loop",
+    "type": "official-guide",
+    "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+  },
+  {
+    "id": "anthropic-unhobbling",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Unhobbling agent harnesses",
+    "type": "official-guide",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+  },
+  {
+    "id": "anthropic-workflow-cookbooks",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Building Effective Agents cookbook, revision 8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/claude-cookbooks/tree/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents"
+  },
+  {
+    "id": "anthropic-minimal-loop",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Minimal API agent, revision 4a4224bdf0e9cfb3332167b69c90457403813625",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/agents"
+  },
+  {
+    "id": "anthropic-research-sdk-demo",
+    "publisher": "Anthropic",
+    "reviewed": "2026-12-09",
+    "title": "Claude Agent SDK demos, revision 826b268506a5f3707623c9e6140b200befcbebae",
+    "type": "official-example",
+    "url": "https://github.com/anthropics/claude-agent-sdk-demos/tree/826b268506a5f3707623c9e6140b200befcbebae"
   }
 ]

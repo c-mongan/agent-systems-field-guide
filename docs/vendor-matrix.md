@@ -2,6 +2,8 @@
 
 Portable concepts come first. Syntax, discovery, inheritance, and loading behaviour vary by harness.
 
+This table retains its **2026-08-24** review date. The [2026-12-09 vendor refresh](vendor-research.md) covers current agent SDKs, hosted services, and protocols. It did not retest every CLI discovery path in this older table. Recheck a product's current documentation before relying on a path or flag.
+
 | Capability | Claude Code | OpenAI Codex | GitHub Copilot | Gemini CLI | Cursor |
 |---|---|---|---|---|---|
 | Repository instructions | `CLAUDE.md` | `AGENTS.md` | Copilot instructions and `AGENTS.md` | `GEMINI.md` | rules and `AGENTS.md` |

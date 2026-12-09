@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="decomposition-flow" name="Change the boundary, not the file count">
+    <mxGraphModel page="1" pageScale="1" pageWidth="794" pageHeight="559" background="#FFFFFF" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header-accent" value="" style="shape=rect;fillColor=#0B685C;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="24" width="4" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="section" value="04   /   DECOMPOSITION" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="42" y="21" width="720" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Change the boundary, not the file count" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=29;fontColor=#172C42;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="42" y="40" width="720" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Use a trace to find the failure. Change one boundary and keep the test cases fixed." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="42" y="79" width="720" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="diagnosis-back" value="" style="rounded=1;arcSize=12;fillColor=#F7E7E6;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="115" width="234" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="diagnosis-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik0xNCAzdjRhMSAxIDAgMCAwIDEgMWg0IiAvPgogIDxuczA6cGF0aCBkPSJNMTIgMjFoLTVhMiAyIDAgMCAxIC0yIC0ydi0xNGEyIDIgMCAwIDEgMiAtMmg3bDUgNXY0LjUiIC8+CiAgPG5zMDpwYXRoIGQ9Ik0xNCAxNy41YTIuNSAyLjUgMCAxIDAgNSAwYTIuNSAyLjUgMCAxIDAgLTUgMCIgLz4KICA8bnMwOnBhdGggZD0iTTE4LjUgMTkuNWwyLjUgMi41IiAvPgo8L25zMDpzdmc+;" vertex="1" parent="1">
+          <mxGeometry x="37" y="123" width="18" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="diagnosis-label" value="01   TRACE SIGNAL" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="61" y="116" width="195" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="intervention-back" value="" style="rounded=1;arcSize=12;fillColor=#DDF3EE;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="115" width="234" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="intervention-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik0zIDIxaDRsMTMgLTEzYTEuNSAxLjUgMCAwIDAgLTQgLTRsLTEzIDEzdjQiIC8+CiAgPG5zMDpwYXRoIGQ9Ik0xNC41IDUuNWw0IDQiIC8+CiAgPG5zMDpwYXRoIGQ9Ik0xMiA4bC01IC01bC00IDRsNSA1IiAvPgogIDxuczA6cGF0aCBkPSJNNyA4bC0xLjUgMS41IiAvPgogIDxuczA6cGF0aCBkPSJNMTYgMTJsNSA1bC00IDRsLTUgLTUiIC8+CiAgPG5zMDpwYXRoIGQ9Ik0xNiAxN2wtMS41IDEuNSIgLz4KPC9uczA6c3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry x="289" y="123" width="18" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="intervention-label" value="02   CHANGE TO TEST" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="313" y="116" width="195" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="measurement-back" value="" style="rounded=1;arcSize=12;fillColor=#E5F0F8;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="532" y="115" width="234" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="measurement-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik0zIDEzYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY2YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMWwwIC02IiAvPgogIDxuczA6cGF0aCBkPSJNMTUgOWExIDEgMCAwIDEgMSAtMWg0YTEgMSAwIDAgMSAxIDF2MTBhMSAxIDAgMCAxIC0xIDFoLTRhMSAxIDAgMCAxIC0xIC0xbDAgLTEwIiAvPgogIDxuczA6cGF0aCBkPSJNOSA1YTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXYxNGExIDEgMCAwIDEgLTEgMWgtNGExIDEgMCAwIDEgLTEgLTFsMCAtMTQiIC8+CiAgPG5zMDpwYXRoIGQ9Ik00IDIwaDE0IiAvPgo8L25zMDpzdmc+;" vertex="1" parent="1">
+          <mxGeometry x="541" y="123" width="18" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="measurement-label" value="03   WHAT WOULD IMPROVE?" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="565" y="116" width="195" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="route-0" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="157" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="route-0-title" value="Wrong skill fires" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="162" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="route-0-body" value="Two skills claim the same task" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="186" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="route-1" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="157" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="route-1-title" value="Clarify the skill boundary" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="162" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="route-1-body" value="Name when to use and not use it" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="186" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="route-2" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="532" y="157" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="route-2-title" value="Fewer false starts" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="162" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="route-2-body" value="Count wrong or ambiguous routes" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="186" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="route-0-to-route-1" edge="1" parent="1" source="route-0" target="route-1" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="route-1-to-route-2" edge="1" parent="1" source="route-1" target="route-2" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="context-0" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="221" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="context-0-title" value="Too much context" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="226" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="context-0-body" value="Rare manuals load by default" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="250" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="context-1" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="221" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="context-1-title" value="Open references on demand" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="226" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="context-1-body" value="Keep base procedure in the skill" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="250" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="context-2" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="532" y="221" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="context-2-title" value="Less irrelevant context" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="226" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="context-2-body" value="Track load and preserve task quality" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="250" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="context-0-to-context-1" edge="1" parent="1" source="context-0" target="context-1" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="context-1-to-context-2" edge="1" parent="1" source="context-1" target="context-2" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-0" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="285" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-0-title" value="Exact work repeats" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="290" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-0-body" value="Model keeps joining and sorting" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="314" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-1" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="285" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-1-title" value="Use a script or tool" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="290" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-1-body" value="Return a compact, tested result" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="314" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-2" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="532" y="285" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-2-title" value="Less repeated exact work" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="290" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-2-body" value="Compare calls, tokens, and latency" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="314" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-0-to-mechanics-1" edge="1" parent="1" source="mechanics-0" target="mechanics-1" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanics-1-to-mechanics-2" edge="1" parent="1" source="mechanics-1" target="mechanics-2" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="order-0" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="349" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="order-0-title" value="A write slips through" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="354" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="order-0-body" value="Prose must enforce an approval" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="378" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="order-1" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="349" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="order-1-title" value="Use a workflow gate" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="354" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="order-1-body" value="Make approval and retry explicit" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="378" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="order-2" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="532" y="349" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="order-2-title" value="Fewer unsafe effects" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="354" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="order-2-body" value="Count blocked and repeated writes" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="378" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="order-0-to-order-1" edge="1" parent="1" source="order-0" target="order-1" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="order-1-to-order-2" edge="1" parent="1" source="order-1" target="order-2" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-0" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="413" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-0-title" value="Reasoning gets crowded" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="418" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-0-body" value="Independent evidence fills context" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="442" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-1" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="413" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-1-title" value="Try a bounded worker" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="418" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-1-body" value="Give it a clear result contract" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="442" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-2" value="" style="rounded=1;arcSize=12;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="532" y="413" width="234" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-2-title" value="Cleaner useful evidence" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="418" width="216" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-2-body" value="Check quality and coordination cost" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="442" width="218" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-0-to-isolate-1" edge="1" parent="1" source="isolate-0" target="isolate-1" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="isolate-1-to-isolate-2" edge="1" parent="1" source="isolate-1" target="isolate-2" style="noEdgeStyle=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;strokeWidth=2;strokeColor=#475C70;endArrow=block;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inputs-rule" value="" style="shape=rect;fillColor=#963D3D;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="477" width="234" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="inputs-check-title" value="FREEZE THE INPUT" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#963D3D;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="28" y="481" width="234" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="inputs-check-detail" value="Keep case IDs and policy fixed." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="28" y="499" width="234" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="variable-rule" value="" style="shape=rect;fillColor=#0B685C;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="477" width="234" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="variable-check-title" value="CHANGE ONE VARIABLE" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="280" y="481" width="234" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="variable-check-detail" value="Leave other boundaries alone." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="280" y="499" width="234" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="regression-rule" value="" style="shape=rect;fillColor=#205981;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="532" y="477" width="234" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="regression-check-title" value="CHECK FOR REGRESSIONS" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="532" y="481" width="234" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="regression-check-detail" value="Look beyond the target metric." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="532" y="499" width="234" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="footer-rule" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="516" width="738" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="Guide method  /  A change earns its place only if it solves the failure at an acceptable cost." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="28" y="523" width="738" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

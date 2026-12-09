@@ -65,6 +65,21 @@ def test_link_validator_finds_missing(tmp_path: Path) -> None:
     assert len(findings) == 1 and findings[0].code == "LINK-001"
 
 
+def test_link_validator_checks_images_and_encoded_paths(tmp_path: Path) -> None:
+    (tmp_path / "diagram one.svg").write_text("<svg/>")
+    (tmp_path / "a.md").write_text(
+        "![present](diagram%20one.svg)\n"
+        "![missing](missing.png)\n"
+        "![](missing-without-label.svg)\n"
+        "![external](https://example.com/image.png)\n"
+    )
+    findings = validate_links(tmp_path)
+    assert [item.message for item in findings] == [
+        "missing local target: missing.png",
+        "missing local target: missing-without-label.svg",
+    ]
+
+
 def test_ci_validator_rejects_latest(tmp_path: Path) -> None:
     workflow = tmp_path / ".github" / "workflows"
     workflow.mkdir(parents=True)

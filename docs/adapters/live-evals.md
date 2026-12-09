@@ -1,6 +1,6 @@
 # Live adapter evaluation
 
-A command that runs successfully is not an evaluation. A live eval needs frozen cases, repeat runs, a grader, and stored traces.
+A successful command is not an evaluation. A live evaluation needs fixed cases, repeated runs, a grader, and saved traces.
 
 ## Recommended directory
 
@@ -54,5 +54,7 @@ Report all attempts, including:
 ## Reproducibility limit
 
 Providers, model weights, and harness versions can change. A live result is a dated measurement, not a permanent truth. Store version details and rerun important gates after upgrades.
+
+Compare the [official evaluation examples](../examples-and-templates.md#evaluation-and-observation). Do not combine their results with the deterministic lab scores.
 
 **Evidence:** `headless-adapter-controls`, `microsoft-agent-evaluation`

@@ -29,7 +29,7 @@ Community articles can reveal useful problems, but they do not define vendor beh
 
 [`sources/claims.json`](../sources/claims.json) maps each short evidence ID to one or more sources and a statement.
 
-Guide pages reference evidence IDs rather than repeating raw links everywhere. This keeps the prose readable and makes dated product claims easier to audit.
+Guide pages use evidence IDs for factual claims. They also link relevant [official code examples](examples-and-templates.md) near the procedure that uses them. The [research index](../sources/research-index.md) records read scope and version limits.
 
 ## Labels
 
@@ -43,7 +43,7 @@ Guide pages reference evidence IDs rather than repeating raw links everywhere. T
 
 ## Vendor neutrality
 
-A portable claim must survive a change of harness wording.
+A portable claim should remain true when the agent application changes.
 
 Portable:
 
@@ -72,3 +72,5 @@ Recheck:
 - source links when automated link checks fail.
 
 A review date means “checked on this date,” not “guaranteed forever.”
+
+Check public link availability with `scripts/check_reference_links.py --refresh --report sources/reference-link-checks.json`. Without `--refresh`, the script checks the saved report against the current inventory. HTTP success does not prove that the linked text supports a claim.

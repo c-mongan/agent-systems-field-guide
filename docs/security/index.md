@@ -1,6 +1,6 @@
 # Security
 
-Agent architecture changes the attack surface. Skills, references, scripts, tools, MCP servers, hooks, workflows, and subagents all deserve explicit trust boundaries.
+Each added component gives the system another place where untrusted input or code can affect behavior. State which data, code, and callers each component trusts.
 
 ## Treat skills as dependencies
 
@@ -70,5 +70,7 @@ Live traces may contain source code, customer data, credentials, or internal pro
 The release workflow pins GitHub Actions by commit SHA, pins Python quality tools, pins Node.js, and pins `agnix`. Missing release tools are failures.
 
 Static validation is necessary but not sufficient. Behavioural evals must still prove that the architecture helps on representative tasks.
+
+Read the [official protocol and permission examples](../examples-and-templates.md#tools-and-protocols) before integrating a server or tool. Use the [glossary](../glossary.md) for authentication, authorization, idempotency, and prompt injection.
 
 **Evidence:** `skill-security-review`, `pinned-validation`, `mcp-boundary`

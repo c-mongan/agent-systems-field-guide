@@ -1,0 +1,12 @@
+{
+  "case_id": "support-refund-001",
+  "tenant": "shop-demo",
+  "account": "customer-demo",
+  "snapshot_version": "account-v4",
+  "policy_version": "refund-policy-v2",
+  "refundable_cents": 5000,
+  "proposed_cents": 2500,
+  "evidence_ids": ["order-demo", "delivery-confirmation-demo"],
+  "operation_key": "ticket-demo-refund-1",
+  "now": 1800000000
+}

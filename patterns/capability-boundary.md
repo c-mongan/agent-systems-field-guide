@@ -8,6 +8,8 @@ evidence:
 
 Expose a meaningful capability rather than every low-level implementation function.
 
+A capability is a task the caller can request, such as producing a release plan.
+
 ## Problem
 
 Large tool catalogues often mirror internal APIs. The model must reconstruct the client library through many calls, and several tools appear equally relevant.
@@ -53,5 +55,7 @@ Document:
 ## Proof
 
 Measure routing accuracy, calls per task, latency, result size, and operational burden.
+
+Use the [official tool and MCP examples](../docs/examples-and-templates.md#tools-and-protocols) to inspect input, output, and permission contracts.
 
 **Evidence:** `mcp-boundary`, `scripts-for-determinism`

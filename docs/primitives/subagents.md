@@ -1,6 +1,6 @@
 # Subagents
 
-A subagent is a separate context used for a large independent reasoning task.
+A subagent is a worker with separate model context and one bounded task.
 
 The main value is isolation. Parallelism is useful only when the work is actually independent.
 
@@ -10,10 +10,11 @@ At least one benefit should be material:
 
 - the worker needs a large context that would pollute the parent;
 - independent work can run in parallel;
-- the worker needs a restricted or different tool set;
-- the worker needs a different model or reasoning policy;
-- the parent should receive only a compact specialist result;
-- the task needs an explicit responsibility boundary.
+- tool selection or instruction conflict persists after clearer descriptions and on-demand loading;
+- a separate model or reasoning policy improves the paired evaluation;
+- an enforced permission boundary requires a separately scoped worker.
+
+A compact result is a good handoff shape, not evidence that the worker is needed. A different tool set or team owner is not enough either. Filter large tool results before adding a context window.
 
 Examples:
 
@@ -79,7 +80,7 @@ worker 2 needs that hypothesis
 worker 3 needs worker 2's result
 ```
 
-That is a sequence, not a parallel fan-out.
+That is a sequence. Run the steps in order.
 
 ## Measure the isolation benefit
 
@@ -97,4 +98,12 @@ Track:
 
 Lab 05 models the cost of creating workers for work that code can perform: [premature subagents](../../labs/05-premature-subagents/README.md).
 
-**Evidence:** `subagent-isolation`, `start-single-agent`
+The [official agent coordination examples](../examples-and-templates.md#workflows-and-handoffs) show several transfer patterns. A transfer of context does not grant access to data or tools.
+
+## Revisit existing workers
+
+Use the [single-loop refactoring path](../decomposition/single-loop.md) to compare fold, merge, bounded worker tools, and full handoffs. Prefer a bounded tool call when a worker can finish from one brief. Reserve user-facing handoffs for a real conversation or externally controlled service.
+
+Keep independent verification independent. Folding a verifier into the generator's context changes the independence being tested.
+
+**Evidence:** `subagent-isolation`, `start-single-agent`, `single-loop-refactoring`

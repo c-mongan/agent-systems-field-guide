@@ -2,6 +2,8 @@
 
 Use this page when you need a decision in a few minutes.
 
+The [glossary](glossary.md) defines the terms. The [example catalogue](examples-and-templates.md) links each design choice to reviewed upstream code.
+
 ## Pick the smallest boundary
 
 | Situation | Start with | Move up only when |
@@ -92,6 +94,6 @@ Compare quality + cost + safety
 Keep or revert
 ```
 
-A file split is not proof. A new diagram is not proof. A measured improvement on representative cases is proof for that workload.
+A file split or diagram does not prove an improvement. Compare results on representative cases. The result supports only the workload and conditions tested.
 
 **Evidence:** `skill-size-guidance`, `scripts-for-determinism`, `skill-v-workflow`, `subagent-isolation`, `skill-lift-eval`

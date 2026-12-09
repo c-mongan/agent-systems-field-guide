@@ -2,13 +2,29 @@
 
 ![Agent architecture spectrum](diagrams/hero.svg)
 
-A vendor-neutral, executable guide for deciding when to use instructions, skills, references, code, tools, MCP, hooks, workflows, subagents, and specialist agents.
+A vendor-neutral guide with runnable checks. Use it to decide when you need instructions, skills, references, code, tools, MCP, hooks, workflows, or separate agents.
 
-> **Use the smallest primitive that fixes a measured failure.**
+> **Use the smallest building block that fixes a measured failure.**
 
-The repo combines plain-English architecture guidance with frozen labs, runnable examples, live harness adapters, source-backed claims, and fail-closed verification.
+The repository has design guidance, fixed test cases, runnable examples, and adapters for agent command-line tools. Required checks fail when a tool is missing. The [glossary](docs/glossary.md) defines technical terms.
 
-## The doctrine
+## Start with your idea
+
+Read [Build an agent system](docs/start-here.md) for a guided path through discovery, architecture, tool and authority contracts, evaluation, shadow testing, rollout, and operations.
+
+Point a coding agent at that entry page and the portable [agent-delivery skill](.agents/skills/agent-delivery/SKILL.md). Use the [design packet](docs/delivery/design-packet.md) to record requirements, decisions, acceptance criteria, and named release ownership.
+
+The [support resolution example](examples/support-resolution/README.md) shows how code checks proposals and approvals before an action. The [incident walkthrough](docs/delivery/incident-walkthrough.md) shows when to remain read-only. Choose a framework by its [state, permission, and recovery behavior](docs/frameworks.md), not popularity.
+
+Use the [official examples and templates](docs/examples-and-templates.md) for a focused next step. The [dated vendor guidance](docs/vendor-research.md) covers Google, Anthropic, Microsoft, and OpenAI.
+
+Already have a router and several domain agents? Use [Refactor toward one loop](docs/decomposition/single-loop.md). It applies Anthropic's migration kit through a frozen comparison, not a rule to remove every subagent.
+
+![Agent delivery lifecycle](diagrams/delivery-lifecycle.png)
+
+All ten guide diagrams have [editable draw.io source, PNG/SVG renders, and review notes](diagrams/delivery-notes.md). They use Aymen Furter's pitch, licensed-assets, and four-pass review workflow. The [research coverage index](sources/research-index.md) records complete reads, partial reads, redirects, and source limits.
+
+## The working rule
 
 ```text
 Start with one capable agent
@@ -59,7 +75,7 @@ Script performs exact work
 Skill interprets evidence
 ```
 
-Do not add a skill that only says “run this command” unless discovery itself measurably helps.
+Do not add a skill that only says "run this command" unless the skill helps the agent find the right command.
 
 ### When should `SKILL.md` use references?
 
@@ -67,7 +83,7 @@ Move content into a reference when it is conditional, the skill can state a clea
 
 The Agent Skills specification recommends keeping `SKILL.md` under 500 lines and below about 5,000 tokens. Treat this as an upper bound, not a target.
 
-## Proof, not vibes
+## Reproducible evidence
 
 Six controlled labs change one architecture variable at a time.
 
@@ -88,12 +104,13 @@ Start with the [lab index](labs/README.md) and the [flagship routing walkthrough
 
 ## Realistic examples
 
-The examples are not weather demos or one-call wrappers.
+Each example separates exact code from decisions that still need judgment.
 
 - [Production incident](examples/incident-response/README.md) — correlate gateway, application, database, and provider evidence without inventing an upstream root cause.
 - [Large code migration](examples/code-migration/README.md) — separate safe codemods from semantic rewrites and rollout risk.
 - [Authentication security review](examples/security-review/README.md) — run exact policy checks before open-ended security judgment.
 - [Release engineering](examples/release-engineering/README.md) — calculate dependency propagation and publish order, then hand side effects to a workflow.
+- [Support resolution](examples/support-resolution/README.md) — validate an untrusted proposal, bind approval, enforce shadow and budgets, and stop uncertain writes for reconciliation.
 
 Each example has a frozen input, deterministic script, expected output, and a clear boundary between code and agent judgment.
 
@@ -105,8 +122,8 @@ patterns/      recommended architecture patterns
 anti-patterns/ failure modes and repair guidance
 labs/          six frozen before/after structural experiments
 evals/         provider-neutral trace schema and paired comparison
-examples/      four runnable real-world examples
-diagrams/      deterministic accessible SVGs
+examples/      five runnable real-world examples
+diagrams/      ten editable draw.io sheets, PNG/SVG renders and asset credits
 sources/       dated source and claim ledger
 src/           CLI, validators, adapters, labs and exporters
 tests/         unit, integration and drift tests
@@ -138,9 +155,9 @@ python scripts/verify.py --profile release --report-dir reports/ci
 
 GitHub Actions, Python quality tools, Node.js, and agnix are pinned. CI rejects floating `latest`, mutable action tags, and known silent-skip patterns.
 
-## Live harness adapters
+## Adapters for agent command-line tools
 
-The repo includes bounded command builders, output parsers, and an explicit runner for Claude Code, Codex, and Gemini CLI.
+The repository can build commands, parse outputs, and run Claude Code, Codex, and Gemini CLI under explicit limits.
 
 Render without execution:
 
@@ -159,7 +176,7 @@ agent-guide adapter run codex "Route this case" \
   --execute
 ```
 
-The runner uses no shell, has a hard timeout, prefers read-only or plan-style defaults, stores raw artifacts, and hashes prompts in summary records.
+The runner does not use a shell. It sets a timeout and defaults to read-only or plan modes where supported. It saves raw outputs and stores prompt hashes in summary records.
 
 No live provider score is committed because this build did not run a fixed-model benchmark. See the [live provider protocol](docs/evaluation/live-provider-protocol.md).
 
@@ -177,16 +194,19 @@ The dated [evidence ledger](sources/README.md) covers Agent Skills, Anthropic, O
 
 ## Read next
 
-1. [Quick reference](docs/quick-reference.md)
-2. [Mental model](docs/mental-model.md)
-3. [Primitive guide](docs/primitives/index.md)
-4. [Decomposition method](docs/decomposition/index.md)
-5. [Evaluation method](docs/evaluation/index.md)
-6. [Vendor matrix](docs/vendor-matrix.md)
-7. [Limits](docs/limits.md)
+1. [Build an agent system](docs/start-here.md)
+2. [Quick reference](docs/quick-reference.md)
+3. [Mental model](docs/mental-model.md)
+4. [Primitive guide](docs/primitives/index.md)
+5. [Decomposition method](docs/decomposition/index.md)
+6. [Evaluation method](docs/evaluation/index.md)
+7. [Vendor matrix](docs/vendor-matrix.md)
+8. [Limits](docs/limits.md)
 
 ## Status
 
 Version `0.4.0` contains a complete structural proof suite and publication-ready field-guide content. The verification report records the checks actually executed for this release. Live model results remain intentionally separate.
+
+The delivery extension adds a source-backed operating method, reusable artifacts, a controlled-write simulation, and official framework comparisons. It does not claim that a real agent or payment integration has been deployed.
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

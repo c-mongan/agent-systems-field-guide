@@ -155,5 +155,71 @@
       "microsoft-skills-workflows"
     ],
     "statement": "Large shared skill libraries can be filtered, deduplicated, and cached before exposure to a requesting agent."
+  },
+  {
+    "class": "official",
+    "id": "delivery-lifecycle",
+    "sources": ["anthropic-delivery-2026"],
+    "statement": "Anthropic's five-phase, thirteen-step delivery method separates use-case fit and readiness, discovery and design, prototype and evaluation, production shadow, sign-off, rollout, and maintenance."
+  },
+  {
+    "class": "official",
+    "id": "tool-contracts",
+    "sources": ["anthropic-tool-design", "anthropic-delivery-2026"],
+    "statement": "Design tools around tasks, make inputs and errors unambiguous, evaluate realistic use, and agree read/write entitlements and human checkpoints before production testing."
+  },
+  {
+    "class": "official",
+    "id": "agent-eval-design",
+    "sources": ["anthropic-agent-evals", "anthropic-delivery-2026"],
+    "statement": "Use versioned representative cases, outcome-based graders, held-out checks, trace inspection, and explicit treatment of corrected ground truth when comparing agent changes."
+  },
+  {
+    "class": "heuristic",
+    "id": "verification-integrity",
+    "sources": ["anthropic-verification-2026"],
+    "statement": "Keep protected acceptance checks outside a candidate's unilateral control and review changes to verifiers rather than accepting a passing result alone."
+  },
+  {
+    "class": "official",
+    "id": "vendor-recovery-2026",
+    "sources": ["google-adk-resume-2026", "foundry-resilience-2026", "openai-approval-2026"],
+    "statement": "As checked on 2026-12-09, recovery and approval state do not by themselves guarantee exactly-once external actions; interrupted tools or handlers can run again."
+  },
+  {
+    "class": "official",
+    "id": "vendor-approval-2026",
+    "sources": ["google-adk-confirmation-2026", "openai-approval-2026"],
+    "statement": "As checked on 2026-12-09, confirmation needs backend compatibility and approvals need trusted storage, authenticated reviewers, exact-call binding, and replay handling."
+  },
+  {
+    "class": "official",
+    "id": "vendor-evaluation-2026",
+    "sources": ["openai-evals-2026", "anthropic-harness-design-2026"],
+    "statement": "As checked on 2026-12-09, evaluate intermediate decisions and final outcomes, calibrate graders, and measure each added coordination component rather than assuming it helps."
+  },
+  {
+    "class": "specification",
+    "id": "protocol-revisions-2026",
+    "sources": ["mcp-spec-2026-07-28", "a2a-spec-1"],
+    "statement": "On 2026-12-09 the reviewed protocol pages identified MCP revision 2026-07-28 and A2A release 1.0.0; protocol interoperability does not implement business authorization or durable workflow state."
+  },
+  {
+    "class": "official",
+    "id": "single-loop-refactoring",
+    "sources": ["anthropic-single-loop-kit", "anthropic-fold-subagents"],
+    "statement": "As checked on 2026-12-09, audit existing domain agents for folding, merging, bounded tool calls, or retained handoffs. Team ownership alone does not justify a separate loop; retain measured context, independence, tool-conflict benefits, and actual authority boundaries."
+  },
+  {
+    "class": "official",
+    "id": "single-loop-evaluation",
+    "sources": ["anthropic-single-loop-kit", "anthropic-fold-subagents"],
+    "statement": "Compare one refactoring change against the last kept version on frozen outcome cases. Inspect per-case regressions, affected chains, neighboring domains, changed writes and routes, harness errors, and skill ablation rather than accepting an aggregate score alone."
+  },
+  {
+    "class": "official",
+    "id": "harness-simplification",
+    "sources": ["anthropic-unhobbling"],
+    "statement": "As checked on 2026-12-09, Anthropic recommends evaluating removal of obsolete prompts, redundant reviews, and mandatory delegation while retaining completion checks, approvals, and boundary-enforcing tools."
   }
 ]

@@ -13,7 +13,7 @@ The core profile verifies:
 - Agent Skills structure;
 - CI pinning rules;
 - six frozen structural labs;
-- four deterministic examples;
+- five deterministic examples;
 - diagram drift;
 - knowledge export.
 

@@ -2,3 +2,4 @@ coverage==7.13.3
 mypy==1.19.0
 pytest==9.0.3
 ruff==0.14.10
+setuptools==84.2.1

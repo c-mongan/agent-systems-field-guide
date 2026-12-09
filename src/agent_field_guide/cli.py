@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import shlex
+import subprocess
 import sys
 from pathlib import Path
 
@@ -197,7 +198,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "diagrams":
         root = _root(args.root)
         if args.diagrams_command == "build":
-            names = sorted(build_diagrams(root / "diagrams"))
+            try:
+                names = sorted(build_diagrams(root / "diagrams"))
+            except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
+                print(stable_json({"ok": False, "error": str(error)}), file=sys.stderr)
+                return 2
             print(json.dumps({"built": names}, indent=2))
             return 0
         drift = check_diagrams(root / "diagrams")

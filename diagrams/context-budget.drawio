@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="context-budget" name="Load useful context, not everything">
+    <mxGraphModel page="1" pageScale="1" pageWidth="794" pageHeight="559" background="#FFFFFF" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header-accent" value="" style="shape=rect;fillColor=#0B685C;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="24" width="4" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="section" value="06   /   CONTEXT BUDGET" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="42" y="21" width="720" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Load useful context, not everything" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=29;fontColor=#172C42;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="42" y="40" width="720" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Give useful material space. Do not spend the window on unrelated files." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="42" y="79" width="720" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik0xNSAzdjRhMSAxIDAgMCAwIDEgMWg0IiAvPgogIDxuczA6cGF0aCBkPSJNMTggMTdoLTdhMiAyIDAgMCAxIC0yIC0ydi0xMGEyIDIgMCAwIDEgMiAtMmg0bDUgNXY3YTIgMiAwIDAgMSAtMiAyIiAvPgogIDxuczA6cGF0aCBkPSJNMTYgMTd2MmEyIDIgMCAwIDEgLTIgMmgtN2EyIDIgMCAwIDEgLTIgLTJ2LTEwYTIgMiAwIDAgMSAyIC0yaDIiIC8+CjwvbnMwOnN2Zz4=;" vertex="1" parent="1">
+          <mxGeometry x="32" y="120" width="23" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-title" value="Eager: load everything first" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=19;fontColor=#172C42;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="65" y="118" width="700" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-intro" value="The task competes with material it will not use." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="32" y="147" width="726" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-capacity" value="" style="shape=rect;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="32" y="176" width="732" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-tick-215" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="215" y="226" width="1" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-tick-398" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="398" y="226" width="1" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-tick-581" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="581" y="226" width="1" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik01IDE5bDIuNzU3IC03LjM1MWExIDEgMCAwIDEgLjkzNiAtLjY0OWgxMi4zMDdhMSAxIDAgMCAxIC45ODYgMS4xNjRsLS45OTYgNS4yMTFhMiAyIDAgMCAxIC0xLjk2NCAxLjYyNWgtMTQuMDI2YTIgMiAwIDAgMSAtMiAtMnYtMTFhMiAyIDAgMCAxIDIgLTJoNGwzIDNoN2EyIDIgMCAwIDEgMiAydjIiIC8+CjwvbnMwOnN2Zz4=;" vertex="1" parent="1">
+          <mxGeometry x="32" y="253" width="23" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-title" value="On demand: open only what helps" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=19;fontColor=#172C42;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="65" y="251" width="700" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-intro" value="The same task has room to reason and act." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="32" y="280" width="726" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-capacity" value="" style="shape=rect;fillColor=#F4F7FA;strokeColor=#CBD7E0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="32" y="309" width="732" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-tick-215" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="215" y="359" width="1" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-tick-398" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="398" y="359" width="1" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-tick-581" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="581" y="359" width="1" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-32" value="Catalogue" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#205981;fontStyle=1;fillColor=#E5F0F8;strokeColor=#205981;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="32" y="176" width="126" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-158" value="Active skill" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#0B685C;fontStyle=1;fillColor=#DDF3EE;strokeColor=#0B685C;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="158" y="176" width="156" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-314" value="Needed facts" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#5D507C;fontStyle=1;fillColor=#EEEBF6;strokeColor=#5D507C;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="314" y="176" width="124" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-438" value="Other skills" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#963D3D;fontStyle=1;fillColor=#F7E7E6;strokeColor=#963D3D;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="438" y="176" width="175" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-613" value="Unused details" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#8A520B;fontStyle=1;fillColor=#F7ECD7;strokeColor=#8A520B;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="613" y="176" width="151" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-32" value="Catalogue" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#205981;fontStyle=1;fillColor=#E5F0F8;strokeColor=#205981;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="32" y="309" width="126" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-158" value="Active skill" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#0B685C;fontStyle=1;fillColor=#DDF3EE;strokeColor=#0B685C;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="158" y="309" width="156" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-314" value="Needed facts" style="shape=rect;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#5D507C;fontStyle=1;fillColor=#EEEBF6;strokeColor=#5D507C;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="314" y="309" width="124" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="available" value="Headroom" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=15;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="445" y="311" width="311" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="available-for" value="For reasoning and tool results" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="445" y="334" width="311" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="active-boundary" value="" style="shape=rect;fillColor=#5D507C;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="437" y="169" width="2" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="demand-boundary" value="" style="shape=rect;fillColor=#5D507C;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="437" y="302" width="2" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="eager-extra" value="Extra material is in the window" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#963D3D;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="438" y="232" width="317" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="equal-capacity" value="Same task and capacity" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="515" y="119" width="247" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="selective-example" value="Example: leave an unrelated runbook closed" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#0B685C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="472" y="251" width="290" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="capacity-label" value="SAME WINDOW  /  Illustrative, not measured" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#205981;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="32" y="369" width="405" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="other-material" value="Unused files remain available on disk." style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontColor=#5D507C;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="438" y="369" width="326" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="seen-rule" value="" style="shape=rect;fillColor=#205981;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="32" y="401" width="224" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="seen-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik0zIDEyaDRsMyA4bDQgLTE2bDMgOGg0IiAvPgo8L25zMDpzdmc+;" vertex="1" parent="1">
+          <mxGeometry x="32" y="415" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="seen-title" value="Record what loaded" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#172C42;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="63" y="414" width="193" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="seen-detail" value="Count catalogue, skill,&#10;references, and tool results." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="32" y="442" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="used-rule" value="" style="shape=rect;fillColor=#0B685C;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="283" y="401" width="224" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="used-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik0xNCAzdjRhMSAxIDAgMCAwIDEgMWg0IiAvPgogIDxuczA6cGF0aCBkPSJNMTIgMjFoLTVhMiAyIDAgMCAxIC0yIC0ydi0xNGEyIDIgMCAwIDEgMiAtMmg3bDUgNXY0LjUiIC8+CiAgPG5zMDpwYXRoIGQ9Ik0xNCAxNy41YTIuNSAyLjUgMCAxIDAgNSAwYTIuNSAyLjUgMCAxIDAgLTUgMCIgLz4KICA8bnMwOnBhdGggZD0iTTE4LjUgMTkuNWwyLjUgMi41IiAvPgo8L25zMDpzdmc+;" vertex="1" parent="1">
+          <mxGeometry x="283" y="415" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="used-title" value="Check what helped" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#172C42;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="314" y="414" width="193" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="used-detail" value="Identify which parts changed&#10;the final decision." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="283" y="442" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="safe-rule" value="" style="shape=rect;fillColor=#5D507C;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="535" y="401" width="229" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="safe-icon" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPG5zMDpwYXRoIGQ9Ik0xMiAzYTEyIDEyIDAgMCAwIDguNSAzYTEyIDEyIDAgMCAxIC04LjUgMTVhMTIgMTIgMCAwIDEgLTguNSAtMTVhMTIgMTIgMCAwIDAgOC41IC0zIiAvPgogIDxuczA6cGF0aCBkPSJNMTEgMTFhMSAxIDAgMSAwIDIgMGExIDEgMCAxIDAgLTIgMCIgLz4KICA8bnMwOnBhdGggZD0iTTEyIDEybDAgMi41IiAvPgo8L25zMDpzdmc+;" vertex="1" parent="1">
+          <mxGeometry x="535" y="415" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="safe-title" value="Keep useful evidence" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#172C42;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="566" y="414" width="198" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="safe-detail" value="Do not cut facts needed for&#10;success, safety, or audit." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="535" y="442" width="229" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="footer-rule" value="" style="shape=rect;fillColor=#CBD7E0;strokeColor=none;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="516" width="738" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="Guide heuristic  /  Measure loaded and useful context separately. Less is not always better." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#475C70;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="28" y="523" width="738" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

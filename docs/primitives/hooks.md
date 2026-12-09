@@ -2,6 +2,8 @@
 
 A hook is deterministic behaviour tied to an event in the agent lifecycle.
 
+Deterministic means that the same inputs and settings produce the same result.
+
 Examples include pre-tool checks, post-tool logging, formatting gates, audit events, and exact policy enforcement.
 
 ## Use hooks when
@@ -67,5 +69,7 @@ Track:
 - audit completeness.
 
 A hook that silently fails is not a control.
+
+Use the [reviewed SDK hook example](../examples-and-templates.md#tools-and-protocols) to inspect event inputs and denial behavior. Hook names and permission order differ by runtime.
 
 **Evidence:** `skill-v-workflow`, `skill-security-review`

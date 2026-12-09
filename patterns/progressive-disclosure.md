@@ -8,6 +8,8 @@ evidence:
 
 Expose enough information to route the task, then load deeper procedure and knowledge only when needed.
 
+Routing means choosing the component that should handle the request.
+
 ## Structure
 
 ```text
@@ -46,5 +48,7 @@ Progressive disclosure fails when the agent reads every reference anyway, when d
 ## Proof
 
 Measure initial catalogue size, activated skill tokens, reference load rate, relevant-context ratio, and task success. [Lab 06](../labs/06-eager-context/README.md) demonstrates the structural cost of eager loading.
+
+The [Agent Skills specification and templates](../docs/examples-and-templates.md#skills-and-references) define the portable directory structure. A runtime can still choose a different loading policy.
 
 **Evidence:** `progressive-disclosure`, `skill-size-guidance`
