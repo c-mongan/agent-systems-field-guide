@@ -1,0 +1,55 @@
+{
+  "drawio": "31.5.3",
+  "sha256": {
+    "hero": {
+      "drawio": "2dbb43579e85f5ca79eb8e9000b6025927920cfc27bdef00f1f26094528074de",
+      "svg": "cf7f126982313dbde9004982435c637fe61c767703553a8b69cec53b03a1e0a8",
+      "png": "1d017fc05e882acf0538a3a2f1b396e41a41eebc87c2221387efecbf5ce13841"
+    },
+    "decision-tree": {
+      "drawio": "c7a764d2d7a86fab6c2cff36d7aeb541ee894da24c96e93e0f3991e0cb1944ff",
+      "svg": "de2981542e2637a25a7c7a3c1353197b62426ccdc0b6a033ffa0d98f14450a9b",
+      "png": "78dadd2d9e5cfb936d21b660678dfac063d2c6e182782a40013c77a4d761ede1"
+    },
+    "primitive-map": {
+      "drawio": "d649625f280e0413b6dc1400ac4b4fc005d4031e20d144f56b546552908139b2",
+      "svg": "33fc7a37cfd37850ec29e7d3d64d83b61a4d3c30998c3a995734c71779657a15",
+      "png": "cb7c4b5c82d088bcdf40985b20b4639b4307c99e6c356cb6edf36788c81a393b"
+    },
+    "decomposition-flow": {
+      "drawio": "dfef2dd65fd978b01dd5e5bad587d1ac7c3b71b2f996044d2a303758d2953d69",
+      "svg": "32b4e2bc6e4e524cc44108d4f3c71997e607be0201572b13118abcd22cd5bb6a",
+      "png": "c04307157332448bcf3e2b8b7ab3543ebcb8a593c3ed8cd54c5ede3ef3e5e7bf"
+    },
+    "evaluation-loop": {
+      "drawio": "1432db1ab8d553fdddfd87a58cfc19f6ad9a815eafc53a3edcdc554c9e3b1ea8",
+      "svg": "8d79150e25b44eadba1f1b0a950a6ab886220cd21b1039ae9845b2feb86b7905",
+      "png": "53500d1b0c95a0a32bda5203bd4dd7ec469b3c753f7b67631c49e73dddb77095"
+    },
+    "context-budget": {
+      "drawio": "dd3110053ab86620f3533c8eb9012e6ad6eb5a09ac1a2425f4d3f52d35a13f10",
+      "svg": "edd16cf72d71cb92498a2e59eaac5c4098a71d3a2a9adec784fef005320c8c25",
+      "png": "70fd2ec6de59461f7bcdd5670b07a95773f53d6f92bc00be8eb3ca281b052808"
+    },
+    "progressive-disclosure": {
+      "drawio": "c9382542f1e6b99fd3b27c52276e760497aa15bd83654871147e4fce35357d3d",
+      "svg": "7a88472f23c410542c9ad4f5890fbbbbb8866988c31a3f4b34368d3591d53964",
+      "png": "c3eb9412d622c4f9e8db2bd01108b218b6fc9c28a9df33fb3fdcc49a3ac2dd74"
+    },
+    "routing-proof": {
+      "drawio": "eefc9cf7678e2cee27abb167e2810dad3a1eb6384b9458c323474ee9eccc0596",
+      "svg": "6691b4dbc691d9b04ac1a45034dd6d3bf9ee3b9ed3c5073d92ceb5bfa35894b4",
+      "png": "f7ba3e3636dc169ece342d717e4cacd27cf543a7edb1a91fd0f5169696519964"
+    },
+    "delivery-lifecycle": {
+      "drawio": "4cc8146657b740c736970036e091156bde6af0f1789397506306c6d7539262d0",
+      "svg": "b8fecda5a0ebf06c913d1b73fe472c75e481f637ffcbc04af22fc90da618e019",
+      "png": "033f08a45f30c601085d03d7c53cd306692fd1726e67396ce63dd8945007513a"
+    },
+    "support-authority": {
+      "drawio": "3018ffa7bb8339218400ac6ca978bc2977ea0f3147123d99f0ad0cb93f6dfc37",
+      "svg": "e41f601895f765a9d3716b44fd7b4e48313fcbc8178d769dbc756be9d38d5ef7",
+      "png": "8f144e00e2ac69317c1eacf9072570f6cd8111462a3e5cc80490ad32d5c74c0b"
+    }
+  }
+}

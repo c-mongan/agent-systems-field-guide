@@ -1,0 +1,349 @@
+{
+  "retrieved_on": "2026-12-09",
+  "resolver_revision_local": "471398bdcfe32bb277489755356bd9d5405bb878",
+  "diagrams": {
+    "hero": [
+      "book",
+      "event",
+      "isolate",
+      "lock",
+      "method",
+      "scope",
+      "service",
+      "toolkit"
+    ],
+    "decision-tree": [
+      "book",
+      "event",
+      "isolate",
+      "lock",
+      "method",
+      "scope",
+      "service",
+      "toolkit"
+    ],
+    "primitive-map": [
+      "book",
+      "event",
+      "isolate",
+      "lock",
+      "method",
+      "scope",
+      "service",
+      "toolkit",
+      "worker"
+    ],
+    "decomposition-flow": [
+      "compare",
+      "evidence",
+      "toolkit"
+    ],
+    "evaluation-loop": [
+      "book",
+      "check",
+      "compare",
+      "evidence",
+      "files",
+      "lock",
+      "refresh",
+      "toolkit",
+      "trace"
+    ],
+    "context-budget": [
+      "evidence",
+      "files",
+      "folder",
+      "lock",
+      "trace"
+    ],
+    "progressive-disclosure": [
+      "check",
+      "files",
+      "folder",
+      "lock",
+      "method"
+    ],
+    "routing-proof": [
+      "check",
+      "compare",
+      "files",
+      "lock",
+      "method"
+    ],
+    "delivery-lifecycle": [
+      "compare",
+      "deploy",
+      "eval",
+      "evidence",
+      "lock",
+      "refresh",
+      "reviewer",
+      "scope",
+      "toolkit",
+      "trace"
+    ],
+    "support-authority": [
+      "evidence",
+      "ledger",
+      "lock",
+      "model",
+      "reviewer",
+      "service",
+      "toolkit"
+    ]
+  },
+  "assets": {
+    "book": {
+      "file": "assets/book.svg",
+      "query": "book",
+      "asset_id": "book",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/book.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "book from tabler (MIT)",
+      "checksum": "sha256:9ca6c8e5b0299bf48ca765f4fc584a47a32abee8c6d97d9848dcd339736d48be",
+      "fallback": false
+    },
+    "check": {
+      "file": "assets/check.svg",
+      "query": "circle-check",
+      "asset_id": "circle-check",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/circle-check.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "circle-check from tabler (MIT)",
+      "checksum": "sha256:a2b915bc66b43183835fa7d725b80b83820ffa1d24e091f7837b04ab3232b5e8",
+      "fallback": false
+    },
+    "compare": {
+      "file": "assets/compare.svg",
+      "query": "chart-bar",
+      "asset_id": "chart-bar",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/chart-bar.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "chart-bar from tabler (MIT)",
+      "checksum": "sha256:5f550d6b26ee569af09ea0da8a8595e970b7b2497d1318a68b31cd5c1e1c3cc6",
+      "fallback": false
+    },
+    "deploy": {
+      "file": "assets/deploy.svg",
+      "query": "deployment",
+      "asset_id": "rocket",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/rocket.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "rocket from tabler (MIT)",
+      "checksum": "sha256:cc678b40741f61f48415d78da0e9b5ac0e0daa8fcd43106e55fc4ff4fc84c143",
+      "fallback": false
+    },
+    "eval": {
+      "file": "assets/eval.svg",
+      "query": "test",
+      "asset_id": "test-pipe",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/test-pipe.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "test-pipe from tabler (MIT)",
+      "checksum": "sha256:798a71a09512df283cf7f3493f6e54ccf6133f370b49c70c1f511ab3df814529",
+      "fallback": false
+    },
+    "event": {
+      "file": "assets/event.svg",
+      "query": "bell",
+      "asset_id": "bell",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/bell.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "bell from tabler (MIT)",
+      "checksum": "sha256:dd8611be59054deb31891fc38f8efeca78d44994c96838a304b51363e41fd8df",
+      "fallback": false
+    },
+    "evidence": {
+      "file": "assets/evidence.svg",
+      "query": "file-search",
+      "asset_id": "file-search",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/file-search.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "file-search from tabler (MIT)",
+      "checksum": "sha256:13b723d9d0f9e11861eb1855c62a32112e592e39e29c865c0018cef3a7e4f6d9",
+      "fallback": false
+    },
+    "files": {
+      "file": "assets/files.svg",
+      "query": "files",
+      "asset_id": "files",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/files.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "files from tabler (MIT)",
+      "checksum": "sha256:edefd91b42bf3d0a9f18c7470fe624a0937a50f8aba0b821ff931aa84df39c73",
+      "fallback": false
+    },
+    "folder": {
+      "file": "assets/folder.svg",
+      "query": "folder-open",
+      "asset_id": "folder-open",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/folder-open.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "folder-open from tabler (MIT)",
+      "checksum": "sha256:e64c62bd95e46f7f44cb54d091ba5b87c91056ac530245ae55bb6ac051cb8d20",
+      "fallback": false
+    },
+    "isolate": {
+      "file": "assets/isolate.svg",
+      "query": "sandbox",
+      "asset_id": "box",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/box.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "box from tabler (MIT)",
+      "checksum": "sha256:69fdf949efc752ee5d02f2ecc26af4e6faa846b75374d19514555b468c150ec8",
+      "fallback": false
+    },
+    "ledger": {
+      "file": "assets/ledger.svg",
+      "query": "database",
+      "asset_id": "database",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/database.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "database from tabler (MIT)",
+      "checksum": "sha256:488c4ad638f57cff10c6fa95e1d946cc795f9b683a7d21a1d6a9b73b2466d179",
+      "fallback": false
+    },
+    "lock": {
+      "file": "assets/lock.svg",
+      "query": "security",
+      "asset_id": "shield-lock",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/shield-lock.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "shield-lock from tabler (MIT)",
+      "checksum": "sha256:2ebd0b958e58574c2c7feec11f15b6f739bea4836cd8c532ac0616bdcf3bdc35",
+      "fallback": false
+    },
+    "method": {
+      "file": "assets/method.svg",
+      "query": "list-details",
+      "asset_id": "list-details",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/list-details.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "list-details from tabler (MIT)",
+      "checksum": "sha256:a09270344cc05b4dd5080f6cf6808cd010fb9b83338e8c1cb3e5d85d7ac92b15",
+      "fallback": false
+    },
+    "model": {
+      "file": "assets/model.svg",
+      "query": "model",
+      "asset_id": "brain",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/brain.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "brain from tabler (MIT)",
+      "checksum": "sha256:3228b30300fa2e1f1ce836afce54416a50ad5b4ff0c58e390919df4f13b98cd5",
+      "fallback": false
+    },
+    "refresh": {
+      "file": "assets/refresh.svg",
+      "query": "refresh",
+      "asset_id": "refresh",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/refresh.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "refresh from tabler (MIT)",
+      "checksum": "sha256:2379bfae2ac3593b741bb80cdcc8453070be11341be90e5ce2c34d67a87c31c3",
+      "fallback": false
+    },
+    "reviewer": {
+      "file": "assets/reviewer.svg",
+      "query": "human approval",
+      "asset_id": "user-check",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/user-check.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "user-check from tabler (MIT)",
+      "checksum": "sha256:7f82e632a59257cce813a76c5d5570b8b7558c7556267ae203d1f42573128056",
+      "fallback": false
+    },
+    "scope": {
+      "file": "assets/scope.svg",
+      "query": "route",
+      "asset_id": "route",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/route.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "route from tabler (MIT)",
+      "checksum": "sha256:158c49fcc5971286a2150f21be7c28fb578f28ed4cbaac548a562eac67ffcfc9",
+      "fallback": false
+    },
+    "service": {
+      "file": "assets/service.svg",
+      "query": "api",
+      "asset_id": "api",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/api.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "api from tabler (MIT)",
+      "checksum": "sha256:6bc84b208d9ce6cf580b17537e4861ae1878b980cd1a20e27287c25cf2d0c097",
+      "fallback": false
+    },
+    "toolkit": {
+      "file": "assets/toolkit.svg",
+      "query": "tools",
+      "asset_id": "tools",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/tools.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "tools from tabler (MIT)",
+      "checksum": "sha256:d719f854c588d85d4ead5af216e34f509a9d9568c01979f66fc1ccde939ab564",
+      "fallback": false
+    },
+    "trace": {
+      "file": "assets/trace.svg",
+      "query": "observability",
+      "asset_id": "activity",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/activity.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "activity from tabler (MIT)",
+      "checksum": "sha256:ca38aaffe9b03e67594a8b555623e706ad6a62a683e81d09f3c38945c42d8968",
+      "fallback": false
+    },
+    "worker": {
+      "file": "assets/worker.svg",
+      "query": "compute",
+      "asset_id": "cpu",
+      "provider": "tabler",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/master/icons/outline/cpu.svg",
+      "license": "MIT",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "attribution": "cpu from tabler (MIT)",
+      "checksum": "sha256:67125f382090494bd8d2b88f6f89715ec160b5c59df4e87b453c87888c88a047",
+      "fallback": false
+    }
+  }
+}

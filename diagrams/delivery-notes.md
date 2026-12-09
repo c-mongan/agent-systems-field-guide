@@ -1,68 +1,109 @@
-# Delivery diagrams: sources and render review
+# Guide diagrams: sources and render review
 
-- [Agent delivery lifecycle](delivery-lifecycle.drawio) ([PNG](delivery-lifecycle.png)): the evidence gates from selecting a use case through operating it, with separate paths for revising a candidate and rolling back a rollout.
-- [Support refund authority](support-authority.drawio) ([PNG](support-authority.png)): the model proposes a refund. Deterministic controls authorize it. An uncertain provider outcome goes to reconciliation, not another write.
+All ten sheets have editable Draw.io source, an A5 PNG, and an SVG with
+native text. The arrows, shapes, and labels remain editable in Draw.io.
+Only the licensed icons are embedded image cells.
+
+| Sheet | Editable and rendered files | What the picture shows |
+| --- | --- | --- |
+| Hero | [Draw.io](hero.drawio) · [PNG](hero.png) · [SVG](hero.svg) | An agent's workbench and the separate boundaries it can add. |
+| Decision tree | [Draw.io](decision-tree.drawio) · [PNG](decision-tree.png) · [SVG](decision-tree.svg) | A No trunk and Yes exits to the smallest fitting primitive. |
+| Primitive map | [Draw.io](primitive-map.drawio) · [PNG](primitive-map.png) · [SVG](primitive-map.svg) | A need, an owner, and a concrete responsibility on each row. |
+| Decomposition | [Draw.io](decomposition-flow.drawio) · [PNG](decomposition-flow.png) · [SVG](decomposition-flow.svg) | Trace signals aligned with small changes and ways to measure them. |
+| Evaluation | [Draw.io](evaluation-loop.drawio) · [PNG](evaluation-loop.png) · [SVG](evaluation-loop.svg) | A comparison bench with a keep exit and a revert feedback loop. |
+| Context budget | [Draw.io](context-budget.drawio) · [PNG](context-budget.png) · [SVG](context-budget.svg) | Equal-width windows with the same needed layers, plus what eager loading adds. Widths are illustrative. |
+| Progressive disclosure | [Draw.io](progressive-disclosure.drawio) · [PNG](progressive-disclosure.png) · [SVG](progressive-disclosure.svg) | Stepped file tabs and an illustrative trace of what was read or left closed. |
+| Routing proof | [Draw.io](routing-proof.drawio) · [PNG](routing-proof.png) · [SVG](routing-proof.svg) | Common-scale before/after bars for the same 24 frozen prompts. |
+| Delivery lifecycle | [Draw.io](delivery-lifecycle.drawio) · [PNG](delivery-lifecycle.png) · [SVG](delivery-lifecycle.svg) | Three evidence lanes with different routes for rework and rollback. |
+| Support authority | [Draw.io](support-authority.drawio) · [PNG](support-authority.png) · [SVG](support-authority.svg) | A model proposal followed by validation, a shadow exit, replay, and gated writes. |
 
 ## Sources and visual credits
 
-| Evidence ID | Class | What the diagram uses |
-| --- | --- | --- |
-| `delivery-fde` | Official practice report | Abby Sticha, Anthropic, [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), 7 December 2026. Source for the progression from selection and discovery through design, acceptance, evaluation, production shadow, sign-off, and sustain. The diagram groups phases and adds explicit keep/revert and rollback paths as field-guide recommendations. |
-| `delivery-effective-agents` | Official guide | Anthropic, [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents). Source for starting with the simplest candidate and distinguishing code-defined workflows from model-directed agents. It is not a source for the refund approval or ledger contract. |
-| `delivery-refund-contract` | Field-guide design | The support example's proposed authority boundary: authenticated approval binds the proposal digest and expiry; the ledger distinguishes pending, completed, and unknown attempts. Durable state is a production requirement. The offline demo uses an in-memory ledger and a simulated provider; it is **not crash-safe**. |
+| Sheets | Evidence class and source |
+| --- | --- |
+| Hero, decision tree, primitive map | Guide heuristic. [Mental model](../docs/mental-model.md) and [primitive catalogue](../docs/primitives/index.md). |
+| Decomposition and evaluation | Guide method. [Decomposition method](../docs/decomposition/index.md) and its frozen comparison rules. |
+| Context budget | Guide heuristic. [Context budgeting](../docs/decomposition/context.md), including loaded versus useful context. |
+| Progressive disclosure | Specification `progressive-disclosure`. [Agent Skills specification](https://agentskills.io/specification#progressive-disclosure) and the [guide source catalogue](../sources/README.md). The incident example is illustrative. |
+| Routing proof | Deterministic measure. [Lab 04](../labs/04-overlapping-skills/README.md) and its [frozen output](../labs/04-overlapping-skills/results/comparison.json). Correct routes: 9/24 and 23/24. Ambiguous routes: 17/24 and 3/24. Not a live model benchmark. |
+| Delivery lifecycle | Official practice report `delivery-fde`: Abby Sticha, Anthropic, [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), 7 December 2026. Starting small also follows `delivery-effective-agents`, [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents). The guide adds the explicit keep/revert and rollback paths. |
+| Support authority | Local design and code `delivery-refund-contract`: [refund dispatcher](../src/agent_field_guide/delivery.py). The diagram does not describe a deployed system. |
 
-Both diagrams use original editable draw.io shapes, with the blue, teal, amber,
-and violet palette from [`diagrams.py`](../src/agent_field_guide/diagrams.py).
-The source article's illustrations and logos were not reused.
-These are design diagrams, not live provider or production evidence.
+The refund dispatcher rejects operation-key conflicts and validates tenant,
+account, snapshot and policy versions, currency, amount limits, and evidence
+before it can return a shadow result. The proposal itself requires a positive
+integer number of cents and evidence IDs. Shadow never calls the provider. In
+write mode, an identical existing operation returns its saved outcome before
+new approval or the call-budget check. A new write requires current approval
+for the exact digest from a trusted reviewer and available budget. The
+dispatcher records the pending operation before calling. Pending or unknown
+outcomes require reconciliation, not a second write. The example is offline,
+uses an in-memory ledger and a simulated provider, and is not crash-safe.
 
-The refund diagram summarizes the controls, not their exact execution order.
-After validation, read-only shadow returns without requiring approval.
-On the write path, an identical replay with a completed or unknown outcome
-returns that outcome before approval or the budget check. The tool budget
-blocks new provider calls only. An unknown outcome is never resent.
+The initial pitch drew on two GPT-6 Astra research reports and direct
+inspection of rendered reference images. The [Claude Agent SDK permission
+diagram](https://code.claude.com/docs/en/agent-sdk/permissions) suggested
+separate stop and execute paths. [Foundry's hosted agent
+architecture](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)
+and the [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/architecture-overview)
+showed how to group ownership and outside dependencies. Anthropic's
+effective-agents diagrams showed where to make a workflow branch or loop
+explicit. Only the visual approaches were borrowed, not the vendor
+illustrations, product facts, or logos. See [asset credits](ASSETS.md).
 
 ## Reproduce and check
 
 From the repository root:
 
 ```sh
+agent-guide diagrams build --root .
+agent-guide diagrams check --root .
 python3 scripts/build_delivery_diagrams.py --check
-python3 scripts/build_delivery_diagrams.py --render
 ```
 
-Run without flags to regenerate only the editable XML. `--check` compares
-the XML bytes. `--render` also requires `drawio` on `PATH` and fails explicitly
-if the exporter is missing or produces no PNG. PNG bytes are not expected
-to match across renderer versions.
+Edit the [layout registry](../src/agent_field_guide/diagram_layouts.py),
+not the published derivatives. The build command and the delivery script
+with `--render` export all ten sheets with pinned Draw.io Desktop 31.5.3 on
+`PATH`. Both SVG and PNG come from the `.drawio` file. The SVG uses native
+text and a readable title and description; it does not need HTML
+`foreignObject` labels. The build stages all outputs before replacing files.
+The delivery script without flags rewrites only its two editable sources.
+
+Neither check command invokes Draw.io. Each compares published XML to
+regenerated XML and checks the PNG and SVG bytes against the
+[render manifest](renders.json), which also records the source hash.
+This catches changed or missing renditions; it does not itself rerender the
+images or establish visual equivalence with a new renderer. To check that,
+rerun the pinned renderer on the same platform with Helvetica installed and
+compare the rendered files. A platform or font change can change the bytes.
 
 ## Render review
 
-Rendered in draw.io Desktop 31.5.3 on 9 December 2026. Each sheet uses a
-794 × 559 logical pixel page, approximately A5 landscape at 96 dpi.
-The final full-page PNG exports are 1,590 × 1,120 pixels. I inspected the
-actual rasters at a 794 × 559 print-scale preview and in enlarged crops
-from the 2× export. I did not verify a physical print.
+Draw.io Desktop 31.5.3 rendered each 794 × 559 logical pixel page at 2×
+on 9 December 2026. This is approximately A5 landscape. The pitch and each
+of four review passes have their own editable file and PNG per diagram.
+Each pass was inspected at 794 × 559 preview size and in an enlarged crop.
+No physical prints were checked. The separate review folders are `pitch`,
+`pass-1`, `pass-2`, `pass-3`, and `pass-4` under
+`field-guide-diagram-revision-20261209` on the artifact volume. The refund
+diagram has an additional correction-only pair in `pass-5`.
 
-| Stage | What changed or was checked |
-| --- | --- |
-| Pitch | Viewed the two-node PNG of each concept: selection to ownership, and proposal to authority. The editable sources and their exports were saved before the redesign. |
-| Pass 1 | Expanded each concept to 12 nodes across three lanes. The images exposed crossed lifecycle loops, an incoming arrow over a lane heading, intersecting refund rejection paths, and overflow in refund labels. |
-| Pass 2 | Separated the continue, revert, and rollback routes and moved the obstructed lane headings. Separated invalid and denied routes, connected completed replay directly to its saved result, and resized clipped cards. The enlarged refund view still showed the ledger's last word brushing its border. |
-| Pass 3 | Reflowed the ledger text so all lines fit. Made the snapshot version, integer amount limit, and proposal digest explicit without changing the routes. No lifecycle changes were needed. Viewed both sheets again at print scale and in detail. |
-| Pass 4 | Re-exported both sheets with no source changes. Traced all 14 arrows on each sheet; verified that denied and shadow paths cannot reach the provider, completed replays bypass the provider, and uncertain outcomes stop at reconciliation. Inspected both PNGs at print scale and in detail. |
-| Authority correction | Moved the shadow branch from approval to validation and rearranged the stop and shadow cards to avoid crossing arrows. Inspected the new support PNG at print scale and in an enlarged crop. The shadow path now ends before approval, while the write path still passes through approval. The lifecycle sheet was unchanged. |
+| Diagram | Pitch XML | Pass 1 XML | Growth | Change during corrections |
+| --- | ---: | ---: | ---: | --- |
+| Hero | 1,438 | 12,993 | 9.04× | None. Checked grouping and label fit. |
+| Decision tree | 2,359 | 21,262 | 9.01× | None. Followed each Yes and No arrow. |
+| Primitive map | 1,767 | 16,183 | 9.16× | None. Checked alignment and label fit. |
+| Decomposition | 2,396 | 21,747 | 9.08× | None. Checked left-to-right triage routes. |
+| Evaluation | 2,094 | 19,036 | 9.09× | Pass 2 shortened the Keep card's clipped label. |
+| Context budget | 1,461 | 13,209 | 9.04× | None. Checked equal capacity and aligned segment edges. |
+| Progressive disclosure | 1,748 | 16,223 | 9.28× | None. Checked both arrows and file-tab overlaps. |
+| Routing proof | 1,762 | 16,460 | 9.34× | None. Checked values, comparison direction, and scope label. |
+| Delivery lifecycle | 2,323 | 21,165 | 9.11× | Pass 2 split the prototype entry arrows. Pass 3 removed a misleading inline arrow. |
+| Support authority | 2,301 | 20,732 | 9.01× | Passes 2 and 3 reflowed labels and clarified exact approval. Pass 5 restored the whole-cent requirement and moved approval copy clear of its border. |
 
-The pitch, four review pairs, and their preview images were saved separately
-outside the repository. Growth was measured as non-whitespace characters in
-uncompressed XML. None of the measured sources contained comments or embedded
-images.
-
-| Sheet | Pitch | Pass 1 | Final | Final / pitch |
-| --- | ---: | ---: | ---: | ---: |
-| Lifecycle | 625 | 14,147 | 14,145 | 22.63× |
-| Support authority | 623 | 15,750 | 16,186 | 25.98× |
-
-XML checks confirmed that all process nodes fit on the page, no process cards
-overlap, all arrow endpoints reference process cards, and routes stay within
-page bounds without crossing unrelated cards.
+Growth counts non-whitespace characters in uncompressed XML after removing
+comments and embedded image payloads. Pass 1 expanded the proposals into
+the visual structures listed above. Passes 2 and 3 corrected overlaps,
+arrow endpoints, or labels only. Pass 4 traced all 53 arrows and re-exported
+without design changes. The extra refund pass kept all 12 of that sheet's
+routes unchanged.
