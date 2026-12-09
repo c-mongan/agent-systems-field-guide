@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile>
+  <diagram id="support-authority" name="Support refunds: who can act?">
+    <mxGraphModel page="1" pageWidth="794" pageHeight="559" background="#F7F9FC">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Support refunds: who can act?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=31;fontColor=#172033;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="14" width="746" height="42" />
+        </mxCell>
+        <mxCell id="subtitle" value="One model proposes. Deterministic controls decide whether a provider call is allowed." style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="59" width="746" height="24" />
+        </mxCell>
+        <mxCell id="inputs-lane" value="" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=none;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="12" y="88" width="770" height="136" />
+        </mxCell>
+        <mxCell id="inputs-lane-label" value="A   EVIDENCE, PROPOSAL, AND AUTHORIZATION" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#172033;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="93" width="746" height="16" />
+        </mxCell>
+        <mxCell id="dispatch-lane" value="" style="rounded=1;arcSize=8;fillColor=#ECF9F6;strokeColor=none;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="12" y="288" width="770" height="97" />
+        </mxCell>
+        <mxCell id="result-lane" value="" style="rounded=1;arcSize=8;fillColor=#F5F0FF;strokeColor=none;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="12" y="414" width="770" height="105" />
+        </mxCell>
+        <mxCell id="result-lane-label" value="C   PROVIDER OUTCOMES" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#172033;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="419" width="746" height="16" />
+        </mxCell>
+        <mxCell id="dispatch-header" value="B   CONTROLLED EXECUTION" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#172033;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="150" y="267" width="185" height="19" />
+        </mxCell>
+        <mxCell id="ticket" value="&lt;b style=&quot;font-size:15px&quot;&gt;Ticket evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Untrusted input&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="110" width="164" height="48" />
+        </mxCell>
+        <mxCell id="snapshot" value="&lt;b style=&quot;font-size:15px&quot;&gt;Account snapshot&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Versioned facts&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="169" width="164" height="48" />
+        </mxCell>
+        <mxCell id="proposal" value="&lt;b style=&quot;font-size:15px&quot;&gt;Refund proposal&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;One model; output is&lt;br&gt;untrusted, not authority&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="218" y="134" width="164" height="72" />
+        </mxCell>
+        <mxCell id="validate" value="&lt;b style=&quot;font-size:15px&quot;&gt;Validate&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Tenant, account,&lt;br&gt;snapshot version;&lt;br&gt;positive integer amount&lt;br&gt;≤ policy maximum&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="412" y="126" width="164" height="88" />
+        </mxCell>
+        <mxCell id="approval" value="&lt;b style=&quot;font-size:15px&quot;&gt;Approve exactly&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Authenticated approval;&lt;br&gt;proposal digest + expiry&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="606" y="134" width="164" height="72" />
+        </mxCell>
+        <mxCell id="reject" value="&lt;b style=&quot;font-size:15px&quot;&gt;Stop&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Invalid, denied, or expired:&lt;br&gt;no write dispatch&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="302" width="164" height="72" />
+        </mxCell>
+        <mxCell id="shadow" value="&lt;b style=&quot;font-size:15px&quot;&gt;Read-only shadow&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Log what would happen;&lt;br&gt;never call refund API&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#0F9D8A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="218" y="302" width="164" height="72" />
+        </mxCell>
+        <mxCell id="dispatch" value="&lt;b style=&quot;font-size:15px&quot;&gt;Write dispatcher&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Budget exhausted?&lt;br&gt;Block new tool calls&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#0F9D8A;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="412" y="302" width="164" height="72" />
+        </mxCell>
+        <mxCell id="ledger" value="&lt;b style=&quot;font-size:15px&quot;&gt;Idempotency ledger&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Durable in production&lt;br&gt;Pending / completed&lt;br&gt;or unknown&lt;br&gt;Key rejects new payload&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#0F9D8A;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="606" y="302" width="164" height="88" />
+        </mxCell>
+        <mxCell id="reconcile" value="&lt;b style=&quot;font-size:15px&quot;&gt;Reconcile and stop&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Record or retain&lt;br&gt;unknown; never resend&lt;br&gt;on unknown&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="218" y="430" width="164" height="80" />
+        </mxCell>
+        <mxCell id="completed" value="&lt;b style=&quot;font-size:15px&quot;&gt;Return result&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Save completed outcome;&lt;br&gt;reuse on identical replay&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="412" y="438" width="164" height="72" />
+        </mxCell>
+        <mxCell id="provider" value="&lt;b style=&quot;font-size:15px&quot;&gt;Provider refund&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#172033&quot;&gt;Send the same key&lt;br&gt;as the ledger record&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=11;spacingRight=8;fontFamily=Helvetica;fontSize=13;fontColor=#172033;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="606" y="438" width="164" height="72" />
+        </mxCell>
+        <mxCell id="ticket-to-proposal" edge="1" parent="1" source="ticket" target="proposal" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.25;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="204" y="134" />
+              <mxPoint x="204" y="152" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="snapshot-to-proposal" edge="1" parent="1" source="snapshot" target="proposal" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.75;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="204" y="193" />
+              <mxPoint x="204" y="188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proposal-to-validate" edge="1" parent="1" source="proposal" target="validate" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="validate-to-approval" edge="1" parent="1" source="validate" target="approval" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="validate-to-reject" edge="1" parent="1" source="validate" target="reject" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#D97706;dashed=1;exitX=0.25;exitY=1;exitPerimeter=0;entryX=0.4;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="453" y="233" />
+              <mxPoint x="90" y="233" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="approval-to-reject" edge="1" parent="1" source="approval" target="reject" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#D97706;dashed=1;exitX=0.18;exitY=1;exitPerimeter=0;entryX=0.65;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="636" y="249" />
+              <mxPoint x="131" y="249" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="approval-to-shadow" edge="1" parent="1" source="approval" target="shadow" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=0.42;exitY=1;exitPerimeter=0;entryX=0.75;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="675" y="263" />
+              <mxPoint x="341" y="263" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="approval-to-dispatch" edge="1" parent="1" source="approval" target="dispatch" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=0.78;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="734" y="280" />
+              <mxPoint x="494" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dispatch-to-ledger" edge="1" parent="1" source="dispatch" target="ledger" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.41;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ledger-to-reconcile" edge="1" parent="1" source="ledger" target="reconcile" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#D97706;dashed=1;exitX=0.1;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="622" y="400" />
+              <mxPoint x="300" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ledger-to-completed" edge="1" parent="1" source="ledger" target="completed" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=0.32;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="658" y="417" />
+              <mxPoint x="494" y="417" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ledger-to-provider" edge="1" parent="1" source="ledger" target="provider" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="provider-to-completed" edge="1" parent="1" source="provider" target="completed" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#5D6B82;dashed=0;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="provider-to-reconcile" edge="1" parent="1" source="provider" target="reconcile" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#D97706;dashed=1;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="688" y="526" />
+              <mxPoint x="300" y="526" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="invalid" value="Invalid" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="266" y="216" width="120" height="16" />
+        </mxCell>
+        <mxCell id="denied" value="Denied or expired" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="151" y="233" width="200" height="16" />
+        </mxCell>
+        <mxCell id="shadow-label" value="Approved • read-only" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="397" y="247" width="180" height="16" />
+        </mxCell>
+        <mxCell id="write-label" value="Approved • write enabled" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="559" y="262" width="160" height="16" />
+        </mxCell>
+        <mxCell id="existing" value="Existing pending or unknown" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="352" y="383" width="220" height="16" />
+        </mxCell>
+        <mxCell id="replay" value="Completed replay" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="523" y="400" width="126" height="16" />
+        </mxCell>
+        <mxCell id="fresh" value="New pending" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="697" y="394" width="83" height="33" />
+        </mxCell>
+        <mxCell id="uncertain" value="Uncertain outcome" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="474" y="509" width="130" height="16" />
+        </mxCell>
+        <mxCell id="demo" value="Offline demo: in-memory ledger and simulated provider. Not crash-safe." style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#5D6B82;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="24" y="536" width="746" height="17" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
