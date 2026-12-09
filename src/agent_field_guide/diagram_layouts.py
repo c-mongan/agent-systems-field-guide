@@ -1,5 +1,3 @@
-"""The canonical editable layouts and captions for all ten guide diagrams."""
-
 from __future__ import annotations
 
 from collections.abc import Callable

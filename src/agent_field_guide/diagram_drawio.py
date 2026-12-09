@@ -1,5 +1,3 @@
-"""Native editable cells shared by the field guide's A5 diagrams."""
-
 from __future__ import annotations
 
 from base64 import b64encode
