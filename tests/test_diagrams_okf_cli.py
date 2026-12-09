@@ -186,6 +186,17 @@ def test_cli_diagrams_and_okf(capsys, tmp_path: Path) -> None:
             shutil.rmtree(target_dir)
 
 
+def test_cli_diagram_build_reports_missing_exporter(monkeypatch, capsys, tmp_path: Path) -> None:
+    monkeypatch.setattr(diagrams.shutil, "which", lambda _: None)
+    assert main(["diagrams", "build", "--root", str(tmp_path)]) == 2
+    captured = capsys.readouterr()
+    assert captured.out == ""
+    error = json.loads(captured.err)
+    assert error["ok"] is False
+    assert f"drawio {diagrams.DRAWIO_VERSION} is required" in error["error"]
+    assert not (tmp_path / "diagrams").exists()
+
+
 def test_cli_live_adapter_requires_explicit_acknowledgement(capsys, tmp_path: Path) -> None:
     code = main(
         [

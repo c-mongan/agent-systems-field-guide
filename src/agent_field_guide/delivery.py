@@ -124,8 +124,8 @@ class Dispatcher:
     def __init__(self, *, reviewers: frozenset[str], max_calls: int = 1) -> None:
         if not _integer(max_calls) or max_calls < 0:
             raise ValueError("max_calls must be a nonnegative integer")
-        if not reviewers or not all(_text(v) for v in reviewers):
-            raise ValueError("at least one authorized reviewer is required")
+        if not isinstance(reviewers, frozenset) or not reviewers or not all(_text(v) for v in reviewers):
+            raise ValueError("reviewers must be a nonempty frozenset of authorized reviewer names")
         self.reviewers = reviewers
         self.max_calls = max_calls
         self.calls = 0

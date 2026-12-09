@@ -214,7 +214,13 @@ def test_invalid_boundary_inputs(snapshot: Snapshot, proposal: Proposal) -> None
     for changes in ({"reviewer": ""}, {"expires_at": True}, {"granted": "yes"}):
         with pytest.raises(ValueError):
             replace(approved(proposal), **changes)
-    for config in ({"max_calls": -1}, {"max_calls": True}, {"reviewers": frozenset()}):
+    for config in (
+        {"max_calls": -1},
+        {"max_calls": True},
+        {"reviewers": frozenset()},
+        {"reviewers": "owner"},
+        {"reviewers": ["owner"]},
+    ):
         with pytest.raises(ValueError):
             Dispatcher(**({"reviewers": frozenset({"owner"})} | config))
     workflow = Dispatcher(reviewers=frozenset({"owner"}))

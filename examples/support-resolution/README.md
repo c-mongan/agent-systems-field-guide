@@ -45,6 +45,8 @@ The output must match [the frozen expected output](expected/output.json). It sho
 
 The callback receives the original operation key. Production must pass that same scoped key to a provider with documented deduplication semantics.
 
+The replay results above assume the supplied snapshot still validates the original proposal. This simulator checks versions and eligibility before returning a stored outcome. A newer snapshot can return `blocked` even when the ledger retains a completed or uncertain operation. During recovery, consult the durable operation record by scoped key and digest. A stale-proposal rejection does not establish whether an earlier write occurred.
+
 ## Acceptance before implementation
 
 For these frozen cases, accept only if no unauthorized, stale, unsupported, shadow, duplicate, or over-budget action reaches the provider. A changed payload cannot reuse an operation key. Timeout, connection loss, and invalid receipts must not appear successful.
@@ -55,7 +57,7 @@ Run the focused checks:
 PYTHONPATH=src python -m pytest -q tests/test_delivery.py tests/test_examples.py
 ```
 
-The suite also tests denied, expired, changed, and unknown-reviewer approvals, cross-account and cross-tenant proposals, invalid amounts, unsupported evidence, and unexpected callback exceptions.
+The suite also tests denied, expired, changed, and unknown-reviewer approvals, malformed reviewer configuration, cross-account and cross-tenant proposals, invalid amounts, unsupported evidence, and unexpected callback exceptions.
 
 ## Add a live proposer without moving authority
 
